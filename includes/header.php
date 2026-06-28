@@ -1,0 +1,162 @@
+<?php
+// Default values if not defined in the page
+if (!isset($page_title)) $page_title = "Leena IT Solutions | Web Design, App Development & Embedded Systems — Ambernath, Thane";
+if (!isset($page_desc)) $page_desc = "Leena IT Solutions (LITS) — Trusted IT company since 2007. Expert in Website Design, Web Applications, API Integration, Android/iOS Apps, SaaS & Embedded Systems. Based in Ambernath, Thane, Maharashtra, India.";
+if (!isset($page_keywords)) $page_keywords = "IT solutions Ambernath, web design Thane, web development Maharashtra, Android app development, iOS app development, API integration, embedded systems, SaaS services, project consultation, LITS, Leena IT Solutions, Sandeep Rathod";
+if (!isset($canonical_url)) $canonical_url = "https://www.leenaitsolutions.in/";
+if (!isset($og_title)) $og_title = "Leena IT Solutions | Expert Web & App Development Since 2007";
+if (!isset($og_desc)) $og_desc = "500+ projects delivered. Your trusted IT partner for Website Design, Web Apps, Mobile Apps, API Integration, SaaS & Embedded Systems in Maharashtra, India.";
+if (!isset($path_prefix)) $path_prefix = "";
+if (!isset($page_name)) $page_name = "";
+
+// Dynamic active state classes
+$home_active = ($page_name == "home") ? "active" : "";
+$services_active = ($page_name == "services") ? "active" : "";
+$products_active = ($page_name == "products") ? "active" : "";
+$about_active = ($page_name == "about") ? "active" : "";
+$contact_active = ($page_name == "contact") ? "active" : "";
+?>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?php echo $page_title; ?></title>
+
+    <!-- ===== SEO Meta Tags ===== -->
+    <meta name="description" content="<?php echo $page_desc; ?>">
+    <meta name="keywords" content="<?php echo $page_keywords; ?>">
+    <meta name="author" content="Leena IT Solutions">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#7C3AED">
+    <meta name="geo.region" content="IN-MH">
+    <meta name="geo.placename" content="Ambernath, Thane, Maharashtra">
+    <link rel="canonical" href="<?php echo $canonical_url; ?>">
+
+    <!-- ===== Favicon ===== -->
+    <link rel="icon" type="image/png" href="<?php echo $path_prefix; ?>lits_logo.png">
+    <link rel="apple-touch-icon" href="<?php echo $path_prefix; ?>lits_logo.png">
+
+    <!-- ===== Open Graph / Social Sharing ===== -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="<?php echo $canonical_url; ?>">
+    <meta property="og:title" content="<?php echo $og_title; ?>">
+    <meta property="og:description" content="<?php echo $og_desc; ?>">
+    <meta property="og:image" content="https://www.leenaitsolutions.in/lits_logo.png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:site_name" content="Leena IT Solutions">
+    <meta property="og:locale" content="en_IN">
+
+    <!-- ===== Twitter Card ===== -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="<?php echo $og_title; ?>">
+    <meta name="twitter:description" content="<?php echo $og_desc; ?>">
+    <meta name="twitter:image" content="https://www.leenaitsolutions.in/lits_logo.png">
+
+    <?php if (isset($schema_json) && !empty($schema_json)): ?>
+    <!-- ===== Schema.org Structured Data ===== -->
+    <script type="application/ld+json">
+    <?php echo $schema_json; ?>
+    </script>
+    <?php endif; ?>
+
+    <link rel="stylesheet" href="<?php echo $path_prefix; ?>assets/css/tailwind.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="<?php echo $path_prefix; ?>assets/css/style.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3QXGEMR5Z7"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-3QXGEMR5Z7');
+    </script>
+</head>
+
+<body class="bg-white text-gray-800 font-sans overflow-x-hidden">
+
+    <!-- ===== NAVBAR ===== -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 navbar-glass transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-18">
+
+                <!-- LEFT: Logo + Name -->
+                <a href="/" class="flex items-center gap-3">
+                    <img src="<?php echo $path_prefix; ?>lits_logo.png" alt="Leena IT Solutions Logo" class="h-9 w-auto drop-shadow-lg">
+                    <div class="text-white font-black text-base tracking-tight leading-tight">
+                        Leena IT Solutions
+                    </div>
+                </a>
+
+                <!-- RIGHT: Nav links -->
+                <div class="hidden md:flex items-center space-x-7">
+                    <a href="/"
+                        class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $home_active; ?>">Home</a>
+
+                    <!-- Services Dropdown -->
+                    <div class="nav-dropdown">
+                        <button class="nav-dropdown-btn nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $services_active; ?>">
+                            Services <i class="fas fa-chevron-down text-[9px] ml-0.5"></i>
+                        </button>
+                        <div class="nav-dropdown-menu">
+                            <a href="<?php echo $path_prefix; ?>services/website-design.php"><i class="fas fa-globe"></i>Website Design</a>
+                            <a href="<?php echo $path_prefix; ?>services/web-application.php"><i class="fas fa-laptop-code"></i>Web Application</a>
+                            <a href="<?php echo $path_prefix; ?>services/api-integration.php"><i class="fas fa-plug"></i>API Integration</a>
+                            <div class="nav-dropdown-divider"></div>
+                            <a href="<?php echo $path_prefix; ?>services/mobile-app.php"><i class="fas fa-mobile-alt"></i>Android / iOS App</a>
+                            <a href="<?php echo $path_prefix; ?>services/embedded-systems.php"><i class="fas fa-microchip"></i>Embedded Systems</a>
+                            <a href="<?php echo $path_prefix; ?>services/saas-services.php"><i class="fas fa-cloud"></i>SaaS Services</a>
+                            <a href="<?php echo $path_prefix; ?>services/project-consultation.php"><i class="fas fa-comments"></i>Project Consultation</a>
+                        </div>
+                    </div>
+
+                    <a href="<?php echo $path_prefix; ?>products.php"
+                        class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $products_active; ?>">Products</a>
+                    <a href="<?php echo $path_prefix; ?>about.php"
+                        class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $about_active; ?>">About</a>
+                    <a href="<?php echo $path_prefix; ?>contact.php"
+                        class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $contact_active; ?>">Contact</a>
+                </div>
+
+                <!-- Mobile hamburger -->
+                <button id="mobile-menu-btn"
+                    class="md:hidden text-white p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Menu">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden mobile-menu-panel px-4 py-4 space-y-1">
+            <a href="/"
+                class="mobile-nav-item block text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">Home</a>
+
+            <!-- Mobile Services accordion -->
+            <div>
+                <button id="mobile-services-btn"
+                    class="w-full flex items-center justify-between text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">
+                    <span>Services</span>
+                    <i class="fas fa-chevron-down text-sm transition-transform" id="mobile-services-icon"></i>
+                </button>
+                <div id="mobile-services-menu" class="hidden mobile-submenu mt-1 space-y-0.5 pb-1">
+                    <a href="<?php echo $path_prefix; ?>services/website-design.php" class="mobile-submenu-link"><i class="fas fa-globe text-purple-400 text-xs"></i>Website Design</a>
+                    <a href="<?php echo $path_prefix; ?>services/web-application.php" class="mobile-submenu-link"><i class="fas fa-laptop-code text-purple-400 text-xs"></i>Web Application</a>
+                    <a href="<?php echo $path_prefix; ?>services/api-integration.php" class="mobile-submenu-link"><i class="fas fa-plug text-purple-400 text-xs"></i>API Integration</a>
+                    <a href="<?php echo $path_prefix; ?>services/mobile-app.php" class="mobile-submenu-link"><i class="fas fa-mobile-alt text-purple-400 text-xs"></i>Android / iOS App</a>
+                    <a href="<?php echo $path_prefix; ?>services/embedded-systems.php" class="mobile-submenu-link"><i class="fas fa-microchip text-purple-400 text-xs"></i>Embedded Systems</a>
+                    <a href="<?php echo $path_prefix; ?>services/saas-services.php" class="mobile-submenu-link"><i class="fas fa-cloud text-purple-400 text-xs"></i>SaaS Services</a>
+                    <a href="<?php echo $path_prefix; ?>services/project-consultation.php" class="mobile-submenu-link"><i class="fas fa-comments text-purple-400 text-xs"></i>Project Consultation</a>
+                </div>
+            </div>
+
+            <a href="<?php echo $path_prefix; ?>products.php"
+                class="mobile-nav-item block text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">Products</a>
+            <a href="<?php echo $path_prefix; ?>about.php"
+                class="mobile-nav-item block text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">About</a>
+            <a href="<?php echo $path_prefix; ?>contact.php"
+                class="mobile-nav-item block text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">Contact</a>
+        </div>
+    </nav>

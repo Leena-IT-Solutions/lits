@@ -1,0 +1,196 @@
+<?php
+$page_name = "";
+$path_prefix = "../";
+$page_title = 'Web Design & IT Services in Navi Mumbai | Leena IT Solutions';
+$page_desc = "Leena IT Solutions — IT services in Navi Mumbai since 2007. Web design, mobile app development, API integration & SaaS for Navi Mumbai's corporate and IT sectors.";
+$page_keywords = 'web design company Navi Mumbai, IT services Navi Mumbai, website development Navi Mumbai, mobile app Navi Mumbai, software company Vashi Belapur Airoli';
+$canonical_url = 'https://www.leenaitsolutions.in/city/navi-mumbai.php';
+$schema_json = <<<'EOD'
+[
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Leena IT Solutions",
+        "url": "https://www.leenaitsolutions.in",
+        "logo": "https://www.leenaitsolutions.in/lits_logo.png",
+        "description": "Expert IT company since 2007. Website Design, Web Applications, Mobile Apps, API Integration, SaaS and Embedded Systems.",
+        "foundingDate": "2007",
+        "founder": {"@type": "Person", "name": "Sandeep Rathod"},
+        "address": {"@type": "PostalAddress", "addressLocality": "Ambernath", "addressRegion": "Maharashtra", "postalCode": "421501", "addressCountry": "IN"},
+        "telephone": "+919096189183",
+        "email": "leenaitsolutions@gmail.com",
+        "areaServed": [{"@type": "City", "name": "Ambernath"}, {"@type": "City", "name": "Badlapur"}, {"@type": "City", "name": "Ulhasnagar"}, {"@type": "City", "name": "Kalyan"}, {"@type": "City", "name": "Dombivali"}, {"@type": "City", "name": "Mumbai"}, {"@type": "City", "name": "Navi Mumbai"}, {"@type": "City", "name": "Thane"}, {"@type": "City", "name": "Pune"}]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.leenaitsolutions.in/"},
+          {"@type": "ListItem", "position": 2, "name": "IT Services in Navi Mumbai", "item": "https://www.leenaitsolutions.in/city/navi-mumbai.html"}
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [{"@type":"Question","name":'Do you provide IT services in Navi Mumbai?',"acceptedAnswer":{"@type":"Answer","text":'Yes, Leena IT Solutions serves businesses in Vashi, Belapur, Airoli, Nerul, Kharghar, Sanpada and all of Navi Mumbai with web design, web applications, mobile apps, SaaS and API integration services.'}},
+          {"@type":"Question","name":'Can you build SaaS products for Navi Mumbai companies?',"acceptedAnswer":{"@type":"Answer","text":'Yes — SaaS development is one of our core strengths. We have live SaaS products in production (Payroll & Attendance, EatsOnly, Travel Management) and we build custom SaaS platforms for Navi Mumbai businesses.'}},
+          {"@type":"Question","name":'Do you handle API integration for corporate Navi Mumbai clients?',"acceptedAnswer":{"@type":"Answer","text":'Absolutely. We integrate ERP systems, payment gateways, logistics APIs, WhatsApp Business API, Tally, Salesforce and many other enterprise systems for corporate clients.'}},
+          {"@type":"Question","name":'Which areas of Navi Mumbai do you serve?',"acceptedAnswer":{"@type":"Answer","text":'We serve all of Navi Mumbai including Vashi, Belapur, Airoli, Ghansoli, Nerul, Kharghar, Sanpada, Turbhe, Kopar Khairane, Mahape and surrounding areas.'}}]
+      }
+    ]
+EOD;
+
+include $path_prefix . 'includes/header.php';
+?>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero pt-32 pb-14 text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <nav class="flex justify-center mb-4" aria-label="Breadcrumb">
+                <ol class="flex items-center gap-2 text-sm text-gray-400">
+                    <li><a href="/" class="hover:text-primary transition-colors">Home</a></li>
+                    <li><i class="fas fa-chevron-right text-[10px]"></i></li>
+                    <li class="text-primary font-semibold">IT Services in Navi Mumbai</li>
+                </ol>
+            </nav>
+            <h1 class="text-4xl sm:text-5xl font-black text-gray-900 mb-4">IT Services in <span class="text-primary">Navi Mumbai</span></h1>
+            <p class="text-gray-500 text-lg max-w-2xl mx-auto">Leena IT Solutions — your trusted local technology partner since 2007. We build websites, apps, and robust digital platforms for businesses in Navi Mumbai and across Maharashtra.</p>
+        </div>
+    </section>
+
+    <!-- WHY LITS IN NAVI MUMBAI -->
+    <section class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-primary text-sm font-bold tracking-widest uppercase">Local Expertise</span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mt-2 mb-5">Serving Navi Mumbai Businesses Since 2007</h2>
+                    <p class="text-gray-600 leading-relaxed mb-4">Based near Navi Mumbai, we proudly serve the entire Navi Mumbai commercial sector and industrial belts. We've helped retail outlets, manufacturers, hospitals, schools, and service firms in Navi Mumbai West, Navi Mumbai East, and MIDC hubs build a high-performance, responsive online brand presence.</p>
+                    <p class="text-gray-600 leading-relaxed mb-6">With 17+ years of core tech experience and a portfolio of 500+ successful developments, Leena IT Solutions (LITS) is a trusted technology partner for Navi Mumbai businesses. Founded by Sandeep Rathod, we deal with you transparently, offering outstanding direct engineer access and WhatsApp project support.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">17+ Years Local</span>
+                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">500+ Projects</span>
+                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">In-Person Meetings</span>
+                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">Full Support</span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="feature-card p-6 rounded-2xl border border-gray-100"><div class="icon-box mb-4"><i class="fas fa-map-marker-alt text-xl text-primary"></i></div><h3 class="font-black text-gray-900 mb-1">Locally Based</h3><p class="text-gray-500 text-sm">We're fully operational in this region — not a remote, uncontactable agency.</p></div>
+                    <div class="feature-card p-6 rounded-2xl border border-gray-100"><div class="icon-box mb-4"><i class="fas fa-handshake text-xl text-primary"></i></div><h3 class="font-black text-gray-900 mb-1">Direct Access</h3><p class="text-gray-500 text-sm">Talk directly to the chief developer. Clear communication, no middleman.</p></div>
+                    <div class="feature-card p-6 rounded-2xl border border-gray-100"><div class="icon-box mb-4"><i class="fas fa-rupee-sign text-xl text-primary"></i></div><h3 class="font-black text-gray-900 mb-1">Local Pricing</h3><p class="text-gray-500 text-sm">Reasonable and competitive rates scaled for Navi Mumbai business budgets.</p></div>
+                    <div class="feature-card p-6 rounded-2xl border border-gray-100"><div class="icon-box mb-4"><i class="fas fa-headset text-xl text-primary"></i></div><h3 class="font-black text-gray-900 mb-1">WhatsApp Support</h3><p class="text-gray-500 text-sm">Connect instantly on WhatsApp for support, status reports, and revisions.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES GRID -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-8">
+            <div class="text-center mb-12">
+                <span class="text-primary text-sm font-bold tracking-widest uppercase">What We Do</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mt-2 mb-3">Our Services in Navi Mumbai</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">Complete technology solutions for every business in Navi Mumbai — from eye-catching website design to cloud platforms.</p>
+                <div class="divider-line mt-5 mx-auto"></div>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <a href="../services/website-design.php" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
+                    <div class="icon-box mb-5 group-hover:bg-primary transition-colors"><i class="fas fa-globe text-xl text-primary group-hover:text-white transition-colors"></i></div>
+                    <h3 class="font-black text-gray-900 text-lg mb-2">Website Design</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Modern, responsive business websites that convert visitors into customers. Crafted precisely for your Navi Mumbai business.</p>
+                    <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="../services/web-application.php" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
+                    <div class="icon-box mb-5 group-hover:bg-primary transition-colors"><i class="fas fa-laptop-code text-xl text-primary group-hover:text-white transition-colors"></i></div>
+                    <h3 class="font-black text-gray-900 text-lg mb-2">Web Application</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Custom, secure web apps that automate and digitalize your workflows — billing, inventory, dashboards, CRM.</p>
+                    <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="../services/mobile-app.php" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
+                    <div class="icon-box mb-5 group-hover:bg-primary transition-colors"><i class="fas fa-mobile-alt text-xl text-primary group-hover:text-white transition-colors"></i></div>
+                    <h3 class="font-black text-gray-900 text-lg mb-2">Android / iOS App</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Native and cross-platform mobile apps for your business — listed successfully on Google Play and Apple App Store.</p>
+                    <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="../services/api-integration.php" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
+                    <div class="icon-box mb-5 group-hover:bg-primary transition-colors"><i class="fas fa-plug text-xl text-primary group-hover:text-white transition-colors"></i></div>
+                    <h3 class="font-black text-gray-900 text-lg mb-2">API Integration</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Connect secure payment gateways, WhatsApp Business APIs, shipping logistics modules, and SaaS tools seamlessly.</p>
+                    <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="../services/embedded-systems.php" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
+                    <div class="icon-box mb-5 group-hover:bg-primary transition-colors"><i class="fas fa-microchip text-xl text-primary group-hover:text-white transition-colors"></i></div>
+                    <h3 class="font-black text-gray-900 text-lg mb-2">Embedded Systems</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Custom hardware microcontroller programming, firmware development, and industrial IoT designs for factories.</p>
+                    <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="../services/saas-services.php" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
+                    <div class="icon-box mb-5 group-hover:bg-primary transition-colors"><i class="fas fa-cloud text-xl text-primary group-hover:text-white transition-colors"></i></div>
+                    <h3 class="font-black text-gray-900 text-lg mb-2">SaaS Services</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Multi-tenant software platforms, subscription portals, recurring billing systems built to scale with ease.</p>
+                    <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AREAS COVERED -->
+    <section class="py-14 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-8 text-center">
+            <span class="text-primary text-sm font-bold tracking-widest uppercase">Coverage</span>
+            <h2 class="text-3xl font-black text-gray-900 mt-2 mb-3">We Also Serve Nearby Cities</h2>
+            <p class="text-gray-500 mb-8 max-w-xl mx-auto">Providing expert web development and IT solutions across the entire Kalyan-Badlapur-Mumbai-Pune region.</p>
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="ambernath.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Ambernath</a>
+                <a href="badlapur.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Badlapur</a>
+                <a href="ulhasnagar.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Ulhasnagar</a>
+                <a href="kalyan.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Kalyan</a>
+                <a href="dombivali.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Dombivali</a>
+                <a href="thane.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Thane</a>
+                <a href="mumbai.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Mumbai</a>
+                <a href="pune.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Pune</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-8">
+            <div class="text-center mb-10">
+                <span class="text-primary text-sm font-bold tracking-widest uppercase">FAQ</span>
+                <h2 class="text-3xl font-black text-gray-900 mt-2">Frequently Asked Questions</h2>
+            </div>
+            <div class="space-y-4">
+                <details class="bg-white rounded-2xl border border-gray-100 p-6 group">
+                    <summary class="font-black text-gray-900 cursor-pointer list-none flex items-center justify-between">Do you provide IT services in Navi Mumbai?<i class="fas fa-chevron-down text-primary text-sm transition-transform group-open:rotate-180"></i></summary>
+                    <p class="text-gray-600 text-sm leading-relaxed mt-4">Yes, Leena IT Solutions serves businesses in Vashi, Belapur, Airoli, Nerul, Kharghar, Sanpada and all of Navi Mumbai with web design, web applications, mobile apps, SaaS and API integration services.</p>
+                </details>
+                <details class="bg-white rounded-2xl border border-gray-100 p-6 group">
+                    <summary class="font-black text-gray-900 cursor-pointer list-none flex items-center justify-between">Can you build SaaS products for Navi Mumbai companies?<i class="fas fa-chevron-down text-primary text-sm transition-transform group-open:rotate-180"></i></summary>
+                    <p class="text-gray-600 text-sm leading-relaxed mt-4">Yes — SaaS development is one of our core strengths. We have live SaaS products in production (Payroll & Attendance, EatsOnly, Travel Management) and we build custom SaaS platforms for Navi Mumbai businesses.</p>
+                </details>
+                <details class="bg-white rounded-2xl border border-gray-100 p-6 group">
+                    <summary class="font-black text-gray-900 cursor-pointer list-none flex items-center justify-between">Do you handle API integration for corporate Navi Mumbai clients?<i class="fas fa-chevron-down text-primary text-sm transition-transform group-open:rotate-180"></i></summary>
+                    <p class="text-gray-600 text-sm leading-relaxed mt-4">Absolutely. We integrate ERP systems, payment gateways, logistics APIs, WhatsApp Business API, Tally, Salesforce and many other enterprise systems for corporate clients.</p>
+                </details>
+                <details class="bg-white rounded-2xl border border-gray-100 p-6 group">
+                    <summary class="font-black text-gray-900 cursor-pointer list-none flex items-center justify-between">Which areas of Navi Mumbai do you serve?<i class="fas fa-chevron-down text-primary text-sm transition-transform group-open:rotate-180"></i></summary>
+                    <p class="text-gray-600 text-sm leading-relaxed mt-4">We serve all of Navi Mumbai including Vashi, Belapur, Airoli, Ghansoli, Nerul, Kharghar, Sanpada, Turbhe, Kopar Khairane, Mahape and surrounding areas.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner py-16 text-white text-center">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-3xl sm:text-4xl font-black mb-4">Ready to Grow Your Navi Mumbai Business Online?</h2>
+            <p class="text-white/80 text-lg mb-8">Get a free, transparent technical discussion with our expert local team. No commitment, no complex tech jargon.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="../contact.php" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-8 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg"><i class="fas fa-rocket"></i> Get Free Quote</a>
+                <a href="tel:+919096189183" class="inline-flex items-center gap-2 border-2 border-white/50 text-white font-semibold px-8 py-4 rounded-full hover:bg-white/10 transition-all"><i class="fas fa-phone"></i> Call Now</a>
+            </div>
+        </div>
+    </section>
+
+<?php include $path_prefix . 'includes/footer.php'; ?>
