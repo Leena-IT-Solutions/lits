@@ -39,6 +39,7 @@ if (!isset($path_prefix)) $path_prefix = "";
                         <li><a href="<?php echo $path_prefix; ?>about.php" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>About Us</a></li>
                         <li><a href="<?php echo $path_prefix; ?>products.php" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>Products</a></li>
                         <li><a href="<?php echo $path_prefix; ?>contact.php" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>Contact</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>privacy.php" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>Privacy Policy</a></li>
                     </ul>
                 </div>
 
