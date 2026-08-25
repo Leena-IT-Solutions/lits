@@ -2,8 +2,12 @@
 module.exports = {
   content: [
     './*.html',
+    './*.php',
+    './includes/*.php',
     './services/*.html',
+    './services/*.php',
     './city/*.html',
+    './city/*.php',
     './assets/js/*.js',
   ],
   theme: {
