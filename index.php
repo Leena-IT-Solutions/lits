@@ -883,10 +883,10 @@ include $path_prefix . 'includes/header.php';
                             <textarea id="form-message" required rows="4" placeholder="Tell us about your project..."
                                 class="form-input resize-none"></textarea>
                         </div>
-                        <button type="submit" id="submit-btn"
-                            class="w-full bg-primary text-white font-bold py-4 px-8 rounded-xl hover:bg-primary-d transition-all transform hover:scale-[1.02] shadow-lg shadow-slate-900/10 flex items-center justify-center gap-2 text-base">
-                            <i class="fas fa-paper-plane"></i>
-                            <span>Send Message</span>
+                        <button type="submit" id="submit-btn" disabled
+                            class="w-full bg-primary text-white font-bold py-4 px-8 rounded-xl hover:bg-primary-d transition-all transform hover:scale-[1.02] shadow-lg shadow-slate-900/10 disabled:bg-slate-200 disabled:text-slate-500 disabled:shadow-none disabled:cursor-not-allowed disabled:hover:scale-100 flex items-center justify-center gap-2 text-base">
+                            <i class="fas fa-lock"></i>
+                            <span>Verify WhatsApp OTP to Send Message</span>
                         </button>
                         <div id="form-status" class="hidden text-center py-3 px-4 rounded-xl font-semibold text-sm">
                         </div>

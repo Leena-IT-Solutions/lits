@@ -118,7 +118,7 @@ if (!isset($path_prefix)) $path_prefix = "";
         <span class="wa-tooltip">Chat on WhatsApp</span>
     </a>
 
-    <script src="<?php echo $path_prefix; ?>assets/js/main.js?v=4"></script>
+    <script src="<?php echo $path_prefix; ?>assets/js/main.js?v=5"></script>
 </body>
 
 </html>

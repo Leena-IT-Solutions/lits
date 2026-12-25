@@ -301,10 +301,19 @@ function startOtpCooldown(seconds) {
     }, 1000);
 }
 
+function setSubmitLocked(locked) {
+    if (!submitBtn) return;
+    submitBtn.disabled = locked;
+    submitBtn.innerHTML = locked
+        ? '<i class="fas fa-lock"></i><span>Verify WhatsApp OTP to Send Message</span>'
+        : '<i class="fas fa-paper-plane"></i><span>Send Message</span>';
+}
+
 function resetPhoneVerification() {
     phoneVerificationToken = '';
     verifiedPhoneRaw = '';
     clearInterval(otpCooldownTimer);
+    setSubmitLocked(true);
 
     if (phoneInput) {
         phoneInput.readOnly = false;
@@ -418,6 +427,7 @@ async function confirmWhatsAppOtp() {
                 phoneVerifiedBadge.classList.remove('hidden');
                 phoneVerifiedBadge.classList.add('inline-flex');
             }
+            setSubmitLocked(false);
             if (formStatus) formStatus.classList.add('hidden');
         } else {
             throw new Error(result.error || 'Invalid OTP. Please try again.');
@@ -526,6 +536,7 @@ if (contactForm) {
                 showStatus('success', 'Your verified enquiry was sent! We will get back to you shortly.');
                 contactForm.reset();
                 resetPhoneVerification();
+                return;
             } else {
                 throw new Error(result.error || 'Could not send message. Please email us directly at leenaitsolutions@gmail.com');
             }
@@ -534,9 +545,9 @@ if (contactForm) {
             showStatus('error', err.message || 'Could not send message. Please email us directly at leenaitsolutions@gmail.com');
         }
 
-        if (submitBtn) {
-            submitBtn.disabled = false;
-            submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i><span>Send Message</span>';
-        }
+        setSubmitLocked(!phoneVerificationToken);
     });
 }
+
+// Ensure submit button starts locked on page load until OTP is verified
+setSubmitLocked(true);

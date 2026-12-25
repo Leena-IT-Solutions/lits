@@ -85,10 +85,11 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
     exit;
 }
 
-// Enforce WhatsApp OTP verification token
+// Enforce WhatsApp OTP verification token (and prevent single-token replay)
 $normalizedPhone = litsNormalizePhone($phone);
 $secret = litsGetOtpSecret($env);
-if ($normalizedPhone === '' || !litsVerifyPhoneToken($normalizedPhone, $verificationToken, $secret)) {
+$usedTokenFile = sys_get_temp_dir() . '/lits_used_tok_' . md5($verificationToken) . '.lock';
+if ($normalizedPhone === '' || file_exists($usedTokenFile) || !litsVerifyPhoneToken($normalizedPhone, $verificationToken, $secret)) {
     http_response_code(422);
     echo json_encode(['success' => false, 'error' => 'Please verify your phone number via WhatsApp OTP before submitting.']);
     exit;
@@ -151,6 +152,7 @@ curl_close($ch);
 if ($httpCode === 200) {
     $timestamps[] = $now;
     @file_put_contents($rateFile, json_encode($timestamps));
+    @file_put_contents($usedTokenFile, (string) $now);
     echo json_encode(['success' => true]);
 } else {
     $errorMsg = "Mailgun API returned code {$httpCode}";
