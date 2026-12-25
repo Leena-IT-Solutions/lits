@@ -1,7 +1,7 @@
 # Options
 Options -MultiViews -Indexes
 
-# Block access to hidden files and directories (.git, .env, .claude, etc.)
+# Block access to hidden files and directories (.git, .env, .claude, etc.) except api/.fcm_token_cache.json internal PHP access
 <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteRule "(^|/)\.(?!well-known/)" - [F,L]
@@ -18,7 +18,8 @@ RewriteEngine On
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-# Force WWW
+# Force WWW (exempt api, version.json, app-release.apk so mobile app OTA updates and polling never get 301 redirected)
+RewriteCond %{REQUEST_URI} !^/(api|version\.json|app-release\.apk) [NC]
 RewriteCond %{HTTP_HOST} !^www\. [NC]
 RewriteRule ^(.*)$ https://www.leenaitsolutions.in%{REQUEST_URI} [L,R=301]
 
@@ -31,7 +32,8 @@ RewriteRule ^ / [R=301,L]
 RewriteCond %{THE_REQUEST} \s/+(.+)\.html[\s?] [NC]
 RewriteRule ^ /%1 [R=301,L]
 
-# Redirect direct requests for .php to clean extensionless URLs
+# Redirect direct requests for .php to clean extensionless URLs (except api)
+RewriteCond %{REQUEST_URI} !^/api/ [NC]
 RewriteCond %{THE_REQUEST} \s/+(.+)\.php[\s?] [NC]
 RewriteRule ^ /%1 [R=301,L]
 
