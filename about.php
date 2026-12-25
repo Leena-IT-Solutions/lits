@@ -2,7 +2,7 @@
 $page_name = "about";
 $path_prefix = "";
 $page_title = 'About Us | Leena IT Solutions — IT Company Since 2007, Ambernath, Thane';
-$page_desc = 'Learn about Leena IT Solutions (LITS) — an IT company founded in 2007 by Sandeep Rathod in Ambernath, Thane. 500+ projects, 17+ years of expertise in web design, mobile apps, and embedded systems across Maharashtra.';
+$page_desc = 'Learn about Leena IT Solutions (LITS) — an IT company founded in 2007 by Sandeep Rathod in Ambernath, Thane. 500+ projects, 19+ years of expertise in web design, mobile apps, and embedded systems across Maharashtra.';
 $page_keywords = 'about Leena IT Solutions, LITS Ambernath, IT company Thane, web development company Maharashtra, Sandeep Rathod, IT company since 2007, technology company Ambernath';
 $canonical_url = 'https://www.leenaitsolutions.in/about';
 $schema_json = <<<'EOD'
@@ -133,7 +133,7 @@ include $path_prefix . 'includes/header.php';
                     <div class="text-gray-500 text-sm font-semibold">Projects Completed</div>
                 </div>
                 <div class="stat-card bg-white rounded-2xl p-6 text-center border border-purple-100 hover:border-purple-300 shadow-sm">
-                    <div class="text-4xl font-black text-primary mb-1" id="counter-years">17+</div>
+                    <div class="text-4xl font-black text-primary mb-1" id="counter-years">19+</div>
                     <div class="text-gray-500 text-sm font-semibold">Years of Experience</div>
                 </div>
                 <div class="stat-card bg-white rounded-2xl p-6 text-center border border-purple-100 hover:border-purple-300 shadow-sm">

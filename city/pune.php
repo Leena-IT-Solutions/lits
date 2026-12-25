@@ -35,7 +35,7 @@ $schema_json = <<<'EOD'
         "mainEntity": [{"@type":"Question","name":'Do you provide IT services in Pune?',"acceptedAnswer":{"@type":"Answer","text":'Yes, Leena IT Solutions serves Pune businesses and startups with web design, web applications, mobile apps, SaaS development, API integration and project consultation. We serve clients across Hinjewadi, Baner, Kothrud, Viman Nagar, Pune Camp, Hadapsar and beyond.'}},
           {"@type":"Question","name":'Can you help Pune startups build their MVP?',"acceptedAnswer":{"@type":"Answer","text":'Yes, startup MVP development is a core service. We take your product idea from concept to a working prototype — handling UI/UX design, backend, mobile and web frontend, and helping you go to market faster.'}},
           {"@type":"Question","name":'Do you offer project consultation in Pune?',"acceptedAnswer":{"@type":"Answer","text":'Absolutely. Our Project Consultation service is ideal for Pune entrepreneurs and product managers who need expert guidance on technology stack, architecture, cost estimation and build vs. buy decisions before committing budget.'}},
-          {"@type":"Question","name":'What makes Leena IT Solutions different from Pune IT companies?',"acceptedAnswer":{"@type":"Answer","text":"With 17+ years of experience and a genuine full-service capability (web, mobile, embedded, SaaS, API) under one roof, we offer depth that most single-service Pune agencies can't match — at competitive rates with personal attention."}}]
+          {"@type":"Question","name":'What makes Leena IT Solutions different from Pune IT companies?',"acceptedAnswer":{"@type":"Answer","text":"With 19+ years of experience and a genuine full-service capability (web, mobile, embedded, SaaS, API) under one roof, we offer depth that most single-service Pune agencies can't match — at competitive rates with personal attention."}}]
       }
     ]
 EOD;
@@ -66,9 +66,9 @@ include $path_prefix . 'includes/header.php';
                     <span class="text-primary text-sm font-bold tracking-widest uppercase">Local Expertise</span>
                     <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mt-2 mb-5">Serving Pune Businesses Since 2007</h2>
                     <p class="text-gray-600 leading-relaxed mb-4">Based near Pune, we proudly serve the entire Pune commercial sector and industrial belts. We've helped retail outlets, manufacturers, hospitals, schools, and service firms in Pune West, Pune East, and MIDC hubs build a high-performance, responsive online brand presence.</p>
-                    <p class="text-gray-600 leading-relaxed mb-6">With 17+ years of core tech experience and a portfolio of 500+ successful developments, Leena IT Solutions (LITS) is a trusted technology partner for Pune businesses. Founded by Sandeep Rathod, we deal with you transparently, offering outstanding direct engineer access and WhatsApp project support.</p>
+                    <p class="text-gray-600 leading-relaxed mb-6">With 19+ years of core tech experience and a portfolio of 500+ successful developments, Leena IT Solutions (LITS) is a trusted technology partner for Pune businesses. Founded by Sandeep Rathod, we deal with you transparently, offering outstanding direct engineer access and WhatsApp project support.</p>
                     <div class="flex flex-wrap gap-3">
-                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">17+ Years Local</span>
+                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">19+ Years Local</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">500+ Projects</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">In-Person Meetings</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">Full Support</span>
@@ -175,7 +175,7 @@ include $path_prefix . 'includes/header.php';
                 </details>
                 <details class="bg-white rounded-2xl border border-gray-100 p-6 group">
                     <summary class="font-black text-gray-900 cursor-pointer list-none flex items-center justify-between">What makes Leena IT Solutions different from Pune IT companies?<i class="fas fa-chevron-down text-primary text-sm transition-transform group-open:rotate-180"></i></summary>
-                    <p class="text-gray-600 text-sm leading-relaxed mt-4">With 17+ years of experience and a genuine full-service capability (web, mobile, embedded, SaaS, API) under one roof, we offer depth that most single-service Pune agencies can't match — at competitive rates with personal attention.</p>
+                    <p class="text-gray-600 text-sm leading-relaxed mt-4">With 19+ years of experience and a genuine full-service capability (web, mobile, embedded, SaaS, API) under one roof, we offer depth that most single-service Pune agencies can't match — at competitive rates with personal attention.</p>
                 </details>
             </div>
         </div>

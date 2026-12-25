@@ -2,7 +2,7 @@
 $page_name = "services";
 $path_prefix = "../";
 $page_title = 'API Integration Services in Ambernath, Thane | Leena IT Solutions';
-$page_desc = 'Professional API integration services in Ambernath, Thane, Maharashtra. Connect payment gateways, SMS APIs, third-party services, and build custom REST APIs. Leena IT Solutions — 17+ years experience.';
+$page_desc = 'Professional API integration services in Ambernath, Thane, Maharashtra. Connect payment gateways, SMS APIs, third-party services, and build custom REST APIs. Leena IT Solutions — 19+ years experience.';
 $page_keywords = 'API integration Ambernath, payment gateway integration Thane, REST API development Maharashtra, third party API integration, WhatsApp API integration, SMS API integration, LITS API services';
 $canonical_url = 'https://www.leenaitsolutions.in/services/api-integration';
 $schema_json = <<<'EOD'

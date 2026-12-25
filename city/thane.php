@@ -34,7 +34,7 @@ $schema_json = <<<'EOD'
         "@type": "FAQPage",
         "mainEntity": [{"@type":"Question","name":'Do you provide IT services in Thane?',"acceptedAnswer":{"@type":"Answer","text":'Yes, Leena IT Solutions serves businesses across Thane — including Thane West, Thane East, Hiranandani, Wagle Estate, Majiwada, Manpada and surrounding areas — with comprehensive web design, app development and IT services.'}},
           {"@type":"Question","name":'Can you develop a startup product in Thane?',"acceptedAnswer":{"@type":"Answer","text":'Absolutely. We work with Thane-based startups to build their MVP (Minimum Viable Product), mobile apps and SaaS platforms. We offer consultation, design, development and ongoing support.'}},
-          {"@type":"Question","name":'Which web design company is best in Thane?',"acceptedAnswer":{"@type":"Answer","text":'Leena IT Solutions is a highly experienced IT company with 17+ years and 500+ projects — offering web design, web applications, mobile apps, API integration, SaaS and embedded systems all under one roof. We serve clients across Thane and the entire Mumbai Metropolitan Region.'}},
+          {"@type":"Question","name":'Which web design company is best in Thane?',"acceptedAnswer":{"@type":"Answer","text":'Leena IT Solutions is a highly experienced IT company with 19+ years and 500+ projects — offering web design, web applications, mobile apps, API integration, SaaS and embedded systems all under one roof. We serve clients across Thane and the entire Mumbai Metropolitan Region.'}},
           {"@type":"Question","name":'Do you build real estate websites in Thane?',"acceptedAnswer":{"@type":"Answer","text":"Yes, we build professional real estate websites with property listings, virtual tours, inquiry forms, CRM integration and WhatsApp lead capture — ideal for Thane's active real estate market."}}]
       }
     ]
@@ -66,9 +66,9 @@ include $path_prefix . 'includes/header.php';
                     <span class="text-primary text-sm font-bold tracking-widest uppercase">Local Expertise</span>
                     <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mt-2 mb-5">Serving Thane Businesses Since 2007</h2>
                     <p class="text-gray-600 leading-relaxed mb-4">Based near Thane, we proudly serve the entire Thane commercial sector and industrial belts. We've helped retail outlets, manufacturers, hospitals, schools, and service firms in Thane West, Thane East, and MIDC hubs build a high-performance, responsive online brand presence.</p>
-                    <p class="text-gray-600 leading-relaxed mb-6">With 17+ years of core tech experience and a portfolio of 500+ successful developments, Leena IT Solutions (LITS) is a trusted technology partner for Thane businesses. Founded by Sandeep Rathod, we deal with you transparently, offering outstanding direct engineer access and WhatsApp project support.</p>
+                    <p class="text-gray-600 leading-relaxed mb-6">With 19+ years of core tech experience and a portfolio of 500+ successful developments, Leena IT Solutions (LITS) is a trusted technology partner for Thane businesses. Founded by Sandeep Rathod, we deal with you transparently, offering outstanding direct engineer access and WhatsApp project support.</p>
                     <div class="flex flex-wrap gap-3">
-                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">17+ Years Local</span>
+                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">19+ Years Local</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">500+ Projects</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">In-Person Meetings</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">Full Support</span>
@@ -171,7 +171,7 @@ include $path_prefix . 'includes/header.php';
                 </details>
                 <details class="bg-white rounded-2xl border border-gray-100 p-6 group">
                     <summary class="font-black text-gray-900 cursor-pointer list-none flex items-center justify-between">Which web design company is best in Thane?<i class="fas fa-chevron-down text-primary text-sm transition-transform group-open:rotate-180"></i></summary>
-                    <p class="text-gray-600 text-sm leading-relaxed mt-4">Leena IT Solutions is a highly experienced IT company with 17+ years and 500+ projects — offering web design, web applications, mobile apps, API integration, SaaS and embedded systems all under one roof. We serve clients across Thane and the entire Mumbai Metropolitan Region.</p>
+                    <p class="text-gray-600 text-sm leading-relaxed mt-4">Leena IT Solutions is a highly experienced IT company with 19+ years and 500+ projects — offering web design, web applications, mobile apps, API integration, SaaS and embedded systems all under one roof. We serve clients across Thane and the entire Mumbai Metropolitan Region.</p>
                 </details>
                 <details class="bg-white rounded-2xl border border-gray-100 p-6 group">
                     <summary class="font-black text-gray-900 cursor-pointer list-none flex items-center justify-between">Do you build real estate websites in Thane?<i class="fas fa-chevron-down text-primary text-sm transition-transform group-open:rotate-180"></i></summary>

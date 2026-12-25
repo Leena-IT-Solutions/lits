@@ -66,9 +66,9 @@ include $path_prefix . 'includes/header.php';
                     <span class="text-primary text-sm font-bold tracking-widest uppercase">Local Expertise</span>
                     <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mt-2 mb-5">Serving Dombivali Businesses Since 2007</h2>
                     <p class="text-gray-600 leading-relaxed mb-4">Based near Dombivali, we proudly serve the entire Dombivali commercial sector and industrial belts. We've helped retail outlets, manufacturers, hospitals, schools, and service firms in Dombivali West, Dombivali East, and MIDC hubs build a high-performance, responsive online brand presence.</p>
-                    <p class="text-gray-600 leading-relaxed mb-6">With 17+ years of core tech experience and a portfolio of 500+ successful developments, Leena IT Solutions (LITS) is a trusted technology partner for Dombivali businesses. Founded by Sandeep Rathod, we deal with you transparently, offering outstanding direct engineer access and WhatsApp project support.</p>
+                    <p class="text-gray-600 leading-relaxed mb-6">With 19+ years of core tech experience and a portfolio of 500+ successful developments, Leena IT Solutions (LITS) is a trusted technology partner for Dombivali businesses. Founded by Sandeep Rathod, we deal with you transparently, offering outstanding direct engineer access and WhatsApp project support.</p>
                     <div class="flex flex-wrap gap-3">
-                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">17+ Years Local</span>
+                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">19+ Years Local</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">500+ Projects</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">In-Person Meetings</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">Full Support</span>

@@ -35,7 +35,7 @@ $schema_json = <<<'EOD'
         "mainEntity": [{"@type":"Question","name":'Do you provide web design services in Ulhasnagar?',"acceptedAnswer":{"@type":"Answer","text":'Yes, Leena IT Solutions has served Ulhasnagar businesses from our Ambernath office since 2007. We specialize in e-commerce development, business websites and mobile apps — ideal for the trading-focused Ulhasnagar market.'}},
           {"@type":"Question","name":'Can you build an e-commerce website for my Ulhasnagar shop?',"acceptedAnswer":{"@type":"Answer","text":'Absolutely. We build fully functional e-commerce websites with product catalogs, payment gateways (Razorpay, PayU), order management and WhatsApp integration — perfect for Ulhasnagar wholesale and retail businesses.'}},
           {"@type":"Question","name":'How much does an e-commerce website cost in Ulhasnagar?',"acceptedAnswer":{"@type":"Answer","text":'A basic e-commerce website starts from ₹20,000–₹35,000 with 50–100 products. Larger stores with advanced features range from ₹40,000–₹1,00,000. Contact us for a detailed quote.'}},
-          {"@type":"Question","name":'Which IT company is best for Ulhasnagar traders?',"acceptedAnswer":{"@type":"Answer","text":'Leena IT Solutions is highly experienced in building e-commerce and digital solutions for trading businesses — with 17+ years of experience and 500+ projects. We understand what Ulhasnagar traders need to compete online.'}}]
+          {"@type":"Question","name":'Which IT company is best for Ulhasnagar traders?',"acceptedAnswer":{"@type":"Answer","text":'Leena IT Solutions is highly experienced in building e-commerce and digital solutions for trading businesses — with 19+ years of experience and 500+ projects. We understand what Ulhasnagar traders need to compete online.'}}]
       }
     ]
 EOD;
@@ -66,9 +66,9 @@ include $path_prefix . 'includes/header.php';
                     <span class="text-primary text-sm font-bold tracking-widest uppercase">Local Expertise</span>
                     <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mt-2 mb-5">Serving Ulhasnagar Businesses Since 2007</h2>
                     <p class="text-gray-600 leading-relaxed mb-4">Based near Ulhasnagar, we proudly serve the entire Ulhasnagar commercial sector and industrial belts. We've helped retail outlets, manufacturers, hospitals, schools, and service firms in Ulhasnagar West, Ulhasnagar East, and MIDC hubs build a high-performance, responsive online brand presence.</p>
-                    <p class="text-gray-600 leading-relaxed mb-6">With 17+ years of core tech experience and a portfolio of 500+ successful developments, Leena IT Solutions (LITS) is a trusted technology partner for Ulhasnagar businesses. Founded by Sandeep Rathod, we deal with you transparently, offering outstanding direct engineer access and WhatsApp project support.</p>
+                    <p class="text-gray-600 leading-relaxed mb-6">With 19+ years of core tech experience and a portfolio of 500+ successful developments, Leena IT Solutions (LITS) is a trusted technology partner for Ulhasnagar businesses. Founded by Sandeep Rathod, we deal with you transparently, offering outstanding direct engineer access and WhatsApp project support.</p>
                     <div class="flex flex-wrap gap-3">
-                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">17+ Years Local</span>
+                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">19+ Years Local</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">500+ Projects</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">In-Person Meetings</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">Full Support</span>
@@ -175,7 +175,7 @@ include $path_prefix . 'includes/header.php';
                 </details>
                 <details class="bg-white rounded-2xl border border-gray-100 p-6 group">
                     <summary class="font-black text-gray-900 cursor-pointer list-none flex items-center justify-between">Which IT company is best for Ulhasnagar traders?<i class="fas fa-chevron-down text-primary text-sm transition-transform group-open:rotate-180"></i></summary>
-                    <p class="text-gray-600 text-sm leading-relaxed mt-4">Leena IT Solutions is highly experienced in building e-commerce and digital solutions for trading businesses — with 17+ years of experience and 500+ projects. We understand what Ulhasnagar traders need to compete online.</p>
+                    <p class="text-gray-600 text-sm leading-relaxed mt-4">Leena IT Solutions is highly experienced in building e-commerce and digital solutions for trading businesses — with 19+ years of experience and 500+ projects. We understand what Ulhasnagar traders need to compete online.</p>
                 </details>
             </div>
         </div>

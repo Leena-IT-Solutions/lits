@@ -81,9 +81,9 @@ if (navbar) {
 const taglineEl = document.getElementById('hero-tagline');
 if (taglineEl) {
     const taglines = [
-        'Transforming Ideas into Digital Excellence',
-        '500+ Projects. 17+ Years. Endless Innovation.',
-        'Your Trusted Technology Partner, Every Step.'
+        'Transforming Ideas into Scalable Digital Products',
+        '500+ Projects · 19+ Years · Proven SaaS & Mobile Engineering',
+        'Your Trusted Technology Partner in Maharashtra & Beyond'
     ];
     let taglineIndex = 0;
 
@@ -114,6 +114,9 @@ if (taglineEl) {
 (function initParticles() {
     const canvas = document.getElementById('particle-canvas');
     if (!canvas) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        return;
+    }
     const ctx = canvas.getContext('2d');
 
     function resize() {
@@ -206,8 +209,8 @@ if (aboutSection) {
     const counterObserver = new IntersectionObserver(entries => {
         if (entries[0].isIntersecting && !countersRun) {
             countersRun = true;
-            animateCount(document.getElementById('counter-projects'), 500, '+', 2000);
-            animateCount(document.getElementById('counter-years'),    17,  '+', 1500);
+            animateCount(document.getElementById('counter-projects'), 500, '+', 1800);
+            animateCount(document.getElementById('counter-years'),    19,  '+', 1400);
         }
     }, { threshold: 0.25 });
     counterObserver.observe(aboutSection);

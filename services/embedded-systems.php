@@ -107,7 +107,7 @@ include $path_prefix . 'includes/header.php';
                         <div class="process-step">
                             <div class="process-num"><i class="fas fa-check text-sm"></i></div>
                             <div>
-                                <h4 class="font-black text-gray-900 mb-1">17+ Years of Core Expertise</h4>
+                                <h4 class="font-black text-gray-900 mb-1">19+ Years of Core Expertise</h4>
                                 <p class="text-gray-500 text-sm leading-relaxed">Our deep technical expertise in hardware, microcontrollers, and low-level firmware goes back to our inception in 2007.</p>
                             </div>
                         </div>

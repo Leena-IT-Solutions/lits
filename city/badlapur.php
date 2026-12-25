@@ -34,7 +34,7 @@ $schema_json = <<<'EOD'
         "@type": "FAQPage",
         "mainEntity": [{"@type":"Question","name":'Do you provide web design services in Badlapur?',"acceptedAnswer":{"@type":"Answer","text":'Yes, Leena IT Solutions serves Badlapur from our nearby Ambernath office. We provide website design, web apps, mobile apps and IT services to businesses across Badlapur, Tilaknagar, Kulgaon and surrounding areas.'}},
           {"@type":"Question","name":'How much does a website cost in Badlapur?',"acceptedAnswer":{"@type":"Answer","text":'A basic business website for a Badlapur shop or service starts from ₹8,000–₹15,000. E-commerce websites range from ₹20,000–₹60,000. Contact us for a free quote specific to your needs.'}},
-          {"@type":"Question","name":'Which is the best IT company near Badlapur?',"acceptedAnswer":{"@type":"Answer","text":'Leena IT Solutions, based in Ambernath (5 km from Badlapur), is one of the most experienced IT firms in the area — established in 2007 with 17+ years and 500+ projects. We offer a full range of services from web design to embedded systems.'}},
+          {"@type":"Question","name":'Which is the best IT company near Badlapur?',"acceptedAnswer":{"@type":"Answer","text":'Leena IT Solutions, based in Ambernath (5 km from Badlapur), is one of the most experienced IT firms in the area — established in 2007 with 19+ years and 500+ projects. We offer a full range of services from web design to embedded systems.'}},
           {"@type":"Question","name":'Do you visit clients in Badlapur?',"acceptedAnswer":{"@type":"Answer","text":'Yes, we regularly meet clients in Badlapur. Call or WhatsApp +91 9096 189183 to schedule a meeting at your location or at our Ambernath office.'}}]
       }
     ]
@@ -66,9 +66,9 @@ include $path_prefix . 'includes/header.php';
                     <span class="text-primary text-sm font-bold tracking-widest uppercase">Local Expertise</span>
                     <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mt-2 mb-5">Serving Badlapur Businesses Since 2007</h2>
                     <p class="text-gray-600 leading-relaxed mb-4">Based near Badlapur, we proudly serve the entire Badlapur commercial sector and industrial belts. We've helped retail outlets, manufacturers, hospitals, schools, and service firms in Badlapur West, Badlapur East, and MIDC hubs build a high-performance, responsive online brand presence.</p>
-                    <p class="text-gray-600 leading-relaxed mb-6">With 17+ years of core tech experience and a portfolio of 500+ successful developments, Leena IT Solutions (LITS) is a trusted technology partner for Badlapur businesses. Founded by Sandeep Rathod, we deal with you transparently, offering outstanding direct engineer access and WhatsApp project support.</p>
+                    <p class="text-gray-600 leading-relaxed mb-6">With 19+ years of core tech experience and a portfolio of 500+ successful developments, Leena IT Solutions (LITS) is a trusted technology partner for Badlapur businesses. Founded by Sandeep Rathod, we deal with you transparently, offering outstanding direct engineer access and WhatsApp project support.</p>
                     <div class="flex flex-wrap gap-3">
-                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">17+ Years Local</span>
+                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">19+ Years Local</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">500+ Projects</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">In-Person Meetings</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">Full Support</span>
@@ -171,7 +171,7 @@ include $path_prefix . 'includes/header.php';
                 </details>
                 <details class="bg-white rounded-2xl border border-gray-100 p-6 group">
                     <summary class="font-black text-gray-900 cursor-pointer list-none flex items-center justify-between">Which is the best IT company near Badlapur?<i class="fas fa-chevron-down text-primary text-sm transition-transform group-open:rotate-180"></i></summary>
-                    <p class="text-gray-600 text-sm leading-relaxed mt-4">Leena IT Solutions, based in Ambernath (5 km from Badlapur), is one of the most experienced IT firms in the area — established in 2007 with 17+ years and 500+ projects. We offer a full range of services from web design to embedded systems.</p>
+                    <p class="text-gray-600 text-sm leading-relaxed mt-4">Leena IT Solutions, based in Ambernath (5 km from Badlapur), is one of the most experienced IT firms in the area — established in 2007 with 19+ years and 500+ projects. We offer a full range of services from web design to embedded systems.</p>
                 </details>
                 <details class="bg-white rounded-2xl border border-gray-100 p-6 group">
                     <summary class="font-black text-gray-900 cursor-pointer list-none flex items-center justify-between">Do you visit clients in Badlapur?<i class="fas fa-chevron-down text-primary text-sm transition-transform group-open:rotate-180"></i></summary>

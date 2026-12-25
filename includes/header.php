@@ -85,14 +85,14 @@ $contact_active = ($page_name == "contact") ? "active" : "";
 
                 <!-- LEFT: Logo + Name -->
                 <a href="/" class="flex items-center gap-3">
-                    <img src="<?php echo $path_prefix; ?>lits_logo.png" alt="Leena IT Solutions Logo" class="h-9 w-auto drop-shadow-lg">
+                    <img src="<?php echo $path_prefix; ?>lits_logo.png" alt="Leena IT Solutions Logo" width="36" height="36" class="h-9 w-auto drop-shadow-lg">
                     <div class="text-white font-black text-base tracking-tight leading-tight">
                         Leena IT Solutions
                     </div>
                 </a>
 
                 <!-- RIGHT: Nav links -->
-                <div class="hidden md:flex items-center space-x-7">
+                <div class="hidden md:flex items-center space-x-6 lg:space-x-7">
                     <a href="/"
                         class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $home_active; ?>">Home</a>
 
@@ -119,6 +119,11 @@ $contact_active = ($page_name == "contact") ? "active" : "";
                         class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $about_active; ?>">About</a>
                     <a href="<?php echo $path_prefix; ?>contact"
                         class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $contact_active; ?>">Contact</a>
+
+                    <a href="<?php echo $path_prefix; ?>contact"
+                        class="inline-flex items-center gap-2 bg-white text-primary font-extrabold text-xs tracking-wider uppercase px-4 py-2.5 rounded-full shadow-md hover:bg-purple-50 hover:scale-105 transition-all">
+                        <i class="fas fa-rocket text-[11px]"></i> Get a Quote
+                    </a>
                 </div>
 
                 <!-- Mobile hamburger -->
@@ -158,5 +163,11 @@ $contact_active = ($page_name == "contact") ? "active" : "";
                 class="mobile-nav-item block text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">About</a>
             <a href="<?php echo $path_prefix; ?>contact"
                 class="mobile-nav-item block text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">Contact</a>
+            <div class="pt-2 px-2">
+                <a href="<?php echo $path_prefix; ?>contact"
+                    class="mobile-nav-item flex items-center justify-center gap-2 w-full bg-white text-primary font-extrabold py-3 px-4 rounded-xl shadow-md text-sm">
+                    <i class="fas fa-rocket"></i> Get a Free Quote
+                </a>
+            </div>
         </div>
     </nav>

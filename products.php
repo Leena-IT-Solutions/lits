@@ -1,8 +1,8 @@
 <?php
 $page_name = "products";
 $path_prefix = "";
-$page_title = 'Products | Leena IT Solutions — Software Products by LITS, Ambernath';
-$page_desc = 'Explore software products by Leena IT Solutions (LITS) — Wheelstr ride platform, Payroll & Attendance system, EatsOnly food ordering, TheYeshuaa community app, and Travel management solutions.';
+$page_title = 'Products & SaaS Platforms | Leena IT Solutions — Payroll, Wheelstr, EatsOnly';
+$page_desc = 'Explore ready-to-deploy software products by Leena IT Solutions (LITS) — Payroll & Attendance SaaS, Wheelstr ride-hailing platform, EatsOnly restaurant ordering, TheYeshuaa community app, and Travel management.';
 $page_keywords = 'LITS products, Wheelstr app, payroll attendance system Ambernath, EatsOnly food app, software products Thane, SaaS products Maharashtra, LITS software';
 $canonical_url = 'https://www.leenaitsolutions.in/products';
 $schema_json = <<<'EOD'
@@ -34,244 +34,321 @@ include $path_prefix . 'includes/header.php';
             </nav>
             <span class="text-primary text-sm font-bold tracking-widest uppercase">What We've Built</span>
             <h1 class="text-4xl md:text-5xl font-black text-gray-900 mt-2 mb-4">
-                Our <span class="text-primary">Products</span>
+                Our Flagship <span class="text-primary">Software Products</span>
             </h1>
-            <p class="text-gray-500 text-lg max-w-2xl">Ready-to-use software solutions built by the LITS team — from ride platforms and food apps to payroll systems and community platforms.</p>
+            <p class="text-gray-500 text-lg max-w-2xl mb-8">
+                Production-proven SaaS platforms and white-label mobile apps engineered by LITS — launch in days instead of building from scratch for months.
+            </p>
+            <!-- Quick Jump Pills -->
+            <div class="flex flex-wrap gap-2.5">
+                <a href="#payroll" class="tech-tag hover:bg-purple-50 no-underline"><i class="fas fa-user-clock text-primary"></i> Payroll &amp; Attendance</a>
+                <a href="#wheelstr" class="tech-tag hover:bg-purple-50 no-underline"><i class="fas fa-car text-primary"></i> Wheelstr</a>
+                <a href="#eatsonly" class="tech-tag hover:bg-purple-50 no-underline"><i class="fas fa-utensils text-primary"></i> EatsOnly</a>
+                <a href="#theyeshuaa" class="tech-tag hover:bg-purple-50 no-underline"><i class="fas fa-users text-primary"></i> TheYeshuaa</a>
+                <a href="#travel" class="tech-tag hover:bg-purple-50 no-underline"><i class="fas fa-plane text-primary"></i> Travel ERP</a>
+            </div>
         </div>
     </section>
 
-    <!-- ===== PRODUCTS GRID ===== -->
+    <!-- ===== PRODUCTS SHOWCASE ===== -->
     <section class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24">
 
-            <!-- WHEELSTR -->
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mb-20">
-                <div class="product-card">
-                    <div class="product-card-header">
-                        <div class="flex items-center gap-4 mb-3 relative z-10">
-                            <div class="bg-white/20 rounded-xl p-3">
-                                <i class="fas fa-car text-3xl text-white"></i>
-                            </div>
-                            <div>
-                                <span class="product-tag bg-white/20 text-white border-0">Live Product</span>
-                                <h2 class="text-2xl font-black text-white mt-1">Wheelstr</h2>
-                            </div>
-                        </div>
-                        <p class="text-purple-100 text-sm leading-relaxed relative z-10">Ride-hailing platform connecting passengers with drivers — a complete mobility solution for local transport businesses.</p>
+            <!-- 1. PAYROLL & ATTENDANCE -->
+            <div id="payroll" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <!-- Left: Details & Pricing Badge -->
+                <div class="lg:col-span-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-extrabold uppercase tracking-wider mb-3">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Live Cloud SaaS
                     </div>
-                    <div class="product-card-body">
-                        <div class="grid grid-cols-2 gap-3 mb-5">
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Passenger App</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Driver App</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Admin Dashboard</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> GPS Live Tracking</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> In-App Payments</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Ride History</div>
+                    <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mb-3">LITS Payroll &amp; Attendance</h2>
+                    <p class="text-gray-600 leading-relaxed mb-5">
+                        End-to-end HR, attendance, and statutory payroll automation built specifically for Indian SMEs, schools, hospitals, and multi-branch companies. Connect biometric devices or let field staff punch in with GPS selfie verification.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Biometric &amp; GPS Punch-In</div>
+                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> 1-Click Payslip PDF &amp; Email</div>
+                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> PF, ESIC, PT &amp; TDS Compliance</div>
+                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Shifts, Overtime &amp; Leave Rules</div>
+                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Employee Self-Service Portal</div>
+                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Multi-Branch Admin Console</div>
+                    </div>
+
+                    <!-- Transparent Plan Strip -->
+                    <div class="bg-purple-50/70 border border-purple-100 rounded-2xl p-4 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <div>
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-primary block">Flexible SaaS Plans</span>
+                            <span class="text-sm text-gray-700 font-semibold">Cloud subscription per employee or one-time on-premise license</span>
                         </div>
-                        <div class="flex flex-wrap gap-2 mb-5">
-                            <span class="tech-tag">Android</span>
-                            <span class="tech-tag">iOS</span>
-                            <span class="tech-tag">GPS</span>
-                            <span class="tech-tag">Real-time</span>
+                        <a href="/contact" class="text-xs font-extrabold uppercase tracking-wider text-primary hover:underline whitespace-nowrap">
+                            Request Pricing &rarr;
+                        </a>
+                    </div>
+
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://attendance.leenaitsolutions.in" target="_blank" rel="noopener"
+                            class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3.5 rounded-xl hover:bg-primary-d transition-all shadow-md text-sm">
+                            <i class="fas fa-external-link-alt"></i> Launch Live Portal
+                        </a>
+                        <a href="https://wa.me/919096189183?text=Hello%20LITS%2C%20I%20want%20a%20demo%20of%20the%20Payroll%20%26%20Attendance%20system."
+                            target="_blank" rel="noopener"
+                            class="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-bold px-6 py-3.5 rounded-xl hover:border-primary hover:text-primary transition-all text-sm">
+                            <i class="fab fa-whatsapp text-emerald-600 text-base"></i> Book Free Demo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive Dashboard UI Mockup -->
+                <div class="lg:col-span-6">
+                    <div class="rounded-3xl bg-gradient-to-br from-purple-900 via-primary to-indigo-900 p-5 sm:p-7 shadow-2xl">
+                        <!-- Browser Window Chrome -->
+                        <div class="bg-white rounded-2xl overflow-hidden shadow-lg">
+                            <div class="bg-gray-100 px-4 py-2.5 border-b border-gray-200 flex items-center justify-between">
+                                <div class="flex items-center gap-1.5">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-red-400"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                                </div>
+                                <span class="text-[11px] font-semibold text-gray-500 bg-white px-3 py-0.5 rounded-md border border-gray-200">attendance.leenaitsolutions.in</span>
+                                <i class="fas fa-lock text-emerald-600 text-xs"></i>
+                            </div>
+                            <div class="p-5 space-y-4">
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <p class="text-[11px] font-bold text-gray-400 uppercase">Monthly Payroll Run</p>
+                                        <p class="text-base font-black text-gray-900">December Summary &middot; 128 Staff</p>
+                                    </div>
+                                    <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-extrabold">PF / ESIC Ready</span>
+                                </div>
+                                <div class="grid grid-cols-3 gap-3">
+                                    <div class="bg-purple-50 rounded-xl p-3">
+                                        <p class="text-[10px] font-bold text-gray-500 uppercase">Present Today</p>
+                                        <p class="text-xl font-black text-primary">96.4%</p>
+                                    </div>
+                                    <div class="bg-gray-50 rounded-xl p-3">
+                                        <p class="text-[10px] font-bold text-gray-500 uppercase">On Leave</p>
+                                        <p class="text-xl font-black text-gray-900">4</p>
+                                    </div>
+                                    <div class="bg-emerald-50 rounded-xl p-3">
+                                        <p class="text-[10px] font-bold text-gray-500 uppercase">Payslips Sent</p>
+                                        <p class="text-xl font-black text-emerald-700">128/128</p>
+                                    </div>
+                                </div>
+                                <div class="space-y-2 pt-1">
+                                    <div class="flex items-center justify-between text-xs py-2 px-3 rounded-lg bg-gray-50">
+                                        <span class="font-bold text-gray-800"><i class="fas fa-fingerprint text-primary mr-1.5"></i> Biometric Sync (Main Branch)</span>
+                                        <span class="text-emerald-600 font-bold">Online &middot; Real-time</span>
+                                    </div>
+                                    <div class="flex items-center justify-between text-xs py-2 px-3 rounded-lg bg-gray-50">
+                                        <span class="font-bold text-gray-800"><i class="fas fa-file-invoice-dollar text-primary mr-1.5"></i> Bank Salary Sheet &amp; Challan</span>
+                                        <span class="text-primary font-bold">1-Click Export</span>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-gray-100">
+
+            <!-- 2. WHEELSTR -->
+            <div id="wheelstr" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <!-- Left: Mobile Ride Mockup -->
+                <div class="lg:col-span-6 lg:order-1 order-2">
+                    <div class="rounded-3xl bg-gradient-to-br from-slate-900 via-purple-950 to-primary p-5 sm:p-7 shadow-2xl">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <!-- Phone Card 1: Rider -->
+                            <div class="bg-white rounded-2xl p-4 shadow-lg">
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-[10px] font-extrabold uppercase tracking-wider bg-purple-100 text-primary px-2.5 py-0.5 rounded-full">Passenger App</span>
+                                    <i class="fas fa-location-arrow text-primary text-xs"></i>
+                                </div>
+                                <div class="h-24 rounded-xl bg-gradient-to-tr from-purple-100 via-indigo-50 to-emerald-50 border border-purple-100 flex items-center justify-center relative mb-3 overflow-hidden">
+                                    <div class="flex items-center gap-2 bg-white px-3 py-1.5 rounded-full shadow text-xs font-bold text-gray-800">
+                                        <i class="fas fa-car-side text-primary"></i> Driver 2 mins away
+                                    </div>
+                                </div>
+                                <div class="space-y-1.5 text-xs">
+                                    <div class="flex justify-between font-bold text-gray-800"><span>Prime Sedan</span><span class="text-primary">&#8377;185</span></div>
+                                    <div class="flex justify-between text-gray-500"><span>Auto / Mini</span><span>&#8377;110</span></div>
+                                </div>
+                            </div>
+                            <!-- Phone Card 2: Fleet Admin -->
+                            <div class="bg-white rounded-2xl p-4 shadow-lg flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-center justify-between mb-3">
+                                        <span class="text-[10px] font-extrabold uppercase tracking-wider bg-emerald-100 text-emerald-700 px-2.5 py-0.5 rounded-full">Driver &amp; Admin</span>
+                                        <i class="fas fa-satellite-dish text-emerald-600 text-xs"></i>
+                                    </div>
+                                    <p class="text-xs font-bold text-gray-400 uppercase">Active Fleet</p>
+                                    <p class="text-2xl font-black text-gray-900 mb-3">42 Vehicles Live</p>
+                                </div>
+                                <div class="space-y-1.5 text-xs">
+                                    <div class="py-1.5 px-2.5 rounded-lg bg-gray-50 font-semibold text-gray-700 flex justify-between"><span>SOS &amp; OTP Trip Start</span><i class="fas fa-check text-emerald-600"></i></div>
+                                    <div class="py-1.5 px-2.5 rounded-lg bg-gray-50 font-semibold text-gray-700 flex justify-between"><span>UPI / Wallet Payouts</span><i class="fas fa-check text-emerald-600"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Copy -->
+                <div class="lg:col-span-6 lg:order-2 order-1">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-50 border border-purple-200 text-primary text-xs font-extrabold uppercase tracking-wider mb-3">
+                        White-Label Mobility Suite
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mb-3">Wheelstr — Ride-Hailing Platform</h2>
+                    <p class="text-gray-600 leading-relaxed mb-5">
+                        Launch your own city cab, auto, corporate shuttle, or outstation rental platform under your own brand. Includes native Android &amp; iOS apps for passengers and drivers plus a real-time dispatch &amp; commission dashboard.
+                    </p>
+                    <div class="grid grid-cols-2 gap-3 mb-6">
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Passenger iOS &amp; Android</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Driver Partner App</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Live GPS &amp; Surge Pricing</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Fleet &amp; Payout Console</div>
+                    </div>
+                    <div class="flex flex-wrap gap-3">
                         <a href="https://wheelstr.com" target="_blank" rel="noopener"
-                            class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3 rounded-xl hover:bg-primary-d transition-all text-sm">
+                            class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3.5 rounded-xl hover:bg-primary-d transition-all shadow-md text-sm">
                             <i class="fas fa-external-link-alt"></i> Visit wheelstr.com
                         </a>
-                    </div>
-                </div>
-                <div class="p-6">
-                    <span class="text-primary text-xs font-bold tracking-widest uppercase">Ride Platform</span>
-                    <h3 class="text-3xl font-black text-gray-900 mt-2 mb-4">Your Own Ride-Hailing Business</h3>
-                    <p class="text-gray-600 leading-relaxed mb-4">Wheelstr is a complete ride-hailing platform similar to Ola and Uber, built for local transport entrepreneurs who want to launch their own cab service business without starting from scratch.</p>
-                    <p class="text-gray-600 leading-relaxed mb-6">The platform includes fully branded Android and iOS apps for both passengers and drivers, a powerful admin panel for fleet management, and real-time GPS tracking for every ride.</p>
-                    <a href="contact" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
-                        Enquire about licensing <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
-
-            <!-- PAYROLL & ATTENDANCE -->
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mb-20">
-                <div class="p-6 lg:order-2">
-                    <span class="text-primary text-xs font-bold tracking-widest uppercase">HR Software</span>
-                    <h3 class="text-3xl font-black text-gray-900 mt-2 mb-4">Simplify HR & Payroll Operations</h3>
-                    <p class="text-gray-600 leading-relaxed mb-4">The LITS Payroll & Attendance system automates the most time-consuming HR tasks for small and medium businesses — from clocking attendance to generating payslips.</p>
-                    <p class="text-gray-600 leading-relaxed mb-6">Built for Indian businesses with support for CTC structures, PF, ESIC, TDS deductions, and statutory compliance. Accessible from any device via a web browser.</p>
-                    <a href="contact" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
-                        Get a demo <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="product-card lg:order-1">
-                    <div class="product-card-header">
-                        <div class="flex items-center gap-4 mb-3 relative z-10">
-                            <div class="bg-white/20 rounded-xl p-3">
-                                <i class="fas fa-user-clock text-3xl text-white"></i>
-                            </div>
-                            <div>
-                                <span class="product-tag bg-white/20 text-white border-0">Live Product</span>
-                                <h2 class="text-2xl font-black text-white mt-1">Payroll & Attendance</h2>
-                            </div>
-                        </div>
-                        <p class="text-purple-100 text-sm leading-relaxed relative z-10">Complete HR management — attendance tracking, payroll processing, and statutory compliance for Indian businesses.</p>
-                    </div>
-                    <div class="product-card-body">
-                        <div class="grid grid-cols-2 gap-3 mb-5">
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Attendance Tracking</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Payslip Generation</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Leave Management</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> PF / ESIC / TDS</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Reports & Analytics</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Multi-branch Support</div>
-                        </div>
-                        <div class="flex flex-wrap gap-2 mb-5">
-                            <span class="tech-tag">Web App</span>
-                            <span class="tech-tag">Cloud</span>
-                            <span class="tech-tag">India Compliant</span>
-                        </div>
-                        <a href="https://attendance.leenaitsolutions.in" target="_blank" rel="noopener"
-                            class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3 rounded-xl hover:bg-primary-d transition-all text-sm">
-                            <i class="fas fa-external-link-alt"></i> Try the Product
+                        <a href="/contact"
+                            class="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-bold px-6 py-3.5 rounded-xl hover:border-primary hover:text-primary transition-all text-sm">
+                            Enquire White-Label License
                         </a>
                     </div>
                 </div>
             </div>
 
-            <!-- EATSONLY -->
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mb-20">
-                <div class="product-card">
-                    <div class="product-card-header">
-                        <div class="flex items-center gap-4 mb-3 relative z-10">
-                            <div class="bg-white/20 rounded-xl p-3">
-                                <i class="fas fa-utensils text-3xl text-white"></i>
-                            </div>
-                            <div>
-                                <span class="product-tag bg-white/20 text-white border-0">Live Product</span>
-                                <h2 class="text-2xl font-black text-white mt-1">EatsOnly</h2>
-                            </div>
-                        </div>
-                        <p class="text-purple-100 text-sm leading-relaxed relative z-10">Online food ordering platform for restaurants — your own branded food delivery solution without the Swiggy / Zomato commissions.</p>
+            <hr class="border-gray-100">
+
+            <!-- 3. EATSONLY -->
+            <div id="eatsonly" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-xs font-extrabold uppercase tracking-wider mb-3">
+                        0% Aggregator Commission
                     </div>
-                    <div class="product-card-body">
-                        <div class="grid grid-cols-2 gap-3 mb-5">
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Online Menu</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Order Management</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Customer App</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Kitchen Display</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Delivery Tracking</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Payment Gateway</div>
-                        </div>
-                        <div class="flex flex-wrap gap-2 mb-5">
-                            <span class="tech-tag">Android</span>
-                            <span class="tech-tag">iOS</span>
-                            <span class="tech-tag">Web</span>
-                        </div>
+                    <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mb-3">EatsOnly — Direct Restaurant Ordering</h2>
+                    <p class="text-gray-600 leading-relaxed mb-5">
+                        Stop losing 25–30% margin on every food order. EatsOnly gives restaurants, cloud kitchens, and cafes their own branded ordering app, website, QR dine-in menu, and kitchen display system.
+                    </p>
+                    <div class="grid grid-cols-2 gap-3 mb-6">
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Branded Ordering App</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> QR Code Table Ordering</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Kitchen Display (KOT)</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Direct UPI &amp; Card Settlement</div>
+                    </div>
+                    <div class="flex flex-wrap gap-3">
                         <a href="https://eatsonly.com" target="_blank" rel="noopener"
-                            class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3 rounded-xl hover:bg-primary-d transition-all text-sm">
+                            class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3.5 rounded-xl hover:bg-primary-d transition-all shadow-md text-sm">
                             <i class="fas fa-external-link-alt"></i> Visit eatsonly.com
                         </a>
-                    </div>
-                </div>
-                <div class="p-6">
-                    <span class="text-primary text-xs font-bold tracking-widest uppercase">Food Tech</span>
-                    <h3 class="text-3xl font-black text-gray-900 mt-2 mb-4">Your Restaurant, Your Orders</h3>
-                    <p class="text-gray-600 leading-relaxed mb-4">EatsOnly helps restaurants take online orders directly from customers — no third-party aggregator fees. Build your own loyal customer base with a branded app and website.</p>
-                    <p class="text-gray-600 leading-relaxed mb-6">From a simple QR-code table ordering system to a full delivery app with real-time order tracking, EatsOnly is built for restaurants of all sizes.</p>
-                    <a href="contact" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
-                        Start for your restaurant <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
-
-            <!-- THEYESHUAA -->
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mb-20">
-                <div class="p-6 lg:order-2">
-                    <span class="text-primary text-xs font-bold tracking-widest uppercase">Community App</span>
-                    <h3 class="text-3xl font-black text-gray-900 mt-2 mb-4">Connect Your Community</h3>
-                    <p class="text-gray-600 leading-relaxed mb-4">TheYeshuaa is a community platform built for churches and religious organisations to stay connected with their congregation — share sermons, announce events, and grow together.</p>
-                    <p class="text-gray-600 leading-relaxed mb-6">Available as a mobile app, it brings your community closer with live streaming, event calendars, prayer requests, and push notifications.</p>
-                    <a href="contact" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
-                        Build your community app <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="product-card lg:order-1">
-                    <div class="product-card-header">
-                        <div class="flex items-center gap-4 mb-3 relative z-10">
-                            <div class="bg-white/20 rounded-xl p-3">
-                                <i class="fas fa-church text-3xl text-white"></i>
-                            </div>
-                            <div>
-                                <span class="product-tag bg-white/20 text-white border-0">Live Product</span>
-                                <h2 class="text-2xl font-black text-white mt-1">TheYeshuaa</h2>
-                            </div>
-                        </div>
-                        <p class="text-purple-100 text-sm leading-relaxed relative z-10">Community platform for churches — events, sermons, announcements, and congregation management in one place.</p>
-                    </div>
-                    <div class="product-card-body">
-                        <div class="grid grid-cols-2 gap-3 mb-5">
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Sermon Library</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Event Calendar</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Push Notifications</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Prayer Requests</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Member Directory</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Live Streaming</div>
-                        </div>
-                        <div class="flex flex-wrap gap-2 mb-5">
-                            <span class="tech-tag">Android</span>
-                            <span class="tech-tag">iOS</span>
-                            <span class="tech-tag">Web</span>
-                        </div>
-                        <a href="https://theyeshuaa.com" target="_blank" rel="noopener"
-                            class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3 rounded-xl hover:bg-primary-d transition-all text-sm">
-                            <i class="fas fa-external-link-alt"></i> Visit theyeshuaa.com
+                        <a href="/contact"
+                            class="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-bold px-6 py-3.5 rounded-xl hover:border-primary hover:text-primary transition-all text-sm">
+                            Launch for Your Restaurant
                         </a>
+                    </div>
+                </div>
+
+                <!-- Right: Restaurant UI Preview -->
+                <div class="lg:col-span-6">
+                    <div class="rounded-3xl bg-gradient-to-br from-purple-900 to-indigo-950 p-5 sm:p-7 shadow-2xl">
+                        <div class="bg-white rounded-2xl p-5 shadow-lg space-y-4">
+                            <div class="flex items-center justify-between border-b border-gray-100 pb-3">
+                                <div class="flex items-center gap-2.5">
+                                    <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center"><i class="fas fa-utensils"></i></div>
+                                    <div>
+                                        <p class="text-sm font-black text-gray-900">Live Kitchen &amp; Delivery Queue</p>
+                                        <p class="text-[11px] text-gray-400">Direct Orders &middot; Zero Commission</p>
+                                    </div>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-extrabold">Accepting Orders</span>
+                            </div>
+                            <div class="grid grid-cols-2 gap-3">
+                                <div class="rounded-xl border border-gray-100 p-3 bg-gray-50">
+                                    <span class="text-[10px] font-bold text-primary uppercase">Order #2048 &middot; QR Table 4</span>
+                                    <p class="text-xs font-bold text-gray-900 mt-1">2x Woodfired Pizza, Cold Brew</p>
+                                    <p class="text-[11px] text-emerald-600 font-semibold mt-1">Paid via UPI &middot; Preparing</p>
+                                </div>
+                                <div class="rounded-xl border border-gray-100 p-3 bg-gray-50">
+                                    <span class="text-[10px] font-bold text-amber-600 uppercase">Order #2049 &middot; Home Delivery</span>
+                                    <p class="text-xs font-bold text-gray-900 mt-1">Family Biryani Combo</p>
+                                    <p class="text-[11px] text-primary font-semibold mt-1">Rider Assigned &middot; 12 mins</p>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <!-- TRAVEL -->
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-                <div class="product-card">
-                    <div class="product-card-header">
-                        <div class="flex items-center gap-4 mb-3 relative z-10">
-                            <div class="bg-white/20 rounded-xl p-3">
-                                <i class="fas fa-plane text-3xl text-white"></i>
+            <hr class="border-gray-100">
+
+            <!-- 4. THEYESHUAA & 5. TRAVEL ERP (2-Column Feature Row) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <!-- TheYeshuaa -->
+                <div id="theyeshuaa" class="scroll-mt-24 product-card flex flex-col justify-between">
+                    <div>
+                        <div class="product-card-header">
+                            <div class="flex items-center gap-4 mb-3 relative z-10">
+                                <div class="bg-white/20 rounded-xl p-3">
+                                    <i class="fas fa-users text-3xl text-white"></i>
+                                </div>
+                                <div>
+                                    <span class="product-tag bg-white/20 text-white border-0">Live on Mobile &amp; Web</span>
+                                    <h2 class="text-2xl font-black text-white mt-1">TheYeshuaa</h2>
+                                </div>
                             </div>
-                            <div>
-                                <span class="product-tag bg-white/20 text-white border-0">In Development</span>
-                                <h2 class="text-2xl font-black text-white mt-1">Travel Management</h2>
+                            <p class="text-purple-100 text-sm leading-relaxed relative z-10">
+                                Community &amp; congregation platform for churches and organisations — live broadcasts, sermons, event RSVPs, prayer requests, and member directory.
+                            </p>
+                        </div>
+                        <div class="product-card-body">
+                            <div class="grid grid-cols-2 gap-3 mb-5">
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Sermon &amp; Media Library</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Event Calendar</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Push Notifications</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Live Streaming</div>
                             </div>
+                            <a href="https://theyeshuaa.com" target="_blank" rel="noopener"
+                                class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3 rounded-xl hover:bg-primary-d transition-all text-sm">
+                                <i class="fas fa-external-link-alt"></i> Visit theyeshuaa.com
+                            </a>
                         </div>
-                        <p class="text-purple-100 text-sm leading-relaxed relative z-10">End-to-end travel booking and management platform for tour operators, travel agencies, and corporate travel desks.</p>
-                    </div>
-                    <div class="product-card-body">
-                        <div class="grid grid-cols-2 gap-3 mb-5">
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Package Booking</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Itinerary Builder</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Customer Portal</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Payment Tracking</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Supplier Management</div>
-                            <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Reports</div>
-                        </div>
-                        <div class="flex flex-wrap gap-2 mb-5">
-                            <span class="tech-tag">Web App</span>
-                            <span class="tech-tag">Mobile</span>
-                            <span class="tech-tag">Cloud</span>
-                        </div>
-                        <a href="contact"
-                            class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3 rounded-xl hover:bg-primary-d transition-all text-sm">
-                            <i class="fas fa-paper-plane"></i> Request Early Access
-                        </a>
                     </div>
                 </div>
-                <div class="p-6">
-                    <span class="text-primary text-xs font-bold tracking-widest uppercase">Travel Tech</span>
-                    <h3 class="text-3xl font-black text-gray-900 mt-2 mb-4">Modernise Your Travel Business</h3>
-                    <p class="text-gray-600 leading-relaxed mb-4">Our Travel Management platform helps tour operators and travel agencies streamline operations — from lead capture and package creation to booking confirmation and customer communication.</p>
-                    <p class="text-gray-600 leading-relaxed mb-6">Say goodbye to spreadsheets. Manage enquiries, bookings, payments, and supplier accounts from a single dashboard — accessible on any device.</p>
-                    <a href="contact" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
-                        Join the waitlist <i class="fas fa-arrow-right"></i>
-                    </a>
+
+                <!-- Travel Management -->
+                <div id="travel" class="scroll-mt-24 product-card flex flex-col justify-between">
+                    <div>
+                        <div class="product-card-header">
+                            <div class="flex items-center gap-4 mb-3 relative z-10">
+                                <div class="bg-white/20 rounded-xl p-3">
+                                    <i class="fas fa-plane text-3xl text-white"></i>
+                                </div>
+                                <div>
+                                    <span class="product-tag bg-white/20 text-white border-0">Early Access</span>
+                                    <h2 class="text-2xl font-black text-white mt-1">Travel &amp; Tour ERP</h2>
+                                </div>
+                            </div>
+                            <p class="text-purple-100 text-sm leading-relaxed relative z-10">
+                                End-to-end travel CRM, itinerary builder, supplier ledger, and booking portal for tour operators, travel agencies, and corporate travel desks.
+                            </p>
+                        </div>
+                        <div class="product-card-body">
+                            <div class="grid grid-cols-2 gap-3 mb-5">
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> PDF Itinerary Builder</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Lead &amp; Booking CRM</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Customer Payment Portal</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Vendor Accounting</div>
+                            </div>
+                            <a href="/contact"
+                                class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3 rounded-xl hover:bg-primary-d transition-all text-sm">
+                                <i class="fas fa-paper-plane"></i> Request Early Access
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -283,14 +360,14 @@ include $path_prefix . 'includes/header.php';
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="cta-banner p-10 md:p-14 text-center relative z-10">
                 <i class="fas fa-code text-white/30 text-6xl mb-4 block"></i>
-                <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Need a Custom Product?</h2>
-                <p class="text-purple-100 text-lg mb-8">We build software products from scratch — your idea, our engineering. Let's turn your vision into a market-ready product.</p>
+                <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Have Your Own SaaS or App Idea?</h2>
+                <p class="text-purple-100 text-lg mb-8">We engineer custom software products from scratch — UI/UX, backend APIs, Flutter mobile apps, and cloud deployment.</p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="contact" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg text-base">
-                        <i class="fas fa-rocket"></i> Start Your Product
+                    <a href="/contact" class="inline-flex items-center justify-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg text-base">
+                        <i class="fas fa-rocket"></i> Discuss Your Product
                     </a>
-                    <a href="services/project-consultation" class="inline-flex items-center gap-2 border-2 border-white/40 text-white font-semibold px-9 py-4 rounded-full hover:bg-white/10 transition-all text-base">
-                        <i class="fas fa-comments"></i> Free Consultation
+                    <a href="/services/project-consultation" class="inline-flex items-center justify-center gap-2 border-2 border-white/40 text-white font-semibold px-9 py-4 rounded-full hover:bg-white/10 transition-all text-base">
+                        <i class="fas fa-comments"></i> Book Free Consultation
                     </a>
                 </div>
             </div>

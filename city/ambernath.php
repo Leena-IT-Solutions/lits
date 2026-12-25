@@ -79,7 +79,7 @@ $schema_json = <<<'EOD'
           {
             "@type": "Question",
             "name": "Which IT company is best in Ambernath?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Leena IT Solutions (LITS) is one of the oldest and most experienced IT companies in Ambernath, established in 2007 by Sandeep Rathod. With 17+ years of experience and 500+ successful projects across web, mobile, SaaS and embedded systems, LITS is a trusted technology partner for Ambernath businesses."}
+            "acceptedAnswer": {"@type": "Answer", "text": "Leena IT Solutions (LITS) is one of the oldest and most experienced IT companies in Ambernath, established in 2007 by Sandeep Rathod. With 19+ years of experience and 500+ successful projects across web, mobile, SaaS and embedded systems, LITS is a trusted technology partner for Ambernath businesses."}
           },
           {
             "@type": "Question",
@@ -117,9 +117,9 @@ include $path_prefix . 'includes/header.php';
                     <span class="text-primary text-sm font-bold tracking-widest uppercase">Local Expertise</span>
                     <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mt-2 mb-5">Serving Ambernath Businesses Since 2007</h2>
                     <p class="text-gray-600 leading-relaxed mb-4">Based right in Ambernath, we understand the local business landscape — from the MIDC industrial estates to retail shops on the main market road. We've helped manufacturers, traders, schools, clinics, and service businesses across Ambernath establish a powerful online presence.</p>
-                    <p class="text-gray-600 leading-relaxed mb-6">With 17+ years of experience and 500+ projects delivered, Leena IT Solutions is one of the most experienced IT companies you'll find locally. Our founder Sandeep Rathod is based here — you can meet us in person, not just on a call.</p>
+                    <p class="text-gray-600 leading-relaxed mb-6">With 19+ years of experience and 500+ projects delivered, Leena IT Solutions is one of the most experienced IT companies you'll find locally. Our founder Sandeep Rathod is based here — you can meet us in person, not just on a call.</p>
                     <div class="flex flex-wrap gap-3">
-                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">17+ Years Local</span>
+                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">19+ Years Local</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">500+ Projects</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">In-Person Meetings</span>
                         <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">Full Support</span>
@@ -222,7 +222,7 @@ include $path_prefix . 'includes/header.php';
                 </details>
                 <details class="bg-white rounded-2xl border border-gray-100 p-6 group">
                     <summary class="font-black text-gray-900 cursor-pointer list-none flex items-center justify-between">Which IT company is best in Ambernath?<i class="fas fa-chevron-down text-primary text-sm transition-transform group-open:rotate-180"></i></summary>
-                    <p class="text-gray-600 text-sm leading-relaxed mt-4">Leena IT Solutions (LITS) is one of the oldest and most experienced IT companies in Ambernath, established in 2007. With 17+ years of experience and 500+ successful projects, LITS is a trusted technology partner for businesses across Ambernath, Badlapur and Ulhasnagar.</p>
+                    <p class="text-gray-600 text-sm leading-relaxed mt-4">Leena IT Solutions (LITS) is one of the oldest and most experienced IT companies in Ambernath, established in 2007. With 19+ years of experience and 500+ successful projects, LITS is a trusted technology partner for businesses across Ambernath, Badlapur and Ulhasnagar.</p>
                 </details>
                 <details class="bg-white rounded-2xl border border-gray-100 p-6 group">
                     <summary class="font-black text-gray-900 cursor-pointer list-none flex items-center justify-between">Can I visit your office in Ambernath?<i class="fas fa-chevron-down text-primary text-sm transition-transform group-open:rotate-180"></i></summary>

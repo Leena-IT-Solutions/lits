@@ -2,7 +2,7 @@
 $page_name = "services";
 $path_prefix = "../";
 $page_title = 'IT Project Consultation in Ambernath, Thane | Leena IT Solutions';
-$page_desc = 'Expert IT project consultation in Ambernath, Thane, Maharashtra. Leena IT Solutions helps you define scope, plan architecture, choose technology, and estimate budgets. 17+ years experience. Call +91 9096 189183.';
+$page_desc = 'Expert IT project consultation in Ambernath, Thane, Maharashtra. Leena IT Solutions helps you define scope, plan architecture, choose technology, and estimate budgets. 19+ years experience. Call +91 9096 189183.';
 $page_keywords = 'IT consultation Ambernath, project consultation Thane, technology consultant Maharashtra, software project planning India, IT advisory services, LITS project consultation';
 $canonical_url = 'https://www.leenaitsolutions.in/services/project-consultation';
 $schema_json = <<<'EOD'
@@ -107,7 +107,7 @@ include $path_prefix . 'includes/header.php';
                         <div class="process-step">
                             <div class="process-num"><i class="fas fa-check text-sm"></i></div>
                             <div>
-                                <h4 class="font-black text-gray-900 mb-1">17+ Years of Industry Wisdom</h4>
+                                <h4 class="font-black text-gray-900 mb-1">19+ Years of Industry Wisdom</h4>
                                 <p class="text-gray-500 text-sm leading-relaxed">Tap directly into our rich developer experience across 500+ built projects since 2007.</p>
                             </div>
                         </div>

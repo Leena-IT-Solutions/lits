@@ -960,3 +960,38 @@ html {
 .whatsapp-float:hover .wa-tooltip {
     opacity: 1;
 }
+
+/* ============================================================
+   REDUCED MOTION ACCESSIBILITY
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    .aurora-orb-1,
+    .aurora-orb-2,
+    .aurora-orb-3,
+    .aurora-orb-4,
+    .orbit-r1,
+    .orbit-r2,
+    .orbit-r3,
+    .cr1,
+    .cr2,
+    .cr3,
+    .orbit-center,
+    .hero-badge-dot,
+    .deco-circle,
+    .services-track,
+    .whatsapp-float {
+        animation: none !important;
+    }
+    .animate-logo-pop,
+    .animate-fade-up,
+    .animate-fade-up-delay,
+    .animate-fade-up-delay2,
+    .animate-fade-up-delay3 {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
