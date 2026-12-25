@@ -829,26 +829,54 @@ include $path_prefix . 'includes/header.php';
                             <input type="email" id="form-email" required placeholder="your@email.com"
                                 class="form-input">
                         </div>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <label for="form-phone" class="form-label">Phone Number</label>
-                                <input type="tel" id="form-phone" placeholder="+91 XXXXX XXXXX" class="form-input">
+                        <div>
+                            <div class="flex items-center justify-between mb-1.5">
+                                <label for="form-phone" class="form-label mb-0">Phone Number (WhatsApp) <span class="text-slate-900">*</span></label>
+                                <span id="phone-verified-badge" class="hidden items-center gap-2 text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+                                    <i class="fas fa-check-circle"></i> Verified
+                                    <button type="button" id="change-phone-btn" class="text-slate-500 hover:text-slate-900 underline ml-1 font-semibold">Change</button>
+                                </span>
                             </div>
-                            <div>
-                                <label for="form-service" class="form-label">Service Interested In</label>
-                                <select id="form-service" class="form-input">
-                                    <option value="">Select a service…</option>
-                                    <option>Website Design</option>
-                                    <option>Web Application</option>
-                                    <option>API Integration</option>
-                                    <option>Android / iOS App</option>
-                                    <option>Embedded Systems</option>
-                                    <option>SaaS Services</option>
-                                    <option>Project Consultation</option>
-                                    <option>Software Products</option>
-                                    <option>Other</option>
-                                </select>
+                            <div class="flex flex-col sm:flex-row gap-2.5">
+                                <input type="tel" id="form-phone" inputmode="tel" required placeholder="10-digit WhatsApp number" class="form-input flex-1">
+                                <button type="button" id="send-otp-btn"
+                                    class="inline-flex items-center justify-center gap-2 bg-slate-900 text-white font-bold px-5 py-3 rounded-xl hover:bg-slate-800 transition-all text-sm whitespace-nowrap shadow-sm">
+                                    <i class="fab fa-whatsapp text-emerald-400 text-base"></i>
+                                    <span>Send OTP</span>
+                                </button>
                             </div>
+                            <!-- Inline OTP Verification Panel -->
+                            <div id="otp-box" class="hidden mt-3 p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
+                                <div class="flex items-center justify-between text-xs">
+                                    <span id="otp-hint" class="font-semibold text-slate-700"><i class="fab fa-whatsapp text-emerald-600 mr-1"></i> Enter 6-digit OTP sent on WhatsApp</span>
+                                    <button type="button" id="resend-otp-btn" disabled class="font-bold text-slate-400 disabled:cursor-not-allowed hover:text-slate-900 transition-colors">Resend in 45s</button>
+                                </div>
+                                <div class="flex gap-2">
+                                    <input type="text" id="form-otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="• • • • • •"
+                                        class="form-input flex-1 text-center font-black tracking-[0.35em] text-base bg-white">
+                                    <button type="button" id="verify-otp-btn"
+                                        class="inline-flex items-center justify-center gap-1.5 bg-emerald-600 text-white font-bold px-5 py-2.5 rounded-xl hover:bg-emerald-700 transition-all text-sm whitespace-nowrap shadow-sm">
+                                        <i class="fas fa-check"></i>
+                                        <span>Verify</span>
+                                    </button>
+                                </div>
+                                <p id="otp-status" class="hidden text-xs font-semibold"></p>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="form-service" class="form-label">Service Interested In</label>
+                            <select id="form-service" class="form-input">
+                                <option value="">Select a service…</option>
+                                <option>Website Design</option>
+                                <option>Web Application</option>
+                                <option>API Integration</option>
+                                <option>Android / iOS App</option>
+                                <option>Embedded Systems</option>
+                                <option>SaaS Services</option>
+                                <option>Project Consultation</option>
+                                <option>Software Products</option>
+                                <option>Other</option>
+                            </select>
                         </div>
                         <div>
                             <label for="form-message" class="form-label">Message <span class="text-slate-900">*</span></label>

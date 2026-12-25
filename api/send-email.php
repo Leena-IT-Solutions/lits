@@ -1,6 +1,8 @@
 <?php
 header('Content-Type: application/json');
 
+require_once __DIR__ . '/otp-helper.php';
+
 // Only accept POST requests
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
@@ -8,25 +10,8 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     exit;
 }
 
-// Helper function to load and parse .env file
-function loadEnv($path) {
-    if (!file_exists($path)) {
-        return [];
-    }
-    $lines = file($path, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
-    $env = [];
-    foreach ($lines as $line) {
-        if (strpos(trim($line), '#') === 0 || strpos($line, '=') === false) {
-            continue;
-        }
-        list($name, $value) = explode('=', $line, 2);
-        $env[trim($name)] = trim($value);
-    }
-    return $env;
-}
-
 // Load env variables
-$env = loadEnv(__DIR__ . '/../.env');
+$env = litsLoadEnv(__DIR__ . '/../.env');
 $mailgunApiKey = $env['MAILGUN_API_KEY'] ?? null;
 $mailgunDomain = $env['MAILGUN_DOMAIN'] ?? null;
 $toEmail = $env['TO_EMAIL'] ?? null;
@@ -45,7 +30,7 @@ if (!is_array($input)) {
 }
 
 // Honeypot anti-spam check: silently pretend success if bots fill hidden "website" field
-$honeypot = isset($input['website']) ? trim($input['website']) : '';
+$honeypot = isset($input['website']) ? trim((string) $input['website']) : '';
 if ($honeypot !== '') {
     echo json_encode(['success' => true]);
     exit;
@@ -60,7 +45,7 @@ $maxRequests = 5;
 $timestamps = [];
 
 if (file_exists($rateFile)) {
-    $decoded = json_decode(@file_get_contents($rateFile), true);
+    $decoded = json_decode((string) @file_get_contents($rateFile), true);
     if (is_array($decoded)) {
         $timestamps = array_values(array_filter($decoded, function ($ts) use ($now, $windowSeconds) {
             return is_int($ts) && ($now - $ts) < $windowSeconds;
@@ -74,18 +59,19 @@ if (count($timestamps) >= $maxRequests) {
     exit;
 }
 
-$name = isset($input['name']) ? trim($input['name']) : '';
-$email = isset($input['email']) ? trim($input['email']) : '';
-$phone = isset($input['phone']) ? trim($input['phone']) : '';
-$service = isset($input['service']) ? trim($input['service']) : '';
-$message = isset($input['message']) ? trim($input['message']) : '';
+$name = isset($input['name']) ? trim((string) $input['name']) : '';
+$email = isset($input['email']) ? trim((string) $input['email']) : '';
+$phone = isset($input['phone']) ? trim((string) $input['phone']) : '';
+$service = isset($input['service']) ? trim((string) $input['service']) : '';
+$message = isset($input['message']) ? trim((string) $input['message']) : '';
+$verificationToken = isset($input['verification_token']) ? trim((string) $input['verification_token']) : '';
 
 // Prevent header injection in name/subject
 $cleanName = str_replace(["\r", "\n"], ' ', $name);
 
 // Validation
-if (empty($cleanName) || empty($email) || empty($message)) {
-    echo json_encode(['success' => false, 'error' => 'Please fill in all required fields.']);
+if (empty($cleanName) || empty($email) || empty($phone) || empty($message)) {
+    echo json_encode(['success' => false, 'error' => 'Please fill in all required fields including your WhatsApp phone number.']);
     exit;
 }
 
@@ -99,10 +85,19 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
     exit;
 }
 
+// Enforce WhatsApp OTP verification token
+$normalizedPhone = litsNormalizePhone($phone);
+$secret = litsGetOtpSecret($env);
+if ($normalizedPhone === '' || !litsVerifyPhoneToken($normalizedPhone, $verificationToken, $secret)) {
+    http_response_code(422);
+    echo json_encode(['success' => false, 'error' => 'Please verify your phone number via WhatsApp OTP before submitting.']);
+    exit;
+}
+
 // Construct Email HTML (aligned with LITS Executive Slate + Crimson brand theme)
 $escapedName = htmlspecialchars($cleanName, ENT_QUOTES, 'UTF-8');
 $escapedEmail = htmlspecialchars($email, ENT_QUOTES, 'UTF-8');
-$escapedPhone = htmlspecialchars($phone ?: '—', ENT_QUOTES, 'UTF-8');
+$formattedDisplayPhone = '+' . htmlspecialchars($normalizedPhone, ENT_QUOTES, 'UTF-8');
 $escapedService = htmlspecialchars($service ?: '—', ENT_QUOTES, 'UTF-8');
 $escapedMessage = nl2br(htmlspecialchars($message, ENT_QUOTES, 'UTF-8'));
 
@@ -118,8 +113,8 @@ $htmlContent = "
           <td style=\"padding:8px 12px;color:#111827;\">{$escapedName}</td></tr>
       <tr style=\"background:#f9fafb;\"><td style=\"padding:8px 12px;font-weight:700;color:#374151;\">Email</td>
           <td style=\"padding:8px 12px;color:#111827;\"><a href=\"mailto:{$escapedEmail}\" style=\"color:#DC2626;font-weight:600;\">{$escapedEmail}</a></td></tr>
-      <tr><td style=\"padding:8px 12px;font-weight:700;color:#374151;\">Phone</td>
-          <td style=\"padding:8px 12px;color:#111827;\">{$escapedPhone}</td></tr>
+      <tr><td style=\"padding:8px 12px;font-weight:700;color:#374151;\">WhatsApp Phone</td>
+          <td style=\"padding:8px 12px;color:#111827;\">{$formattedDisplayPhone} <span style=\"display:inline-block;margin-left:6px;padding:2px 8px;border-radius:999px;background:#ECFDF5;color:#047857;font-size:11px;font-weight:700;\">&#10003; OTP Verified</span></td></tr>
       <tr style=\"background:#f9fafb;\"><td style=\"padding:8px 12px;font-weight:700;color:#374151;\">Service Interested</td>
           <td style=\"padding:8px 12px;color:#111827;\">{$escapedService}</td></tr>
     </table>
@@ -137,7 +132,7 @@ $postData = [
     'from' => "LITS Website <noreply@{$mailgunDomain}>",
     'to' => $toEmail,
     'h:Reply-To' => "{$cleanName} <{$email}>",
-    'subject' => "New Enquiry from {$cleanName}{$subjectSuffix} — LITS Website",
+    'subject' => "New Verified Enquiry from {$cleanName}{$subjectSuffix} — LITS Website",
     'html' => $htmlContent
 ];
 
@@ -167,4 +162,3 @@ if ($httpCode === 200) {
     }
     echo json_encode(['success' => false, 'error' => $errorMsg]);
 }
-?>

@@ -239,21 +239,237 @@ if (sections.length > 0) {
 }
 
 /* ============================================================
-   Contact Form — Secure PHP Proxy
+   Contact Form — WhatsApp OTP Verification + Secure PHP Proxy
    ============================================================ */
-const contactForm = document.getElementById('contact-form');
-const submitBtn   = document.getElementById('submit-btn');
-const formStatus  = document.getElementById('form-status');
+const contactForm        = document.getElementById('contact-form');
+const submitBtn          = document.getElementById('submit-btn');
+const formStatus         = document.getElementById('form-status');
+const phoneInput         = document.getElementById('form-phone');
+const sendOtpBtn         = document.getElementById('send-otp-btn');
+const otpBox             = document.getElementById('otp-box');
+const otpInput           = document.getElementById('form-otp');
+const verifyOtpBtn       = document.getElementById('verify-otp-btn');
+const resendOtpBtn       = document.getElementById('resend-otp-btn');
+const otpHint            = document.getElementById('otp-hint');
+const otpStatus          = document.getElementById('otp-status');
+const phoneVerifiedBadge = document.getElementById('phone-verified-badge');
+const changePhoneBtn     = document.getElementById('change-phone-btn');
+
+let phoneVerificationToken = '';
+let verifiedPhoneRaw       = '';
+let otpCooldownTimer       = null;
 
 function showStatus(type, msg) {
     if (!formStatus) return;
     formStatus.className = 'text-center py-3 px-4 rounded-xl font-semibold text-sm ' +
         (type === 'success'
-            ? 'bg-green-50 text-green-700 border border-green-200'
+            ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
             : 'bg-red-50 text-red-700 border border-red-200');
     formStatus.textContent = msg;
     formStatus.classList.remove('hidden');
-    setTimeout(() => formStatus.classList.add('hidden'), 6000);
+    setTimeout(() => formStatus.classList.add('hidden'), 7000);
+}
+
+function showOtpFeedback(type, msg) {
+    if (!otpStatus) return;
+    otpStatus.className = 'text-xs font-semibold ' +
+        (type === 'success' ? 'text-emerald-700' : 'text-red-600');
+    otpStatus.textContent = msg;
+    otpStatus.classList.remove('hidden');
+}
+
+function startOtpCooldown(seconds) {
+    if (!resendOtpBtn) return;
+    clearInterval(otpCooldownTimer);
+    let remaining = seconds;
+    resendOtpBtn.disabled = true;
+    resendOtpBtn.classList.add('text-slate-400');
+    resendOtpBtn.classList.remove('text-slate-900', 'underline');
+    resendOtpBtn.textContent = `Resend in ${remaining}s`;
+
+    otpCooldownTimer = setInterval(() => {
+        remaining -= 1;
+        if (remaining <= 0) {
+            clearInterval(otpCooldownTimer);
+            resendOtpBtn.disabled = false;
+            resendOtpBtn.classList.remove('text-slate-400');
+            resendOtpBtn.classList.add('text-slate-900', 'underline');
+            resendOtpBtn.textContent = 'Resend OTP';
+        } else {
+            resendOtpBtn.textContent = `Resend in ${remaining}s`;
+        }
+    }, 1000);
+}
+
+function resetPhoneVerification() {
+    phoneVerificationToken = '';
+    verifiedPhoneRaw = '';
+    clearInterval(otpCooldownTimer);
+
+    if (phoneInput) {
+        phoneInput.readOnly = false;
+        phoneInput.classList.remove('border-emerald-500', 'bg-emerald-50/40');
+    }
+    if (sendOtpBtn) {
+        sendOtpBtn.classList.remove('hidden');
+        sendOtpBtn.disabled = false;
+        sendOtpBtn.innerHTML = '<i class="fab fa-whatsapp text-emerald-400 text-base"></i><span>Send OTP</span>';
+    }
+    if (phoneVerifiedBadge) {
+        phoneVerifiedBadge.classList.add('hidden');
+        phoneVerifiedBadge.classList.remove('inline-flex');
+    }
+    if (otpBox) otpBox.classList.add('hidden');
+    if (otpInput) otpInput.value = '';
+    if (otpStatus) otpStatus.classList.add('hidden');
+}
+
+async function requestWhatsAppOtp() {
+    if (!phoneInput) return;
+    const phone = phoneInput.value.trim();
+    const digits = phone.replace(/\D/g, '');
+    const website = document.getElementById('form-website') ? document.getElementById('form-website').value.trim() : '';
+
+    if (digits.length < 10) {
+        showStatus('error', 'Please enter a valid 10-digit WhatsApp mobile number.');
+        phoneInput.focus();
+        return;
+    }
+
+    if (sendOtpBtn) {
+        sendOtpBtn.disabled = true;
+        sendOtpBtn.innerHTML = '<i class="fas fa-circle-notch fa-spin"></i><span>Sending…</span>';
+    }
+    if (resendOtpBtn) resendOtpBtn.disabled = true;
+
+    try {
+        const res = await fetch('/api/send-otp.php', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ phone, website })
+        });
+        const result = await res.json().catch(() => ({ success: false, error: 'Malformed server response' }));
+
+        if (res.ok && result.success) {
+            if (otpBox) otpBox.classList.remove('hidden');
+            if (otpHint && result.masked_phone) {
+                otpHint.innerHTML = `<i class="fab fa-whatsapp text-emerald-600 mr-1"></i> Enter 6-digit OTP sent to <strong>${result.masked_phone}</strong>`;
+            }
+            if (otpStatus) otpStatus.classList.add('hidden');
+            if (sendOtpBtn) {
+                sendOtpBtn.innerHTML = '<i class="fab fa-whatsapp text-emerald-400 text-base"></i><span>OTP Sent</span>';
+            }
+            startOtpCooldown(result.cooldown || 45);
+            if (otpInput) {
+                otpInput.value = '';
+                otpInput.focus();
+            }
+        } else {
+            if (result.cooldown) startOtpCooldown(result.cooldown);
+            throw new Error(result.error || 'Could not send WhatsApp OTP.');
+        }
+    } catch (err) {
+        if (otpBox && !otpBox.classList.contains('hidden')) {
+            showOtpFeedback('error', err.message || 'Could not send OTP.');
+        } else {
+            showStatus('error', err.message || 'Could not send WhatsApp OTP.');
+        }
+        if (sendOtpBtn) {
+            sendOtpBtn.disabled = false;
+            sendOtpBtn.innerHTML = '<i class="fab fa-whatsapp text-emerald-400 text-base"></i><span>Send OTP</span>';
+        }
+    }
+}
+
+async function confirmWhatsAppOtp() {
+    if (!phoneInput || !otpInput) return;
+    const phone = phoneInput.value.trim();
+    const otp = otpInput.value.replace(/\D/g, '');
+
+    if (otp.length !== 6) {
+        showOtpFeedback('error', 'Please enter the 6-digit OTP from WhatsApp.');
+        otpInput.focus();
+        return;
+    }
+
+    if (verifyOtpBtn) {
+        verifyOtpBtn.disabled = true;
+        verifyOtpBtn.innerHTML = '<i class="fas fa-circle-notch fa-spin"></i><span>Verifying…</span>';
+    }
+
+    try {
+        const res = await fetch('/api/verify-otp.php', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ phone, otp })
+        });
+        const result = await res.json().catch(() => ({ success: false, error: 'Malformed server response' }));
+
+        if (res.ok && result.success && result.verification_token) {
+            phoneVerificationToken = result.verification_token;
+            verifiedPhoneRaw = phone;
+            clearInterval(otpCooldownTimer);
+
+            phoneInput.readOnly = true;
+            phoneInput.classList.add('border-emerald-500', 'bg-emerald-50/40');
+            if (sendOtpBtn) sendOtpBtn.classList.add('hidden');
+            if (otpBox) otpBox.classList.add('hidden');
+            if (phoneVerifiedBadge) {
+                phoneVerifiedBadge.classList.remove('hidden');
+                phoneVerifiedBadge.classList.add('inline-flex');
+            }
+            if (formStatus) formStatus.classList.add('hidden');
+        } else {
+            throw new Error(result.error || 'Invalid OTP. Please try again.');
+        }
+    } catch (err) {
+        showOtpFeedback('error', err.message || 'Invalid OTP.');
+    }
+
+    if (verifyOtpBtn) {
+        verifyOtpBtn.disabled = false;
+        verifyOtpBtn.innerHTML = '<i class="fas fa-check"></i><span>Verify</span>';
+    }
+}
+
+if (sendOtpBtn) {
+    sendOtpBtn.addEventListener('click', requestWhatsAppOtp);
+}
+if (resendOtpBtn) {
+    resendOtpBtn.addEventListener('click', requestWhatsAppOtp);
+}
+if (verifyOtpBtn) {
+    verifyOtpBtn.addEventListener('click', confirmWhatsAppOtp);
+}
+if (changePhoneBtn) {
+    changePhoneBtn.addEventListener('click', () => {
+        resetPhoneVerification();
+        if (phoneInput) phoneInput.focus();
+    });
+}
+if (phoneInput) {
+    phoneInput.addEventListener('input', () => {
+        if (phoneVerificationToken && phoneInput.value.trim() !== verifiedPhoneRaw) {
+            resetPhoneVerification();
+        } else if (sendOtpBtn && sendOtpBtn.disabled && (!otpBox || otpBox.classList.contains('hidden'))) {
+            sendOtpBtn.disabled = false;
+        }
+    });
+}
+if (otpInput) {
+    otpInput.addEventListener('input', () => {
+        const cleaned = otpInput.value.replace(/\D/g, '').slice(0, 6);
+        if (otpInput.value !== cleaned) otpInput.value = cleaned;
+        if (cleaned.length === 6) {
+            confirmWhatsAppOtp();
+        }
+    });
+    otpInput.addEventListener('keydown', e => {
+        if (e.key === 'Enter') {
+            e.preventDefault();
+            confirmWhatsAppOtp();
+        }
+    });
 }
 
 if (contactForm) {
@@ -262,13 +478,23 @@ if (contactForm) {
 
         const name    = document.getElementById('form-name').value.trim();
         const email   = document.getElementById('form-email').value.trim();
-        const phone   = document.getElementById('form-phone') ? document.getElementById('form-phone').value.trim() : '';
+        const phone   = phoneInput ? phoneInput.value.trim() : '';
         const service = document.getElementById('form-service') ? document.getElementById('form-service').value.trim() : '';
         const message = document.getElementById('form-message').value.trim();
         const website = document.getElementById('form-website') ? document.getElementById('form-website').value.trim() : '';
 
-        if (!name || !email || !message) {
-            showStatus('error', 'Please fill in all required fields.');
+        if (!name || !email || !phone || !message) {
+            showStatus('error', 'Please fill in all required fields including your WhatsApp phone number.');
+            return;
+        }
+
+        if (!phoneVerificationToken) {
+            showStatus('error', 'Please verify your phone number via WhatsApp OTP before sending your message.');
+            if (otpBox && !otpBox.classList.contains('hidden') && otpInput) {
+                otpInput.focus();
+            } else if (sendOtpBtn) {
+                sendOtpBtn.focus();
+            }
             return;
         }
 
@@ -283,20 +509,29 @@ if (contactForm) {
                 headers: {
                     'Content-Type': 'application/json'
                 },
-                body: JSON.stringify({ name, email, phone, service, message, website })
+                body: JSON.stringify({
+                    name,
+                    email,
+                    phone,
+                    service,
+                    message,
+                    website,
+                    verification_token: phoneVerificationToken
+                })
             });
 
             const result = await res.json().catch(() => ({ success: false, error: 'Malformed server response' }));
 
             if (res.ok && result.success) {
-                showStatus('success', 'Your message was sent! We will get back to you shortly.');
+                showStatus('success', 'Your verified enquiry was sent! We will get back to you shortly.');
                 contactForm.reset();
+                resetPhoneVerification();
             } else {
-                throw new Error(result.error || 'Server error ' + res.status);
+                throw new Error(result.error || 'Could not send message. Please email us directly at leenaitsolutions@gmail.com');
             }
         } catch (err) {
             console.error('Email send error:', err);
-            showStatus('error', 'Could not send message. Please email us directly at leenaitsolutions@gmail.com');
+            showStatus('error', err.message || 'Could not send message. Please email us directly at leenaitsolutions@gmail.com');
         }
 
         if (submitBtn) {
