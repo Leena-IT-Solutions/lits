@@ -126,7 +126,7 @@ include $path_prefix . 'includes/header.php';
                             <textarea id="form-message" required rows="4" placeholder="Tell us about your project…" class="form-input resize-none"></textarea>
                         </div>
                         <button type="submit" id="submit-btn"
-                            class="w-full bg-primary text-white font-bold py-4 px-8 rounded-xl hover:bg-primary-d transition-all transform hover:scale-[1.02] shadow-lg shadow-purple-200 flex items-center justify-center gap-2 text-base">
+                            class="w-full bg-primary text-white font-bold py-4 px-8 rounded-xl hover:bg-primary-d transition-all transform hover:scale-[1.02] shadow-lg shadow-slate-900/10 flex items-center justify-center gap-2 text-base">
                             <i class="fas fa-paper-plane"></i>
                             <span>Send Message</span>
                         </button>

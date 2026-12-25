@@ -99,7 +99,7 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
     exit;
 }
 
-// Construct Email HTML (aligned with LITS purple brand theme)
+// Construct Email HTML (aligned with LITS Executive Slate + Crimson brand theme)
 $escapedName = htmlspecialchars($cleanName, ENT_QUOTES, 'UTF-8');
 $escapedEmail = htmlspecialchars($email, ENT_QUOTES, 'UTF-8');
 $escapedPhone = htmlspecialchars($phone ?: '—', ENT_QUOTES, 'UTF-8');
@@ -108,16 +108,16 @@ $escapedMessage = nl2br(htmlspecialchars($message, ENT_QUOTES, 'UTF-8'));
 
 $htmlContent = "
 <div style=\"font-family:Arial,sans-serif;max-width:600px;margin:0 auto;\">
-  <div style=\"background:linear-gradient(135deg,#7C3AED 0%,#4C1D95 100%);padding:24px;border-radius:12px 12px 0 0;\">
+  <div style=\"background:#0F172A;border-bottom:3px solid #DC2626;padding:24px;border-radius:12px 12px 0 0;\">
     <h2 style=\"color:#fff;margin:0;\">New Contact Form Submission</h2>
-    <p style=\"color:#DDD6FE;margin:4px 0 0;\">Leena IT Solutions — leenaitsolutions.in</p>
+    <p style=\"color:#94A3B8;margin:4px 0 0;\">Leena IT Solutions — leenaitsolutions.in</p>
   </div>
   <div style=\"padding:24px;background:#fff;border:1px solid #e5e7eb;border-radius:0 0 12px 12px;\">
     <table style=\"width:100%;border-collapse:collapse;\">
       <tr><td style=\"padding:8px 12px;font-weight:700;color:#374151;width:150px;\">Name</td>
           <td style=\"padding:8px 12px;color:#111827;\">{$escapedName}</td></tr>
       <tr style=\"background:#f9fafb;\"><td style=\"padding:8px 12px;font-weight:700;color:#374151;\">Email</td>
-          <td style=\"padding:8px 12px;color:#111827;\"><a href=\"mailto:{$escapedEmail}\" style=\"color:#7C3AED;\">{$escapedEmail}</a></td></tr>
+          <td style=\"padding:8px 12px;color:#111827;\"><a href=\"mailto:{$escapedEmail}\" style=\"color:#DC2626;font-weight:600;\">{$escapedEmail}</a></td></tr>
       <tr><td style=\"padding:8px 12px;font-weight:700;color:#374151;\">Phone</td>
           <td style=\"padding:8px 12px;color:#111827;\">{$escapedPhone}</td></tr>
       <tr style=\"background:#f9fafb;\"><td style=\"padding:8px 12px;font-weight:700;color:#374151;\">Service Interested</td>

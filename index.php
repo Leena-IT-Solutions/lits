@@ -100,14 +100,14 @@ include $path_prefix . 'includes/header.php';
                     </h1>
 
                     <!-- Subtitle + Rotating tagline -->
-                    <p class="text-purple-100/80 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-3 animate-fade-up-delay">
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-3 animate-fade-up-delay">
                         <strong class="text-white font-bold">Leena IT Solutions (LITS)</strong> builds high-converting websites, Android &amp; iOS apps, SaaS platforms, and IoT embedded systems for growing businesses across Maharashtra &amp; India.
                     </p>
 
                     <div class="h-8 flex items-center justify-center lg:justify-start mb-8 animate-fade-up-delay">
-                        <span class="inline-block w-2 h-2 rounded-full bg-purple-400 mr-2.5"></span>
+                        <span class="inline-block w-2 h-2 rounded-full bg-primary mr-2.5"></span>
                         <p id="hero-tagline"
-                            class="text-sm sm:text-base text-purple-300 font-medium italic tagline-fade">
+                            class="text-sm sm:text-base text-slate-300 font-medium italic tagline-fade">
                         </p>
                     </div>
 
@@ -209,10 +209,10 @@ include $path_prefix . 'includes/header.php';
 
                     <!-- Floating capability pills under orbit -->
                     <div class="mt-6 flex flex-wrap justify-center gap-2 max-w-sm animate-fade-up-delay2">
-                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 border border-purple-400/25 text-purple-200">Laravel &amp; PHP</span>
-                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 border border-purple-400/25 text-purple-200">Flutter (iOS &amp; Android)</span>
-                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 border border-purple-400/25 text-purple-200">React &amp; Cloud SaaS</span>
-                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 border border-purple-400/25 text-purple-200">IoT &amp; Firmware</span>
+                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 border border-slate-700 text-slate-300">Laravel &amp; PHP</span>
+                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 border border-slate-700 text-slate-300">Flutter (iOS &amp; Android)</span>
+                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 border border-slate-700 text-slate-300">React &amp; Cloud SaaS</span>
+                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 border border-slate-700 text-slate-300">IoT &amp; Firmware</span>
                     </div>
                 </div>
 
@@ -221,7 +221,7 @@ include $path_prefix . 'includes/header.php';
 
         <!-- Scroll indicator -->
         <div class="hidden sm:block absolute bottom-4 left-1/2 -translate-x-1/2 animate-bounce z-10">
-            <a href="#services" class="flex flex-col items-center gap-0.5 text-purple-400/60 hover:text-purple-200 transition-colors">
+            <a href="#services" class="flex flex-col items-center gap-0.5 text-slate-400 hover:text-slate-300 transition-colors">
                 <span class="text-[8px] tracking-[0.4em] uppercase font-semibold">Scroll</span>
                 <i class="fas fa-chevron-down text-sm"></i>
             </a>
@@ -276,27 +276,27 @@ include $path_prefix . 'includes/header.php';
 
                 <!-- Featured Bento Card (Spans 2 columns on lg) -->
                 <a href="services/web-application"
-                    class="lg:col-span-2 bg-gradient-to-br from-primary to-purple-900 text-white rounded-3xl p-8 sm:p-10 shadow-xl hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 group no-underline relative overflow-hidden flex flex-col justify-between">
+                    class="lg:col-span-2 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white rounded-3xl p-8 sm:p-10 shadow-xl hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 group no-underline relative overflow-hidden flex flex-col justify-between">
                     <div class="deco-circle deco-circle-1"></div>
                     <div class="relative z-10">
                         <div class="flex items-center justify-between gap-4 mb-6">
                             <div class="w-14 h-14 rounded-2xl bg-white/15 backdrop-blur-sm flex items-center justify-center">
                                 <i class="fas fa-laptop-code text-2xl text-white"></i>
                             </div>
-                            <span class="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-white/15 text-purple-100">
+                            <span class="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-white/15 text-slate-300">
                                 Most Popular
                             </span>
                         </div>
                         <h3 class="text-2xl sm:text-3xl font-black mb-3">Custom Web Applications &amp; ERP / CRM</h3>
-                        <p class="text-purple-100/90 leading-relaxed text-sm sm:text-base max-w-2xl mb-6">
+                        <p class="text-slate-300 leading-relaxed text-sm sm:text-base max-w-2xl mb-6">
                             Powerful, scalable web platforms built with Laravel, React, and MySQL to automate billing, inventory, HR/payroll, customer portals, and multi-branch operations.
                         </p>
                     </div>
                     <div class="relative z-10 flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-white/15">
                         <div class="flex flex-wrap gap-2">
-                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/10 text-purple-100">Custom Dashboards</span>
-                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/10 text-purple-100">Role-Based Access</span>
-                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/10 text-purple-100">Cloud Hosted</span>
+                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/10 text-slate-300">Custom Dashboards</span>
+                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/10 text-slate-300">Role-Based Access</span>
+                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/10 text-slate-300">Cloud Hosted</span>
                         </div>
                         <span class="inline-flex items-center gap-1.5 text-white text-sm font-bold group-hover:translate-x-1 transition-transform">
                             Explore Service <i class="fas fa-arrow-right"></i>
@@ -380,7 +380,7 @@ include $path_prefix . 'includes/header.php';
                             <i class="fas fa-microchip text-2xl text-primary group-hover:text-white transition-colors"></i>
                         </div>
                         <div>
-                            <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-primary bg-purple-50 px-3 py-1 rounded-full mb-2">Hardware + Cloud</span>
+                            <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-primary bg-slate-100 px-3 py-1 rounded-full mb-2">Hardware + Cloud</span>
                             <h3 class="text-xl font-black text-gray-900 mb-2">Embedded Systems &amp; Industrial IoT</h3>
                             <p class="text-gray-500 leading-relaxed text-sm">
                                 Microcontroller firmware, sensor telemetry, GPS/GSM trackers, smart controllers, and real-time cloud dashboards built for manufacturers and MIDC industries.
@@ -425,7 +425,7 @@ include $path_prefix . 'includes/header.php';
                     <div class="divider-line mt-4"></div>
                 </div>
                 <a href="/products"
-                    class="inline-flex items-center gap-2 self-start md:self-auto bg-purple-50 text-primary hover:bg-primary hover:text-white font-bold px-6 py-3 rounded-full transition-all text-sm">
+                    class="inline-flex items-center gap-2 self-start md:self-auto bg-slate-100 text-primary hover:bg-primary hover:text-white font-bold px-6 py-3 rounded-full transition-all text-sm">
                     View All 5 Products <i class="fas fa-arrow-right"></i>
                 </a>
             </div>
@@ -433,7 +433,7 @@ include $path_prefix . 'includes/header.php';
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
 
                 <!-- Product 1: Payroll & Attendance -->
-                <div class="rounded-3xl border border-gray-100 bg-gray-50/70 p-8 hover:bg-white hover:shadow-xl hover:border-purple-200 transition-all duration-300 flex flex-col justify-between">
+                <div class="rounded-3xl border border-gray-100 bg-gray-50/70 p-8 hover:bg-white hover:shadow-xl hover:border-slate-200 transition-all duration-300 flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between gap-4 mb-5">
                             <div class="flex items-center gap-3.5">
@@ -467,7 +467,7 @@ include $path_prefix . 'includes/header.php';
                 </div>
 
                 <!-- Product 2: Wheelstr -->
-                <div class="rounded-3xl border border-gray-100 bg-gray-50/70 p-8 hover:bg-white hover:shadow-xl hover:border-purple-200 transition-all duration-300 flex flex-col justify-between">
+                <div class="rounded-3xl border border-gray-100 bg-gray-50/70 p-8 hover:bg-white hover:shadow-xl hover:border-slate-200 transition-all duration-300 flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between gap-4 mb-5">
                             <div class="flex items-center gap-3.5">
@@ -501,7 +501,7 @@ include $path_prefix . 'includes/header.php';
                 </div>
 
                 <!-- Product 3: EatsOnly -->
-                <div class="rounded-3xl border border-gray-100 bg-gray-50/70 p-8 hover:bg-white hover:shadow-xl hover:border-purple-200 transition-all duration-300 flex flex-col justify-between">
+                <div class="rounded-3xl border border-gray-100 bg-gray-50/70 p-8 hover:bg-white hover:shadow-xl hover:border-slate-200 transition-all duration-300 flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between gap-4 mb-5">
                             <div class="flex items-center gap-3.5">
@@ -535,7 +535,7 @@ include $path_prefix . 'includes/header.php';
                 </div>
 
                 <!-- Product 4: TheYeshuaa -->
-                <div class="rounded-3xl border border-gray-100 bg-gray-50/70 p-8 hover:bg-white hover:shadow-xl hover:border-purple-200 transition-all duration-300 flex flex-col justify-between">
+                <div class="rounded-3xl border border-gray-100 bg-gray-50/70 p-8 hover:bg-white hover:shadow-xl hover:border-slate-200 transition-all duration-300 flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between gap-4 mb-5">
                             <div class="flex items-center gap-3.5">
@@ -598,22 +598,22 @@ include $path_prefix . 'includes/header.php';
                     <!-- Stats Grid -->
                     <div class="grid grid-cols-2 gap-4">
                         <div
-                            class="stat-card bg-white rounded-2xl p-5 text-center border border-purple-100 hover:border-purple-300">
+                            class="stat-card bg-white rounded-2xl p-5 text-center border border-slate-200 hover:border-slate-300">
                             <div class="text-3xl font-black text-primary mb-1" id="counter-projects">500+</div>
                             <div class="text-gray-500 text-sm font-semibold">Projects Completed</div>
                         </div>
                         <div
-                            class="stat-card bg-white rounded-2xl p-5 text-center border border-purple-100 hover:border-purple-300">
+                            class="stat-card bg-white rounded-2xl p-5 text-center border border-slate-200 hover:border-slate-300">
                             <div class="text-3xl font-black text-primary mb-1" id="counter-years">19+</div>
                             <div class="text-gray-500 text-sm font-semibold">Years of Experience</div>
                         </div>
                         <div
-                            class="stat-card bg-white rounded-2xl p-5 text-center border border-purple-100 hover:border-purple-300">
+                            class="stat-card bg-white rounded-2xl p-5 text-center border border-slate-200 hover:border-slate-300">
                             <div class="text-3xl font-black text-primary mb-1">5+</div>
                             <div class="text-gray-500 text-sm font-semibold">Own SaaS Products</div>
                         </div>
                         <div
-                            class="stat-card bg-white rounded-2xl p-5 text-center border border-purple-100 hover:border-purple-300">
+                            class="stat-card bg-white rounded-2xl p-5 text-center border border-slate-200 hover:border-slate-300">
                             <div class="text-3xl font-black text-primary mb-1">100%</div>
                             <div class="text-gray-500 text-sm font-semibold">Client Satisfaction</div>
                         </div>
@@ -623,7 +623,7 @@ include $path_prefix . 'includes/header.php';
                 <!-- Right: Visual Card -->
                 <div class="relative">
                     <div
-                        class="about-card bg-gradient-to-br from-primary to-purple-900 rounded-3xl p-10 text-white shadow-2xl shadow-purple-900/40 relative overflow-hidden">
+                        class="about-card bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 rounded-3xl p-10 text-white shadow-2xl shadow-slate-900/25 relative overflow-hidden">
                         <!-- Decorative circles -->
                         <div class="deco-circle deco-circle-1"></div>
                         <div class="deco-circle deco-circle-2"></div>
@@ -636,45 +636,45 @@ include $path_prefix . 'includes/header.php';
                                 </picture>
                             </div>
                             <h3 class="text-2xl font-black mb-2">Leena IT Solutions</h3>
-                            <p class="text-purple-200 text-sm tracking-widest mb-8 uppercase">Technology . Innovation .
+                            <p class="text-slate-300 text-sm tracking-widest mb-8 uppercase">Technology . Innovation .
                                 Excellence</p>
 
                             <div class="grid grid-cols-3 gap-3">
                                 <div class="bg-white/10 rounded-2xl p-4 backdrop-blur-sm">
-                                    <i class="fas fa-globe text-3xl text-purple-300 mb-2 block"></i>
-                                    <p class="text-xs text-purple-200 font-semibold">Web Dev</p>
+                                    <i class="fas fa-globe text-3xl text-slate-300 mb-2 block"></i>
+                                    <p class="text-xs text-slate-300 font-semibold">Web Dev</p>
                                 </div>
                                 <div class="bg-white/10 rounded-2xl p-4 backdrop-blur-sm">
-                                    <i class="fas fa-mobile-alt text-3xl text-purple-300 mb-2 block"></i>
-                                    <p class="text-xs text-purple-200 font-semibold">Mobile</p>
+                                    <i class="fas fa-mobile-alt text-3xl text-slate-300 mb-2 block"></i>
+                                    <p class="text-xs text-slate-300 font-semibold">Mobile</p>
                                 </div>
                                 <div class="bg-white/10 rounded-2xl p-4 backdrop-blur-sm">
-                                    <i class="fas fa-microchip text-3xl text-purple-300 mb-2 block"></i>
-                                    <p class="text-xs text-purple-200 font-semibold">IoT</p>
+                                    <i class="fas fa-microchip text-3xl text-slate-300 mb-2 block"></i>
+                                    <p class="text-xs text-slate-300 font-semibold">IoT</p>
                                 </div>
                                 <div class="bg-white/10 rounded-2xl p-4 backdrop-blur-sm">
-                                    <i class="fas fa-plug text-3xl text-purple-300 mb-2 block"></i>
-                                    <p class="text-xs text-purple-200 font-semibold">APIs</p>
+                                    <i class="fas fa-plug text-3xl text-slate-300 mb-2 block"></i>
+                                    <p class="text-xs text-slate-300 font-semibold">APIs</p>
                                 </div>
                                 <div class="bg-white/10 rounded-2xl p-4 backdrop-blur-sm">
-                                    <i class="fas fa-laptop-code text-3xl text-purple-300 mb-2 block"></i>
-                                    <p class="text-xs text-purple-200 font-semibold">SaaS</p>
+                                    <i class="fas fa-laptop-code text-3xl text-slate-300 mb-2 block"></i>
+                                    <p class="text-xs text-slate-300 font-semibold">SaaS</p>
                                 </div>
                                 <div class="bg-white/10 rounded-2xl p-4 backdrop-blur-sm">
-                                    <i class="fas fa-shield-alt text-3xl text-purple-300 mb-2 block"></i>
-                                    <p class="text-xs text-purple-200 font-semibold">Quality</p>
+                                    <i class="fas fa-shield-alt text-3xl text-slate-300 mb-2 block"></i>
+                                    <p class="text-xs text-slate-300 font-semibold">Quality</p>
                                 </div>
                             </div>
 
                             <div class="mt-8 text-center">
-                                <p class="text-purple-200 text-xs font-semibold tracking-widest uppercase">Est. 2007 ·
+                                <p class="text-slate-300 text-xs font-semibold tracking-widest uppercase">Est. 2007 ·
                                     Ambernath, India</p>
                             </div>
                         </div>
                     </div>
                     <!-- Offset accent blocks -->
-                    <div class="absolute -top-4 -right-4 w-20 h-20 bg-purple-100 rounded-2xl -z-10"></div>
-                    <div class="absolute -bottom-4 -left-4 w-28 h-28 bg-purple-50 rounded-2xl -z-10"></div>
+                    <div class="absolute -top-4 -right-4 w-20 h-20 bg-slate-100 rounded-2xl -z-10"></div>
+                    <div class="absolute -bottom-4 -left-4 w-28 h-28 bg-slate-100 rounded-2xl -z-10"></div>
                 </div>
             </div>
         </div>
@@ -706,7 +706,7 @@ include $path_prefix . 'includes/header.php';
                         </p>
                     </div>
                     <div class="flex items-center gap-3 pt-4 border-t border-gray-200/70">
-                        <div class="w-10 h-10 rounded-full bg-purple-100 text-primary font-black flex items-center justify-center text-sm">CT</div>
+                        <div class="w-10 h-10 rounded-full bg-slate-100 text-primary font-black flex items-center justify-center text-sm">CT</div>
                         <div>
                             <div class="font-black text-gray-900 text-sm">Cornerstone Turfs</div>
                             <div class="text-xs text-gray-500">Sports Booking Web &amp; App</div>
@@ -725,7 +725,7 @@ include $path_prefix . 'includes/header.php';
                         </p>
                     </div>
                     <div class="flex items-center gap-3 pt-4 border-t border-gray-200/70">
-                        <div class="w-10 h-10 rounded-full bg-purple-100 text-primary font-black flex items-center justify-center text-sm">SV</div>
+                        <div class="w-10 h-10 rounded-full bg-slate-100 text-primary font-black flex items-center justify-center text-sm">SV</div>
                         <div>
                             <div class="font-black text-gray-900 text-sm">Sarvodaya Vidyalay</div>
                             <div class="text-xs text-gray-500">School Website &amp; Payroll System</div>
@@ -744,7 +744,7 @@ include $path_prefix . 'includes/header.php';
                         </p>
                     </div>
                     <div class="flex items-center gap-3 pt-4 border-t border-gray-200/70">
-                        <div class="w-10 h-10 rounded-full bg-purple-100 text-primary font-black flex items-center justify-center text-sm">AR</div>
+                        <div class="w-10 h-10 rounded-full bg-slate-100 text-primary font-black flex items-center justify-center text-sm">AR</div>
                         <div>
                             <div class="font-black text-gray-900 text-sm">AR Computers</div>
                             <div class="text-xs text-gray-500">Retail &amp; Service Portal, Ambernath</div>
@@ -856,7 +856,7 @@ include $path_prefix . 'includes/header.php';
                                 class="form-input resize-none"></textarea>
                         </div>
                         <button type="submit" id="submit-btn"
-                            class="w-full bg-primary text-white font-bold py-4 px-8 rounded-xl hover:bg-primary-d transition-all transform hover:scale-[1.02] shadow-lg shadow-purple-200 flex items-center justify-center gap-2 text-base">
+                            class="w-full bg-primary text-white font-bold py-4 px-8 rounded-xl hover:bg-primary-d transition-all transform hover:scale-[1.02] shadow-lg shadow-slate-900/10 flex items-center justify-center gap-2 text-base">
                             <i class="fas fa-paper-plane"></i>
                             <span>Send Message</span>
                         </button>

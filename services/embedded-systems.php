@@ -28,7 +28,7 @@ include $path_prefix . 'includes/header.php';
             </h1>
             <p class="text-gray-500 text-lg max-w-2xl mb-8">Custom hardware programming, firmware development, smart IoT solutions, and industrial automation designed for specialized hardware requirements.</p>
             <div class="flex flex-wrap gap-4">
-                <a href="../contact" class="inline-flex items-center gap-2 bg-primary text-white font-bold px-8 py-3.5 rounded-full hover:bg-primary-d transition-all shadow-lg shadow-purple-200 text-sm">
+                <a href="../contact" class="inline-flex items-center gap-2 bg-primary text-white font-bold px-8 py-3.5 rounded-full hover:bg-primary-d transition-all shadow-lg shadow-slate-900/10 text-sm">
                     <i class="fas fa-rocket"></i> Get a Free Quote
                 </a>
                 <a href="tel:+919096189183" class="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-semibold px-8 py-3.5 rounded-full hover:border-primary hover:text-primary transition-all text-sm">
@@ -210,9 +210,9 @@ include $path_prefix . 'includes/header.php';
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="cta-banner p-10 md:p-14 text-center relative z-10">
                 <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Ready to Automate & Grow?</h2>
-                <p class="text-purple-100 text-lg mb-8">Get a secure, custom-engineered embedded systems solution designed for your business. Free consultant discussion, no obligation.</p>
+                <p class="text-slate-300 text-lg mb-8">Get a secure, custom-engineered embedded systems solution designed for your business. Free consultant discussion, no obligation.</p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="../contact" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg text-base">
+                    <a href="../contact" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-slate-100 transition-all shadow-lg text-base">
                         <i class="fas fa-paper-plane"></i> Discuss Your Project
                     </a>
                     <a href="tel:+919096189183" class="inline-flex items-center gap-2 border-2 border-white/40 text-white font-semibold px-9 py-4 rounded-full hover:bg-white/10 transition-all text-base">

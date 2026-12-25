@@ -74,12 +74,12 @@ include $path_prefix . 'includes/header.php';
                     <p class="text-gray-600 leading-relaxed mb-8">
                         From eye-catching websites and powerful web applications to mobile apps, API integrations, and cutting-edge embedded systems — we bring deep expertise and genuine passion to every project we undertake.
                     </p>
-                    <a href="contact" class="inline-flex items-center gap-2 bg-primary text-white font-bold px-8 py-3.5 rounded-full hover:bg-primary-d transition-all shadow-lg shadow-purple-200">
+                    <a href="contact" class="inline-flex items-center gap-2 bg-primary text-white font-bold px-8 py-3.5 rounded-full hover:bg-primary-d transition-all shadow-lg shadow-slate-900/10">
                         <i class="fas fa-rocket"></i> Work With Us
                     </a>
                 </div>
                 <div class="relative">
-                    <div class="about-card bg-gradient-to-br from-primary to-purple-900 rounded-3xl p-10 text-white shadow-2xl shadow-purple-900/40 relative overflow-hidden">
+                    <div class="about-card bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 rounded-3xl p-10 text-white shadow-2xl shadow-slate-900/25 relative overflow-hidden">
                         <div class="deco-circle deco-circle-1"></div>
                         <div class="deco-circle deco-circle-2"></div>
                         <div class="relative z-10 text-center">
@@ -90,38 +90,38 @@ include $path_prefix . 'includes/header.php';
                                 </picture>
                             </div>
                             <h3 class="text-2xl font-black mb-2">Leena IT Solutions</h3>
-                            <p class="text-purple-200 text-sm tracking-widest mb-8 uppercase">Technology · Innovation · Excellence</p>
+                            <p class="text-slate-300 text-sm tracking-widest mb-8 uppercase">Technology · Innovation · Excellence</p>
                             <div class="grid grid-cols-3 gap-3">
                                 <div class="bg-white/10 rounded-2xl p-4 backdrop-blur-sm">
-                                    <i class="fas fa-globe text-3xl text-purple-300 mb-2 block"></i>
-                                    <p class="text-xs text-purple-200 font-semibold">Web Dev</p>
+                                    <i class="fas fa-globe text-3xl text-slate-300 mb-2 block"></i>
+                                    <p class="text-xs text-slate-300 font-semibold">Web Dev</p>
                                 </div>
                                 <div class="bg-white/10 rounded-2xl p-4 backdrop-blur-sm">
-                                    <i class="fas fa-mobile-alt text-3xl text-purple-300 mb-2 block"></i>
-                                    <p class="text-xs text-purple-200 font-semibold">Mobile</p>
+                                    <i class="fas fa-mobile-alt text-3xl text-slate-300 mb-2 block"></i>
+                                    <p class="text-xs text-slate-300 font-semibold">Mobile</p>
                                 </div>
                                 <div class="bg-white/10 rounded-2xl p-4 backdrop-blur-sm">
-                                    <i class="fas fa-microchip text-3xl text-purple-300 mb-2 block"></i>
-                                    <p class="text-xs text-purple-200 font-semibold">IoT</p>
+                                    <i class="fas fa-microchip text-3xl text-slate-300 mb-2 block"></i>
+                                    <p class="text-xs text-slate-300 font-semibold">IoT</p>
                                 </div>
                                 <div class="bg-white/10 rounded-2xl p-4 backdrop-blur-sm">
-                                    <i class="fas fa-plug text-3xl text-purple-300 mb-2 block"></i>
-                                    <p class="text-xs text-purple-200 font-semibold">APIs</p>
+                                    <i class="fas fa-plug text-3xl text-slate-300 mb-2 block"></i>
+                                    <p class="text-xs text-slate-300 font-semibold">APIs</p>
                                 </div>
                                 <div class="bg-white/10 rounded-2xl p-4 backdrop-blur-sm">
-                                    <i class="fas fa-laptop-code text-3xl text-purple-300 mb-2 block"></i>
-                                    <p class="text-xs text-purple-200 font-semibold">Apps</p>
+                                    <i class="fas fa-laptop-code text-3xl text-slate-300 mb-2 block"></i>
+                                    <p class="text-xs text-slate-300 font-semibold">Apps</p>
                                 </div>
                                 <div class="bg-white/10 rounded-2xl p-4 backdrop-blur-sm">
-                                    <i class="fas fa-shield-alt text-3xl text-purple-300 mb-2 block"></i>
-                                    <p class="text-xs text-purple-200 font-semibold">Quality</p>
+                                    <i class="fas fa-shield-alt text-3xl text-slate-300 mb-2 block"></i>
+                                    <p class="text-xs text-slate-300 font-semibold">Quality</p>
                                 </div>
                             </div>
-                            <p class="text-purple-200 text-xs font-semibold tracking-widest uppercase mt-8">Est. 2007 · Ambernath, India</p>
+                            <p class="text-slate-300 text-xs font-semibold tracking-widest uppercase mt-8">Est. 2007 · Ambernath, India</p>
                         </div>
                     </div>
-                    <div class="absolute -top-4 -right-4 w-20 h-20 bg-purple-100 rounded-2xl -z-10"></div>
-                    <div class="absolute -bottom-4 -left-4 w-28 h-28 bg-purple-50 rounded-2xl -z-10"></div>
+                    <div class="absolute -top-4 -right-4 w-20 h-20 bg-slate-100 rounded-2xl -z-10"></div>
+                    <div class="absolute -bottom-4 -left-4 w-28 h-28 bg-slate-100 rounded-2xl -z-10"></div>
                 </div>
             </div>
         </div>
@@ -131,19 +131,19 @@ include $path_prefix . 'includes/header.php';
     <section id="about" class="py-16 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-                <div class="stat-card bg-white rounded-2xl p-6 text-center border border-purple-100 hover:border-purple-300 shadow-sm">
+                <div class="stat-card bg-white rounded-2xl p-6 text-center border border-slate-200 hover:border-slate-300 shadow-sm">
                     <div class="text-4xl font-black text-primary mb-1" id="counter-projects">500+</div>
                     <div class="text-gray-500 text-sm font-semibold">Projects Completed</div>
                 </div>
-                <div class="stat-card bg-white rounded-2xl p-6 text-center border border-purple-100 hover:border-purple-300 shadow-sm">
+                <div class="stat-card bg-white rounded-2xl p-6 text-center border border-slate-200 hover:border-slate-300 shadow-sm">
                     <div class="text-4xl font-black text-primary mb-1" id="counter-years">19+</div>
                     <div class="text-gray-500 text-sm font-semibold">Years of Experience</div>
                 </div>
-                <div class="stat-card bg-white rounded-2xl p-6 text-center border border-purple-100 hover:border-purple-300 shadow-sm">
+                <div class="stat-card bg-white rounded-2xl p-6 text-center border border-slate-200 hover:border-slate-300 shadow-sm">
                     <div class="text-4xl font-black text-primary mb-1">7</div>
                     <div class="text-gray-500 text-sm font-semibold">Core Services</div>
                 </div>
-                <div class="stat-card bg-white rounded-2xl p-6 text-center border border-purple-100 hover:border-purple-300 shadow-sm">
+                <div class="stat-card bg-white rounded-2xl p-6 text-center border border-slate-200 hover:border-slate-300 shadow-sm">
                     <div class="text-4xl font-black text-primary mb-1">100%</div>
                     <div class="text-gray-500 text-sm font-semibold">Client Satisfaction</div>
                 </div>
@@ -221,9 +221,9 @@ include $path_prefix . 'includes/header.php';
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="cta-banner p-10 md:p-14 text-center relative z-10">
                 <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Ready to Build Something Great?</h2>
-                <p class="text-purple-100 text-lg mb-8">Let's discuss your project and create a solution that drives real results for your business.</p>
+                <p class="text-slate-300 text-lg mb-8">Let's discuss your project and create a solution that drives real results for your business.</p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="contact" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg text-base">
+                    <a href="contact" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-slate-100 transition-all shadow-lg text-base">
                         <i class="fas fa-paper-plane"></i> Get In Touch
                     </a>
                     <a href="tel:+919096189183" class="inline-flex items-center gap-2 border-2 border-white/40 text-white font-semibold px-9 py-4 rounded-full hover:bg-white/10 transition-all text-base">

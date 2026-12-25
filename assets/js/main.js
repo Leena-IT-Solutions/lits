@@ -42,13 +42,7 @@ if (mobileServicesBtn && mobileServicesMenu) {
 const navbar = document.getElementById('navbar');
 if (navbar) {
     window.addEventListener('scroll', () => {
-        if (window.scrollY > 60) {
-            navbar.style.background = 'linear-gradient(135deg, rgba(88,28,135,0.98) 0%, rgba(46,16,101,0.99) 100%)';
-            navbar.style.boxShadow  = '0 4px 32px rgba(88,28,135,0.45)';
-        } else {
-            navbar.style.background = '';
-            navbar.style.boxShadow  = '';
-        }
+        navbar.classList.toggle('navbar-scrolled', window.scrollY > 30);
     }, { passive: true });
 }
 
@@ -139,7 +133,7 @@ if (taglineEl) {
             this.vy = (Math.random() - 0.5) * 0.45;
             this.r  = Math.random() * 1.8 + 0.6;
             this.a  = Math.random() * 0.55 + 0.1;
-            this.c  = Math.random() > 0.65 ? '#8B5CF6' : '#ffffff';
+            this.c  = Math.random() > 0.78 ? '#EF4444' : '#E2E8F0';
         }
         step() {
             this.x += this.vx;
@@ -168,8 +162,8 @@ if (taglineEl) {
                 const dist = Math.hypot(dx, dy);
                 if (dist < LINK) {
                     ctx.save();
-                    ctx.globalAlpha = (1 - dist / LINK) * 0.12;
-                    ctx.strokeStyle = '#8B5CF6';
+                    ctx.globalAlpha = (1 - dist / LINK) * 0.11;
+                    ctx.strokeStyle = '#94A3B8';
                     ctx.lineWidth   = 0.6;
                     ctx.beginPath();
                     ctx.moveTo(particles[i].x, particles[i].y);

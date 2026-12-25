@@ -119,10 +119,10 @@ include $path_prefix . 'includes/header.php';
                     <p class="text-gray-600 leading-relaxed mb-4">Based right in Ambernath, we understand the local business landscape — from the MIDC industrial estates to retail shops on the main market road. We've helped manufacturers, traders, schools, clinics, and service businesses across Ambernath establish a powerful online presence.</p>
                     <p class="text-gray-600 leading-relaxed mb-6">With 19+ years of experience and 500+ projects delivered, Leena IT Solutions is one of the most experienced IT companies you'll find locally. Our founder Sandeep Rathod is based here — you can meet us in person, not just on a call.</p>
                     <div class="flex flex-wrap gap-3">
-                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">19+ Years Local</span>
-                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">500+ Projects</span>
-                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">In-Person Meetings</span>
-                        <span class="bg-purple-50 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-purple-100">Full Support</span>
+                        <span class="bg-slate-100 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-slate-200">19+ Years Local</span>
+                        <span class="bg-slate-100 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-slate-200">500+ Projects</span>
+                        <span class="bg-slate-100 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-slate-200">In-Person Meetings</span>
+                        <span class="bg-slate-100 text-primary text-sm font-semibold px-4 py-2 rounded-full border border-slate-200">Full Support</span>
                     </div>
                 </div>
                 <div class="grid grid-cols-2 gap-4">
@@ -192,14 +192,14 @@ include $path_prefix . 'includes/header.php';
             <h2 class="text-3xl font-black text-gray-900 mt-2 mb-3">We Also Serve Nearby Areas</h2>
             <p class="text-gray-500 mb-8 max-w-xl mx-auto">Based in Ambernath, we serve the entire Kalyan-Badlapur-Ulhasnagar belt and beyond.</p>
             <div class="flex flex-wrap justify-center gap-3">
-                <a href="badlapur" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Badlapur</a>
-                <a href="ulhasnagar" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Ulhasnagar</a>
-                <a href="kalyan" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Kalyan</a>
-                <a href="dombivali" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Dombivali</a>
-                <a href="thane" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Thane</a>
-                <a href="mumbai" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Mumbai</a>
-                <a href="navi-mumbai" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Navi Mumbai</a>
-                <a href="pune" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Pune</a>
+                <a href="badlapur" class="px-5 py-2.5 rounded-full border border-slate-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Badlapur</a>
+                <a href="ulhasnagar" class="px-5 py-2.5 rounded-full border border-slate-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Ulhasnagar</a>
+                <a href="kalyan" class="px-5 py-2.5 rounded-full border border-slate-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Kalyan</a>
+                <a href="dombivali" class="px-5 py-2.5 rounded-full border border-slate-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Dombivali</a>
+                <a href="thane" class="px-5 py-2.5 rounded-full border border-slate-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Thane</a>
+                <a href="mumbai" class="px-5 py-2.5 rounded-full border border-slate-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Mumbai</a>
+                <a href="navi-mumbai" class="px-5 py-2.5 rounded-full border border-slate-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Navi Mumbai</a>
+                <a href="pune" class="px-5 py-2.5 rounded-full border border-slate-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Pune</a>
             </div>
         </div>
     </section>
@@ -238,7 +238,7 @@ include $path_prefix . 'includes/header.php';
             <h2 class="text-3xl sm:text-4xl font-black mb-4">Ready to Grow Your Ambernath Business Online?</h2>
             <p class="text-white/80 text-lg mb-8">Get a free consultation with our Ambernath team. No commitment — just honest advice on what technology can do for your business.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="../contact" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-8 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg"><i class="fas fa-rocket"></i> Get Free Quote</a>
+                <a href="../contact" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-8 py-4 rounded-full hover:bg-slate-100 transition-all shadow-lg"><i class="fas fa-rocket"></i> Get Free Quote</a>
                 <a href="tel:+919096189183" class="inline-flex items-center gap-2 border-2 border-white/50 text-white font-semibold px-8 py-4 rounded-full hover:bg-white/10 transition-all"><i class="fas fa-phone"></i> Call Now</a>
             </div>
         </div>

@@ -23,13 +23,13 @@ if (!isset($path_prefix)) $path_prefix = "";
                     </p>
                     <div class="flex gap-4">
                         <a href="https://www.youtube.com/@LeenaITSolutions" target="_blank" rel="noopener" aria-label="YouTube"
-                            class="footer-social text-gray-400 hover:text-purple-400"><i
+                            class="footer-social text-slate-400 hover:text-red-500"><i
                                 class="fab fa-youtube text-lg"></i></a>
                         <a href="https://www.facebook.com/leenaitsolutions.in/" target="_blank" rel="noopener" aria-label="Facebook"
-                            class="footer-social text-gray-400 hover:text-blue-400"><i
+                            class="footer-social text-slate-400 hover:text-blue-400"><i
                                 class="fab fa-facebook-f text-lg"></i></a>
                         <a href="https://www.instagram.com/leenaitsolutions/" target="_blank" rel="noopener" aria-label="Instagram"
-                            class="footer-social text-gray-400 hover:text-pink-400"><i
+                            class="footer-social text-slate-400 hover:text-pink-400"><i
                                 class="fab fa-instagram text-lg"></i></a>
                     </div>
                 </div>
@@ -87,17 +87,17 @@ if (!isset($path_prefix)) $path_prefix = "";
                         <li class="flex items-center gap-3">
                             <i class="fas fa-phone-alt text-primary text-sm flex-shrink-0"></i>
                             <a href="tel:+919096189183"
-                                class="text-gray-400 hover:text-purple-400 transition-colors text-sm">+91 9096 189183</a>
+                                class="text-slate-400 hover:text-white transition-colors text-sm">+91 9096 189183</a>
                         </li>
                         <li class="flex items-start gap-3">
                             <i class="fas fa-envelope text-primary text-sm mt-0.5 flex-shrink-0"></i>
                             <a href="mailto:leenaitsolutions@gmail.com"
-                                class="text-gray-400 hover:text-purple-400 transition-colors text-sm break-all">leenaitsolutions@gmail.com</a>
+                                class="text-slate-400 hover:text-white transition-colors text-sm break-all">leenaitsolutions@gmail.com</a>
                         </li>
                         <li class="flex items-center gap-3">
                             <i class="fas fa-map text-primary text-sm flex-shrink-0"></i>
                             <a href="https://maps.app.goo.gl/xVcCtcweDjD4vSwQA" target="_blank"
-                                class="text-gray-400 hover:text-purple-400 transition-colors text-sm">View on Google Maps</a>
+                                class="text-slate-400 hover:text-white transition-colors text-sm">View on Google Maps</a>
                         </li>
                     </ul>
                 </div>
@@ -118,7 +118,7 @@ if (!isset($path_prefix)) $path_prefix = "";
         <span class="wa-tooltip">Chat on WhatsApp</span>
     </a>
 
-    <script src="<?php echo $path_prefix; ?>assets/js/main.js"></script>
+    <script src="<?php echo $path_prefix; ?>assets/js/main.js?v=2"></script>
 </body>
 
 </html>

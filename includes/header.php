@@ -29,7 +29,7 @@ $contact_active = ($page_name == "contact") ? "active" : "";
     <meta name="keywords" content="<?php echo $page_keywords; ?>">
     <meta name="author" content="Leena IT Solutions">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <meta name="theme-color" content="#7C3AED">
+    <meta name="theme-color" content="#0F172A">
     <meta name="geo.region" content="IN-MH">
     <meta name="geo.placename" content="Ambernath, Thane, Maharashtra">
     <link rel="canonical" href="<?php echo $canonical_url; ?>">
@@ -66,9 +66,9 @@ $contact_active = ($page_name == "contact") ? "active" : "";
     </script>
     <?php endif; ?>
 
-    <link rel="stylesheet" href="<?php echo $path_prefix; ?>assets/css/tailwind.min.css">
+    <link rel="stylesheet" href="<?php echo $path_prefix; ?>assets/css/tailwind.min.css?v=2">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="<?php echo $path_prefix; ?>assets/css/style.css">
+    <link rel="stylesheet" href="<?php echo $path_prefix; ?>assets/css/style.css?v=2">
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-3QXGEMR5Z7"></script>
@@ -80,20 +80,20 @@ $contact_active = ($page_name == "contact") ? "active" : "";
     </script>
 </head>
 
-<body class="bg-white text-gray-800 font-sans overflow-x-hidden">
+<body class="bg-white text-slate-800 font-sans overflow-x-hidden antialiased">
 
-    <!-- ===== NAVBAR ===== -->
+    <!-- ===== NAVBAR (Crisp White Executive Sticky Bar) ===== -->
     <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 navbar-glass transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 md:h-18">
 
                 <!-- LEFT: Logo + Name -->
-                <a href="/" class="flex items-center gap-3">
+                <a href="/" class="flex items-center gap-3 group">
                     <picture>
                         <source srcset="<?php echo $path_prefix; ?>assets/images/lits_logo.webp" type="image/webp">
-                        <img src="<?php echo $path_prefix; ?>lits_logo.png" alt="Leena IT Solutions Logo" width="36" height="36" class="h-9 w-auto drop-shadow-lg">
+                        <img src="<?php echo $path_prefix; ?>lits_logo.png" alt="Leena IT Solutions Logo" width="36" height="36" class="h-9 w-auto">
                     </picture>
-                    <div class="text-white font-black text-base tracking-tight leading-tight">
+                    <div class="text-slate-900 font-black text-base tracking-tight leading-tight">
                         Leena IT Solutions
                     </div>
                 </a>
@@ -101,12 +101,12 @@ $contact_active = ($page_name == "contact") ? "active" : "";
                 <!-- RIGHT: Nav links -->
                 <div class="hidden md:flex items-center space-x-6 lg:space-x-7">
                     <a href="/"
-                        class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $home_active; ?>">Home</a>
+                        class="nav-link font-semibold text-sm tracking-wide transition-colors <?php echo $home_active; ?>">Home</a>
 
                     <!-- Services Dropdown -->
                     <div class="nav-dropdown">
-                        <button class="nav-dropdown-btn nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $services_active; ?>">
-                            Services <i class="fas fa-chevron-down text-[9px] ml-0.5"></i>
+                        <button class="nav-dropdown-btn nav-link font-semibold text-sm tracking-wide transition-colors <?php echo $services_active; ?>">
+                            Services <i class="fas fa-chevron-down text-[9px] ml-0.5 text-slate-400"></i>
                         </button>
                         <div class="nav-dropdown-menu">
                             <a href="<?php echo $path_prefix; ?>services/website-design"><i class="fas fa-globe"></i>Website Design</a>
@@ -121,21 +121,21 @@ $contact_active = ($page_name == "contact") ? "active" : "";
                     </div>
 
                     <a href="<?php echo $path_prefix; ?>products"
-                        class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $products_active; ?>">Products</a>
+                        class="nav-link font-semibold text-sm tracking-wide transition-colors <?php echo $products_active; ?>">Products</a>
                     <a href="<?php echo $path_prefix; ?>about"
-                        class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $about_active; ?>">About</a>
+                        class="nav-link font-semibold text-sm tracking-wide transition-colors <?php echo $about_active; ?>">About</a>
                     <a href="<?php echo $path_prefix; ?>contact"
-                        class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $contact_active; ?>">Contact</a>
+                        class="nav-link font-semibold text-sm tracking-wide transition-colors <?php echo $contact_active; ?>">Contact</a>
 
                     <a href="<?php echo $path_prefix; ?>contact"
-                        class="inline-flex items-center gap-2 bg-white text-primary font-extrabold text-xs tracking-wider uppercase px-4 py-2.5 rounded-full shadow-md hover:bg-purple-50 hover:scale-105 transition-all">
-                        <i class="fas fa-rocket text-[11px]"></i> Get a Quote
+                        class="inline-flex items-center gap-2 bg-primary text-white font-bold text-xs tracking-wide px-5 py-2.5 rounded-lg shadow-sm hover:bg-primary-d transition-all">
+                        <i class="fas fa-arrow-right text-[11px]"></i> Get a Quote
                     </a>
                 </div>
 
                 <!-- Mobile hamburger -->
                 <button id="mobile-menu-btn"
-                    class="md:hidden text-white p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Menu">
+                    class="md:hidden text-slate-800 p-2 rounded-lg hover:bg-slate-100 transition-colors" aria-label="Menu">
                     <i class="fas fa-bars text-xl"></i>
                 </button>
             </div>
@@ -144,36 +144,36 @@ $contact_active = ($page_name == "contact") ? "active" : "";
         <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden md:hidden mobile-menu-panel px-4 py-4 space-y-1">
             <a href="/"
-                class="mobile-nav-item block text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">Home</a>
+                class="mobile-nav-item block text-slate-800 py-2.5 px-4 rounded-lg font-semibold hover:bg-slate-50 transition-colors">Home</a>
 
             <!-- Mobile Services accordion -->
             <div>
                 <button id="mobile-services-btn"
-                    class="w-full flex items-center justify-between text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">
+                    class="w-full flex items-center justify-between text-slate-800 py-2.5 px-4 rounded-lg font-semibold hover:bg-slate-50 transition-colors">
                     <span>Services</span>
-                    <i class="fas fa-chevron-down text-sm transition-transform" id="mobile-services-icon"></i>
+                    <i class="fas fa-chevron-down text-xs text-slate-400 transition-transform" id="mobile-services-icon"></i>
                 </button>
                 <div id="mobile-services-menu" class="hidden mobile-submenu mt-1 space-y-0.5 pb-1">
-                    <a href="<?php echo $path_prefix; ?>services/website-design" class="mobile-submenu-link"><i class="fas fa-globe text-purple-400 text-xs"></i>Website Design</a>
-                    <a href="<?php echo $path_prefix; ?>services/web-application" class="mobile-submenu-link"><i class="fas fa-laptop-code text-purple-400 text-xs"></i>Web Application</a>
-                    <a href="<?php echo $path_prefix; ?>services/api-integration" class="mobile-submenu-link"><i class="fas fa-plug text-purple-400 text-xs"></i>API Integration</a>
-                    <a href="<?php echo $path_prefix; ?>services/mobile-app" class="mobile-submenu-link"><i class="fas fa-mobile-alt text-purple-400 text-xs"></i>Android / iOS App</a>
-                    <a href="<?php echo $path_prefix; ?>services/embedded-systems" class="mobile-submenu-link"><i class="fas fa-microchip text-purple-400 text-xs"></i>Embedded Systems</a>
-                    <a href="<?php echo $path_prefix; ?>services/saas-services" class="mobile-submenu-link"><i class="fas fa-cloud text-purple-400 text-xs"></i>SaaS Services</a>
-                    <a href="<?php echo $path_prefix; ?>services/project-consultation" class="mobile-submenu-link"><i class="fas fa-comments text-purple-400 text-xs"></i>Project Consultation</a>
+                    <a href="<?php echo $path_prefix; ?>services/website-design" class="mobile-submenu-link"><i class="fas fa-globe text-primary text-xs"></i>Website Design</a>
+                    <a href="<?php echo $path_prefix; ?>services/web-application" class="mobile-submenu-link"><i class="fas fa-laptop-code text-primary text-xs"></i>Web Application</a>
+                    <a href="<?php echo $path_prefix; ?>services/api-integration" class="mobile-submenu-link"><i class="fas fa-plug text-primary text-xs"></i>API Integration</a>
+                    <a href="<?php echo $path_prefix; ?>services/mobile-app" class="mobile-submenu-link"><i class="fas fa-mobile-alt text-primary text-xs"></i>Android / iOS App</a>
+                    <a href="<?php echo $path_prefix; ?>services/embedded-systems" class="mobile-submenu-link"><i class="fas fa-microchip text-primary text-xs"></i>Embedded Systems</a>
+                    <a href="<?php echo $path_prefix; ?>services/saas-services" class="mobile-submenu-link"><i class="fas fa-cloud text-primary text-xs"></i>SaaS Services</a>
+                    <a href="<?php echo $path_prefix; ?>services/project-consultation" class="mobile-submenu-link"><i class="fas fa-comments text-primary text-xs"></i>Project Consultation</a>
                 </div>
             </div>
 
             <a href="<?php echo $path_prefix; ?>products"
-                class="mobile-nav-item block text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">Products</a>
+                class="mobile-nav-item block text-slate-800 py-2.5 px-4 rounded-lg font-semibold hover:bg-slate-50 transition-colors">Products</a>
             <a href="<?php echo $path_prefix; ?>about"
-                class="mobile-nav-item block text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">About</a>
+                class="mobile-nav-item block text-slate-800 py-2.5 px-4 rounded-lg font-semibold hover:bg-slate-50 transition-colors">About</a>
             <a href="<?php echo $path_prefix; ?>contact"
-                class="mobile-nav-item block text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">Contact</a>
+                class="mobile-nav-item block text-slate-800 py-2.5 px-4 rounded-lg font-semibold hover:bg-slate-50 transition-colors">Contact</a>
             <div class="pt-2 px-2">
                 <a href="<?php echo $path_prefix; ?>contact"
-                    class="mobile-nav-item flex items-center justify-center gap-2 w-full bg-white text-primary font-extrabold py-3 px-4 rounded-xl shadow-md text-sm">
-                    <i class="fas fa-rocket"></i> Get a Free Quote
+                    class="mobile-nav-item flex items-center justify-center gap-2 w-full bg-primary text-white font-bold py-3 px-4 rounded-xl shadow-sm text-sm">
+                    <i class="fas fa-paper-plane"></i> Get a Free Quote
                 </a>
             </div>
         </div>

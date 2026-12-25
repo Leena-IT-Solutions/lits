@@ -41,11 +41,11 @@ include $path_prefix . 'includes/header.php';
             </p>
             <!-- Quick Jump Pills -->
             <div class="flex flex-wrap gap-2.5">
-                <a href="#payroll" class="tech-tag hover:bg-purple-50 no-underline"><i class="fas fa-user-clock text-primary"></i> Payroll &amp; Attendance</a>
-                <a href="#wheelstr" class="tech-tag hover:bg-purple-50 no-underline"><i class="fas fa-car text-primary"></i> Wheelstr</a>
-                <a href="#eatsonly" class="tech-tag hover:bg-purple-50 no-underline"><i class="fas fa-utensils text-primary"></i> EatsOnly</a>
-                <a href="#theyeshuaa" class="tech-tag hover:bg-purple-50 no-underline"><i class="fas fa-users text-primary"></i> TheYeshuaa</a>
-                <a href="#travel" class="tech-tag hover:bg-purple-50 no-underline"><i class="fas fa-plane text-primary"></i> Travel ERP</a>
+                <a href="#payroll" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-user-clock text-primary"></i> Payroll &amp; Attendance</a>
+                <a href="#wheelstr" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-car text-primary"></i> Wheelstr</a>
+                <a href="#eatsonly" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-utensils text-primary"></i> EatsOnly</a>
+                <a href="#theyeshuaa" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-users text-primary"></i> TheYeshuaa</a>
+                <a href="#travel" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-plane text-primary"></i> Travel ERP</a>
             </div>
         </div>
     </section>
@@ -76,7 +76,7 @@ include $path_prefix . 'includes/header.php';
                     </div>
 
                     <!-- Transparent Plan Strip -->
-                    <div class="bg-purple-50/70 border border-purple-100 rounded-2xl p-4 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                         <div>
                             <span class="text-xs font-extrabold uppercase tracking-wider text-primary block">Flexible SaaS Plans</span>
                             <span class="text-sm text-gray-700 font-semibold">Cloud subscription per employee or one-time on-premise license</span>
@@ -101,7 +101,7 @@ include $path_prefix . 'includes/header.php';
 
                 <!-- Right: Interactive Dashboard UI Mockup -->
                 <div class="lg:col-span-6">
-                    <div class="rounded-3xl bg-gradient-to-br from-purple-900 via-primary to-indigo-900 p-5 sm:p-7 shadow-2xl">
+                    <div class="rounded-3xl bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 p-5 sm:p-7 shadow-2xl">
                         <!-- Browser Window Chrome -->
                         <div class="bg-white rounded-2xl overflow-hidden shadow-lg">
                             <div class="bg-gray-100 px-4 py-2.5 border-b border-gray-200 flex items-center justify-between">
@@ -122,7 +122,7 @@ include $path_prefix . 'includes/header.php';
                                     <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-extrabold">PF / ESIC Ready</span>
                                 </div>
                                 <div class="grid grid-cols-3 gap-3">
-                                    <div class="bg-purple-50 rounded-xl p-3">
+                                    <div class="bg-slate-100 rounded-xl p-3">
                                         <p class="text-[10px] font-bold text-gray-500 uppercase">Present Today</p>
                                         <p class="text-xl font-black text-primary">96.4%</p>
                                     </div>
@@ -157,15 +157,15 @@ include $path_prefix . 'includes/header.php';
             <div id="wheelstr" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                 <!-- Left: Mobile Ride Mockup -->
                 <div class="lg:col-span-6 lg:order-1 order-2">
-                    <div class="rounded-3xl bg-gradient-to-br from-slate-900 via-purple-950 to-primary p-5 sm:p-7 shadow-2xl">
+                    <div class="rounded-3xl bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 p-5 sm:p-7 shadow-2xl">
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <!-- Phone Card 1: Rider -->
                             <div class="bg-white rounded-2xl p-4 shadow-lg">
                                 <div class="flex items-center justify-between mb-3">
-                                    <span class="text-[10px] font-extrabold uppercase tracking-wider bg-purple-100 text-primary px-2.5 py-0.5 rounded-full">Passenger App</span>
+                                    <span class="text-[10px] font-extrabold uppercase tracking-wider bg-slate-100 text-primary px-2.5 py-0.5 rounded-full">Passenger App</span>
                                     <i class="fas fa-location-arrow text-primary text-xs"></i>
                                 </div>
-                                <div class="h-24 rounded-xl bg-gradient-to-tr from-purple-100 via-indigo-50 to-emerald-50 border border-purple-100 flex items-center justify-center relative mb-3 overflow-hidden">
+                                <div class="h-24 rounded-xl bg-gradient-to-tr from-slate-100 via-slate-50 to-emerald-50 border border-slate-200 flex items-center justify-center relative mb-3 overflow-hidden">
                                     <div class="flex items-center gap-2 bg-white px-3 py-1.5 rounded-full shadow text-xs font-bold text-gray-800">
                                         <i class="fas fa-car-side text-primary"></i> Driver 2 mins away
                                     </div>
@@ -196,7 +196,7 @@ include $path_prefix . 'includes/header.php';
 
                 <!-- Right: Copy -->
                 <div class="lg:col-span-6 lg:order-2 order-1">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-50 border border-purple-200 text-primary text-xs font-extrabold uppercase tracking-wider mb-3">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-primary text-xs font-extrabold uppercase tracking-wider mb-3">
                         White-Label Mobility Suite
                     </div>
                     <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mb-3">Wheelstr — Ride-Hailing Platform</h2>
@@ -254,7 +254,7 @@ include $path_prefix . 'includes/header.php';
 
                 <!-- Right: Restaurant UI Preview -->
                 <div class="lg:col-span-6">
-                    <div class="rounded-3xl bg-gradient-to-br from-purple-900 to-indigo-950 p-5 sm:p-7 shadow-2xl">
+                    <div class="rounded-3xl bg-gradient-to-br from-slate-900 to-slate-950 p-5 sm:p-7 shadow-2xl">
                         <div class="bg-white rounded-2xl p-5 shadow-lg space-y-4">
                             <div class="flex items-center justify-between border-b border-gray-100 pb-3">
                                 <div class="flex items-center gap-2.5">
@@ -300,7 +300,7 @@ include $path_prefix . 'includes/header.php';
                                     <h2 class="text-2xl font-black text-white mt-1">TheYeshuaa</h2>
                                 </div>
                             </div>
-                            <p class="text-purple-100 text-sm leading-relaxed relative z-10">
+                            <p class="text-slate-300 text-sm leading-relaxed relative z-10">
                                 Community &amp; congregation platform for churches and organisations — live broadcasts, sermons, event RSVPs, prayer requests, and member directory.
                             </p>
                         </div>
@@ -332,7 +332,7 @@ include $path_prefix . 'includes/header.php';
                                     <h2 class="text-2xl font-black text-white mt-1">Travel &amp; Tour ERP</h2>
                                 </div>
                             </div>
-                            <p class="text-purple-100 text-sm leading-relaxed relative z-10">
+                            <p class="text-slate-300 text-sm leading-relaxed relative z-10">
                                 End-to-end travel CRM, itinerary builder, supplier ledger, and booking portal for tour operators, travel agencies, and corporate travel desks.
                             </p>
                         </div>
@@ -361,9 +361,9 @@ include $path_prefix . 'includes/header.php';
             <div class="cta-banner p-10 md:p-14 text-center relative z-10">
                 <i class="fas fa-code text-white/30 text-6xl mb-4 block"></i>
                 <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Have Your Own SaaS or App Idea?</h2>
-                <p class="text-purple-100 text-lg mb-8">We engineer custom software products from scratch — UI/UX, backend APIs, Flutter mobile apps, and cloud deployment.</p>
+                <p class="text-slate-300 text-lg mb-8">We engineer custom software products from scratch — UI/UX, backend APIs, Flutter mobile apps, and cloud deployment.</p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="/contact" class="inline-flex items-center justify-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg text-base">
+                    <a href="/contact" class="inline-flex items-center justify-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-slate-100 transition-all shadow-lg text-base">
                         <i class="fas fa-rocket"></i> Discuss Your Product
                     </a>
                     <a href="/services/project-consultation" class="inline-flex items-center justify-center gap-2 border-2 border-white/40 text-white font-semibold px-9 py-4 rounded-full hover:bg-white/10 transition-all text-base">
