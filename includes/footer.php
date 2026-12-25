@@ -19,13 +19,13 @@ if (!isset($path_prefix)) $path_prefix = "";
                         Your trusted technology partner since 2007. Building digital excellence through innovative solutions that drive real business growth.
                     </p>
                     <div class="flex gap-4">
-                        <a href="https://Youtube.com" target="_blank"
+                        <a href="https://www.youtube.com/@LeenaITSolutions" target="_blank" rel="noopener" aria-label="YouTube"
                             class="footer-social text-gray-400 hover:text-purple-400"><i
                                 class="fab fa-youtube text-lg"></i></a>
-                        <a href="https://facebook.com" target="_blank"
+                        <a href="https://www.facebook.com/leenaitsolutions.in/" target="_blank" rel="noopener" aria-label="Facebook"
                             class="footer-social text-gray-400 hover:text-blue-400"><i
                                 class="fab fa-facebook-f text-lg"></i></a>
-                        <a href="https://instagram.com" target="_blank"
+                        <a href="https://www.instagram.com/leenaitsolutions/" target="_blank" rel="noopener" aria-label="Instagram"
                             class="footer-social text-gray-400 hover:text-pink-400"><i
                                 class="fab fa-instagram text-lg"></i></a>
                     </div>

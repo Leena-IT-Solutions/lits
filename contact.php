@@ -152,17 +152,17 @@ include $path_prefix . 'includes/header.php';
                     <i class="fab fa-whatsapp text-lg"></i>
                     <span class="hidden sm:inline font-semibold text-sm">WhatsApp</span>
                 </a>
-                <a href="https://Youtube.com" target="_blank" rel="noopener"
+                <a href="https://www.youtube.com/@LeenaITSolutions" target="_blank" rel="noopener"
                     class="social-pill bg-red-600 text-white hover:bg-red-700 shadow-lg shadow-red-200">
                     <i class="fab fa-youtube text-lg"></i>
                     <span class="hidden sm:inline font-semibold text-sm">YouTube</span>
                 </a>
-                <a href="https://facebook.com" target="_blank" rel="noopener"
+                <a href="https://www.facebook.com/leenaitsolutions.in/" target="_blank" rel="noopener"
                     class="social-pill bg-blue-600 text-white hover:bg-blue-700 shadow-lg shadow-blue-200">
                     <i class="fab fa-facebook-f text-lg"></i>
                     <span class="hidden sm:inline font-semibold text-sm">Facebook</span>
                 </a>
-                <a href="https://instagram.com" target="_blank" rel="noopener"
+                <a href="https://www.instagram.com/leenaitsolutions/" target="_blank" rel="noopener"
                     class="social-pill instagram-gradient text-white shadow-lg shadow-pink-200">
                     <i class="fab fa-instagram text-lg"></i>
                     <span class="hidden sm:inline font-semibold text-sm">Instagram</span>
