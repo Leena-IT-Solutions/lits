@@ -589,7 +589,7 @@ html {
     font-size: 0.875rem;
     transition: color 0.2s ease;
 }
-.footer-link:hover { color: #FCA5A5; }
+.footer-link:hover { color: #C4B5FD; }
 
 .footer-link-static {
     display: block;
@@ -817,7 +817,7 @@ html {
     transition: all 0.2s;
 }
 .tech-tag:hover {
-    border-color: #fca5a5;
+    border-color: #C4B5FD;
     color: #7C3AED;
 }
 

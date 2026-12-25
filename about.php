@@ -4,18 +4,18 @@ $path_prefix = "";
 $page_title = 'About Us | Leena IT Solutions — IT Company Since 2007, Ambernath, Thane';
 $page_desc = 'Learn about Leena IT Solutions (LITS) — an IT company founded in 2007 by Sandeep Rathod in Ambernath, Thane. 500+ projects, 17+ years of expertise in web design, mobile apps, and embedded systems across Maharashtra.';
 $page_keywords = 'about Leena IT Solutions, LITS Ambernath, IT company Thane, web development company Maharashtra, Sandeep Rathod, IT company since 2007, technology company Ambernath';
-$canonical_url = 'https://www.leenaitsolutions.in/about.php';
+$canonical_url = 'https://www.leenaitsolutions.in/about';
 $schema_json = <<<'EOD'
 {
       "@context": "https://schema.org",
       "@type": "AboutPage",
       "name": "About Leena IT Solutions",
-      "url": "https://www.leenaitsolutions.in/about.html",
+      "url": "https://www.leenaitsolutions.in/about",
       "breadcrumb": {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.leenaitsolutions.in"},
-          {"@type": "ListItem", "position": 2, "name": "About", "item": "https://www.leenaitsolutions.in/about.html"}
+          {"@type": "ListItem", "position": 2, "name": "About", "item": "https://www.leenaitsolutions.in/about"}
         ]
       },
       "mainEntity": {
@@ -74,7 +74,7 @@ include $path_prefix . 'includes/header.php';
                     <p class="text-gray-600 leading-relaxed mb-8">
                         From eye-catching websites and powerful web applications to mobile apps, API integrations, and cutting-edge embedded systems — we bring deep expertise and genuine passion to every project we undertake.
                     </p>
-                    <a href="contact.php" class="inline-flex items-center gap-2 bg-primary text-white font-bold px-8 py-3.5 rounded-full hover:bg-primary-d transition-all shadow-lg shadow-purple-200">
+                    <a href="contact" class="inline-flex items-center gap-2 bg-primary text-white font-bold px-8 py-3.5 rounded-full hover:bg-primary-d transition-all shadow-lg shadow-purple-200">
                         <i class="fas fa-rocket"></i> Work With Us
                     </a>
                 </div>
@@ -220,7 +220,7 @@ include $path_prefix . 'includes/header.php';
                 <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Ready to Build Something Great?</h2>
                 <p class="text-purple-100 text-lg mb-8">Let's discuss your project and create a solution that drives real results for your business.</p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="contact.php" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg text-base">
+                    <a href="contact" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg text-base">
                         <i class="fas fa-paper-plane"></i> Get In Touch
                     </a>
                     <a href="tel:+919096189183" class="inline-flex items-center gap-2 border-2 border-white/40 text-white font-semibold px-9 py-4 rounded-full hover:bg-white/10 transition-all text-base">

@@ -4,18 +4,18 @@ $path_prefix = "";
 $page_title = 'Contact Us | Leena IT Solutions — Ambernath, Thane, Maharashtra';
 $page_desc = 'Contact Leena IT Solutions (LITS) in Ambernath, Thane for web design, mobile app development, and IT services. Call +91 9096 189183 or email leenaitsolutions@gmail.com.';
 $page_keywords = 'contact Leena IT Solutions, IT company contact Ambernath, web design enquiry Thane, IT services Maharashtra, LITS contact, Sandeep Rathod contact';
-$canonical_url = 'https://www.leenaitsolutions.in/contact.php';
+$canonical_url = 'https://www.leenaitsolutions.in/contact';
 $schema_json = <<<'EOD'
 {
       "@context": "https://schema.org",
       "@type": "ContactPage",
       "name": "Contact Leena IT Solutions",
-      "url": "https://www.leenaitsolutions.in/contact.html",
+      "url": "https://www.leenaitsolutions.in/contact",
       "breadcrumb": {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.leenaitsolutions.in"},
-          {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.leenaitsolutions.in/contact.html"}
+          {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.leenaitsolutions.in/contact"}
         ]
       },
       "mainEntity": {
@@ -89,20 +89,25 @@ include $path_prefix . 'includes/header.php';
                         <i class="fas fa-paper-plane text-primary text-xl"></i> Send a Message
                     </h3>
                     <form id="contact-form" class="space-y-5" novalidate>
+                        <!-- Honeypot anti-spam field -->
+                        <div class="hidden" aria-hidden="true">
+                            <label for="form-website">Website</label>
+                            <input type="text" id="form-website" name="website" tabindex="-1" autocomplete="off">
+                        </div>
                         <div>
-                            <label class="form-label">Full Name <span class="text-primary">*</span></label>
+                            <label for="form-name" class="form-label">Full Name <span class="text-primary">*</span></label>
                             <input type="text" id="form-name" required placeholder="Your full name" class="form-input">
                         </div>
                         <div>
-                            <label class="form-label">Email Address <span class="text-primary">*</span></label>
+                            <label for="form-email" class="form-label">Email Address <span class="text-primary">*</span></label>
                             <input type="email" id="form-email" required placeholder="your@email.com" class="form-input">
                         </div>
                         <div>
-                            <label class="form-label">Phone Number</label>
+                            <label for="form-phone" class="form-label">Phone Number</label>
                             <input type="tel" id="form-phone" placeholder="+91 XXXXX XXXXX" class="form-input">
                         </div>
                         <div>
-                            <label class="form-label">Service Interested In</label>
+                            <label for="form-service" class="form-label">Service Interested In</label>
                             <select id="form-service" class="form-input">
                                 <option value="">Select a service…</option>
                                 <option>Website Design</option>
@@ -112,11 +117,12 @@ include $path_prefix . 'includes/header.php';
                                 <option>Embedded Systems</option>
                                 <option>SaaS Services</option>
                                 <option>Project Consultation</option>
+                                <option>Software Products</option>
                                 <option>Other</option>
                             </select>
                         </div>
                         <div>
-                            <label class="form-label">Message <span class="text-primary">*</span></label>
+                            <label for="form-message" class="form-label">Message <span class="text-primary">*</span></label>
                             <textarea id="form-message" required rows="4" placeholder="Tell us about your project…" class="form-input resize-none"></textarea>
                         </div>
                         <button type="submit" id="submit-btn"

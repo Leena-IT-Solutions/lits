@@ -4,18 +4,18 @@ $path_prefix = "";
 $page_title = 'Privacy Policy | Leena IT Solutions — Web Design, Apps & IT Services';
 $page_desc = 'Privacy Policy for Leena IT Solutions (LITS). Learn how we collect, process, and protect your personal information on our website.';
 $page_keywords = 'privacy policy Leena IT Solutions, data privacy, LITS privacy, web design company Ambernath privacy';
-$canonical_url = 'https://www.leenaitsolutions.in/privacy.php';
+$canonical_url = 'https://www.leenaitsolutions.in/privacy';
 $schema_json = <<<'EOD'
 {
       "@context": "https://schema.org",
       "@type": "WebPage",
       "name": "Privacy Policy - Leena IT Solutions",
-      "url": "https://www.leenaitsolutions.in/privacy.php",
+      "url": "https://www.leenaitsolutions.in/privacy",
       "breadcrumb": {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.leenaitsolutions.in"},
-          {"@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://www.leenaitsolutions.in/privacy.php"}
+          {"@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://www.leenaitsolutions.in/privacy"}
         ]
       }
     }

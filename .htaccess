@@ -1,7 +1,10 @@
 # Options
 Options -MultiViews -Indexes
 
-# Block access to hidden files and directories (.git, .env, .claude, etc.) except api/.fcm_token_cache.json internal PHP access
+# Custom 404 Error Page
+ErrorDocument 404 /404.php
+
+# Block access to hidden files and directories (.git, .env, .claude, etc.)
 <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteRule "(^|/)\.(?!well-known/)" - [F,L]
@@ -10,6 +13,38 @@ Options -MultiViews -Indexes
 <FilesMatch "^\.">
     Require all denied
 </FilesMatch>
+
+# Block public access to internal dev/markdown/build files
+<FilesMatch "^(CLAUDE\.md|README\.md|updates\.md|build\.sh|migrate_pages\.py|fix_services\.py|tailwind\.config\.js|tailwindcss|composer\.(json|lock)|package(-lock)?\.json)$">
+    Require all denied
+</FilesMatch>
+
+# Security Headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" "expr=%{HTTPS} == 'on'"
+</IfModule>
+
+# Gzip / Deflate Compression
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/xml application/xhtml+xml application/rss+xml application/javascript application/x-javascript application/json image/svg+xml
+</IfModule>
+
+# Browser Caching for Static Assets
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/webp "access plus 1 month"
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType image/x-icon "access plus 1 month"
+    ExpiresByType text/css "access plus 7 days"
+    ExpiresByType application/javascript "access plus 7 days"
+    ExpiresByType text/javascript "access plus 7 days"
+    ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
 
 # Turn on RewriteEngine
 RewriteEngine On
@@ -32,8 +67,8 @@ RewriteRule ^ / [R=301,L]
 RewriteCond %{THE_REQUEST} \s/+(.+)\.html[\s?] [NC]
 RewriteRule ^ /%1 [R=301,L]
 
-# Redirect direct requests for .php to clean extensionless URLs (except api)
-RewriteCond %{REQUEST_URI} !^/api/ [NC]
+# Redirect direct requests for .php to clean extensionless URLs (except api and 404)
+RewriteCond %{REQUEST_URI} !^/(api/|404\.php$) [NC]
 RewriteCond %{THE_REQUEST} \s/+(.+)\.php[\s?] [NC]
 RewriteRule ^ /%1 [R=301,L]
 

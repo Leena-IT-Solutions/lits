@@ -4,7 +4,7 @@ $path_prefix = "../";
 $page_title = 'Website Design in Ambernath, Thane | Leena IT Solutions';
 $page_desc = 'Professional website design services in Ambernath, Thane, Maharashtra. Leena IT Solutions creates responsive, SEO-friendly websites for businesses across India. Call +91 9096 189183.';
 $page_keywords = 'website design Ambernath, web design Thane, website development Maharashtra, responsive website design, affordable website design India, LITS web design, website design near me';
-$canonical_url = 'https://www.leenaitsolutions.in/services/website-design.php';
+$canonical_url = 'https://www.leenaitsolutions.in/services/website-design';
 $schema_json = <<<'EOD'
 {
       "@context": "https://schema.org",
@@ -23,7 +23,7 @@ $schema_json = <<<'EOD'
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.leenaitsolutions.in"},
           {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.leenaitsolutions.in"},
-          {"@type": "ListItem", "position": 3, "name": "Website Design", "item": "https://www.leenaitsolutions.in/services/website-design.html"}
+          {"@type": "ListItem", "position": 3, "name": "Website Design", "item": "https://www.leenaitsolutions.in/services/website-design"}
         ]
       }
     }
@@ -48,7 +48,7 @@ include $path_prefix . 'includes/header.php';
             </h1>
             <p class="text-gray-500 text-lg max-w-2xl mb-8">Responsive, SEO-friendly websites that captivate your audience and convert visitors into customers. Serving businesses across Maharashtra since 2007.</p>
             <div class="flex flex-wrap gap-4">
-                <a href="../contact.php" class="inline-flex items-center gap-2 bg-primary text-white font-bold px-8 py-3.5 rounded-full hover:bg-primary-d transition-all shadow-lg shadow-purple-200 text-sm">
+                <a href="../contact" class="inline-flex items-center gap-2 bg-primary text-white font-bold px-8 py-3.5 rounded-full hover:bg-primary-d transition-all shadow-lg shadow-purple-200 text-sm">
                     <i class="fas fa-rocket"></i> Get a Free Quote
                 </a>
                 <a href="tel:+919096189183" class="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-semibold px-8 py-3.5 rounded-full hover:border-primary hover:text-primary transition-all text-sm">
@@ -228,7 +228,7 @@ include $path_prefix . 'includes/header.php';
                 <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Ready for a New Website?</h2>
                 <p class="text-purple-100 text-lg mb-8">Get a professional website designed for your business in Ambernath, Thane, or anywhere in Maharashtra. Free consultation, no obligation.</p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="../contact.php" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg text-base">
+                    <a href="../contact" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg text-base">
                         <i class="fas fa-paper-plane"></i> Get a Free Quote
                     </a>
                     <a href="tel:+919096189183" class="inline-flex items-center gap-2 border-2 border-white/40 text-white font-semibold px-9 py-4 rounded-full hover:bg-white/10 transition-all text-base">
@@ -244,27 +244,27 @@ include $path_prefix . 'includes/header.php';
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h3 class="text-2xl font-black text-gray-900 mb-8 text-center">Explore Our Other Services</h3>
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-                <a href="web-application.php" class="feature-card text-center group">
+                <a href="web-application" class="feature-card text-center group">
                     <div class="feature-icon mx-auto"><i class="fas fa-laptop-code text-primary text-xl"></i></div>
                     <p class="text-sm font-black text-gray-900">Web Application</p>
                 </a>
-                <a href="api-integration.php" class="feature-card text-center group">
+                <a href="api-integration" class="feature-card text-center group">
                     <div class="feature-icon mx-auto"><i class="fas fa-plug text-primary text-xl"></i></div>
                     <p class="text-sm font-black text-gray-900">API Integration</p>
                 </a>
-                <a href="mobile-app.php" class="feature-card text-center group">
+                <a href="mobile-app" class="feature-card text-center group">
                     <div class="feature-icon mx-auto"><i class="fas fa-mobile-alt text-primary text-xl"></i></div>
                     <p class="text-sm font-black text-gray-900">Mobile App</p>
                 </a>
-                <a href="embedded-systems.php" class="feature-card text-center group">
+                <a href="embedded-systems" class="feature-card text-center group">
                     <div class="feature-icon mx-auto"><i class="fas fa-microchip text-primary text-xl"></i></div>
                     <p class="text-sm font-black text-gray-900">Embedded Systems</p>
                 </a>
-                <a href="saas-services.php" class="feature-card text-center group">
+                <a href="saas-services" class="feature-card text-center group">
                     <div class="feature-icon mx-auto"><i class="fas fa-cloud text-primary text-xl"></i></div>
                     <p class="text-sm font-black text-gray-900">SaaS Services</p>
                 </a>
-                <a href="project-consultation.php" class="feature-card text-center group">
+                <a href="project-consultation" class="feature-card text-center group">
                     <div class="feature-icon mx-auto"><i class="fas fa-comments text-primary text-xl"></i></div>
                     <p class="text-sm font-black text-gray-900">Consultation</p>
                 </a>

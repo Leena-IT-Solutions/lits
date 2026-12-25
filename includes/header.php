@@ -102,22 +102,22 @@ $contact_active = ($page_name == "contact") ? "active" : "";
                             Services <i class="fas fa-chevron-down text-[9px] ml-0.5"></i>
                         </button>
                         <div class="nav-dropdown-menu">
-                            <a href="<?php echo $path_prefix; ?>services/website-design.php"><i class="fas fa-globe"></i>Website Design</a>
-                            <a href="<?php echo $path_prefix; ?>services/web-application.php"><i class="fas fa-laptop-code"></i>Web Application</a>
-                            <a href="<?php echo $path_prefix; ?>services/api-integration.php"><i class="fas fa-plug"></i>API Integration</a>
+                            <a href="<?php echo $path_prefix; ?>services/website-design"><i class="fas fa-globe"></i>Website Design</a>
+                            <a href="<?php echo $path_prefix; ?>services/web-application"><i class="fas fa-laptop-code"></i>Web Application</a>
+                            <a href="<?php echo $path_prefix; ?>services/api-integration"><i class="fas fa-plug"></i>API Integration</a>
                             <div class="nav-dropdown-divider"></div>
-                            <a href="<?php echo $path_prefix; ?>services/mobile-app.php"><i class="fas fa-mobile-alt"></i>Android / iOS App</a>
-                            <a href="<?php echo $path_prefix; ?>services/embedded-systems.php"><i class="fas fa-microchip"></i>Embedded Systems</a>
-                            <a href="<?php echo $path_prefix; ?>services/saas-services.php"><i class="fas fa-cloud"></i>SaaS Services</a>
-                            <a href="<?php echo $path_prefix; ?>services/project-consultation.php"><i class="fas fa-comments"></i>Project Consultation</a>
+                            <a href="<?php echo $path_prefix; ?>services/mobile-app"><i class="fas fa-mobile-alt"></i>Android / iOS App</a>
+                            <a href="<?php echo $path_prefix; ?>services/embedded-systems"><i class="fas fa-microchip"></i>Embedded Systems</a>
+                            <a href="<?php echo $path_prefix; ?>services/saas-services"><i class="fas fa-cloud"></i>SaaS Services</a>
+                            <a href="<?php echo $path_prefix; ?>services/project-consultation"><i class="fas fa-comments"></i>Project Consultation</a>
                         </div>
                     </div>
 
-                    <a href="<?php echo $path_prefix; ?>products.php"
+                    <a href="<?php echo $path_prefix; ?>products"
                         class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $products_active; ?>">Products</a>
-                    <a href="<?php echo $path_prefix; ?>about.php"
+                    <a href="<?php echo $path_prefix; ?>about"
                         class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $about_active; ?>">About</a>
-                    <a href="<?php echo $path_prefix; ?>contact.php"
+                    <a href="<?php echo $path_prefix; ?>contact"
                         class="nav-link text-white font-semibold text-sm tracking-wide uppercase hover:text-purple-200 transition-colors <?php echo $contact_active; ?>">Contact</a>
                 </div>
 
@@ -142,21 +142,21 @@ $contact_active = ($page_name == "contact") ? "active" : "";
                     <i class="fas fa-chevron-down text-sm transition-transform" id="mobile-services-icon"></i>
                 </button>
                 <div id="mobile-services-menu" class="hidden mobile-submenu mt-1 space-y-0.5 pb-1">
-                    <a href="<?php echo $path_prefix; ?>services/website-design.php" class="mobile-submenu-link"><i class="fas fa-globe text-purple-400 text-xs"></i>Website Design</a>
-                    <a href="<?php echo $path_prefix; ?>services/web-application.php" class="mobile-submenu-link"><i class="fas fa-laptop-code text-purple-400 text-xs"></i>Web Application</a>
-                    <a href="<?php echo $path_prefix; ?>services/api-integration.php" class="mobile-submenu-link"><i class="fas fa-plug text-purple-400 text-xs"></i>API Integration</a>
-                    <a href="<?php echo $path_prefix; ?>services/mobile-app.php" class="mobile-submenu-link"><i class="fas fa-mobile-alt text-purple-400 text-xs"></i>Android / iOS App</a>
-                    <a href="<?php echo $path_prefix; ?>services/embedded-systems.php" class="mobile-submenu-link"><i class="fas fa-microchip text-purple-400 text-xs"></i>Embedded Systems</a>
-                    <a href="<?php echo $path_prefix; ?>services/saas-services.php" class="mobile-submenu-link"><i class="fas fa-cloud text-purple-400 text-xs"></i>SaaS Services</a>
-                    <a href="<?php echo $path_prefix; ?>services/project-consultation.php" class="mobile-submenu-link"><i class="fas fa-comments text-purple-400 text-xs"></i>Project Consultation</a>
+                    <a href="<?php echo $path_prefix; ?>services/website-design" class="mobile-submenu-link"><i class="fas fa-globe text-purple-400 text-xs"></i>Website Design</a>
+                    <a href="<?php echo $path_prefix; ?>services/web-application" class="mobile-submenu-link"><i class="fas fa-laptop-code text-purple-400 text-xs"></i>Web Application</a>
+                    <a href="<?php echo $path_prefix; ?>services/api-integration" class="mobile-submenu-link"><i class="fas fa-plug text-purple-400 text-xs"></i>API Integration</a>
+                    <a href="<?php echo $path_prefix; ?>services/mobile-app" class="mobile-submenu-link"><i class="fas fa-mobile-alt text-purple-400 text-xs"></i>Android / iOS App</a>
+                    <a href="<?php echo $path_prefix; ?>services/embedded-systems" class="mobile-submenu-link"><i class="fas fa-microchip text-purple-400 text-xs"></i>Embedded Systems</a>
+                    <a href="<?php echo $path_prefix; ?>services/saas-services" class="mobile-submenu-link"><i class="fas fa-cloud text-purple-400 text-xs"></i>SaaS Services</a>
+                    <a href="<?php echo $path_prefix; ?>services/project-consultation" class="mobile-submenu-link"><i class="fas fa-comments text-purple-400 text-xs"></i>Project Consultation</a>
                 </div>
             </div>
 
-            <a href="<?php echo $path_prefix; ?>products.php"
+            <a href="<?php echo $path_prefix; ?>products"
                 class="mobile-nav-item block text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">Products</a>
-            <a href="<?php echo $path_prefix; ?>about.php"
+            <a href="<?php echo $path_prefix; ?>about"
                 class="mobile-nav-item block text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">About</a>
-            <a href="<?php echo $path_prefix; ?>contact.php"
+            <a href="<?php echo $path_prefix; ?>contact"
                 class="mobile-nav-item block text-white py-2.5 px-4 rounded-lg font-semibold hover:bg-white/10 transition-colors">Contact</a>
         </div>
     </nav>

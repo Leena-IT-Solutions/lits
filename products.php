@@ -4,18 +4,18 @@ $path_prefix = "";
 $page_title = 'Products | Leena IT Solutions — Software Products by LITS, Ambernath';
 $page_desc = 'Explore software products by Leena IT Solutions (LITS) — Wheelstr ride platform, Payroll & Attendance system, EatsOnly food ordering, TheYeshuaa community app, and Travel management solutions.';
 $page_keywords = 'LITS products, Wheelstr app, payroll attendance system Ambernath, EatsOnly food app, software products Thane, SaaS products Maharashtra, LITS software';
-$canonical_url = 'https://www.leenaitsolutions.in/products.php';
+$canonical_url = 'https://www.leenaitsolutions.in/products';
 $schema_json = <<<'EOD'
 {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Products by Leena IT Solutions",
-      "url": "https://www.leenaitsolutions.in/products.html",
+      "url": "https://www.leenaitsolutions.in/products",
       "breadcrumb": {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.leenaitsolutions.in"},
-          {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.leenaitsolutions.in/products.html"}
+          {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.leenaitsolutions.in/products"}
         ]
       }
     }
@@ -85,7 +85,7 @@ include $path_prefix . 'includes/header.php';
                     <h3 class="text-3xl font-black text-gray-900 mt-2 mb-4">Your Own Ride-Hailing Business</h3>
                     <p class="text-gray-600 leading-relaxed mb-4">Wheelstr is a complete ride-hailing platform similar to Ola and Uber, built for local transport entrepreneurs who want to launch their own cab service business without starting from scratch.</p>
                     <p class="text-gray-600 leading-relaxed mb-6">The platform includes fully branded Android and iOS apps for both passengers and drivers, a powerful admin panel for fleet management, and real-time GPS tracking for every ride.</p>
-                    <a href="contact.php" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
+                    <a href="contact" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
                         Enquire about licensing <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -98,7 +98,7 @@ include $path_prefix . 'includes/header.php';
                     <h3 class="text-3xl font-black text-gray-900 mt-2 mb-4">Simplify HR & Payroll Operations</h3>
                     <p class="text-gray-600 leading-relaxed mb-4">The LITS Payroll & Attendance system automates the most time-consuming HR tasks for small and medium businesses — from clocking attendance to generating payslips.</p>
                     <p class="text-gray-600 leading-relaxed mb-6">Built for Indian businesses with support for CTC structures, PF, ESIC, TDS deductions, and statutory compliance. Accessible from any device via a web browser.</p>
-                    <a href="contact.php" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
+                    <a href="contact" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
                         Get a demo <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -177,7 +177,7 @@ include $path_prefix . 'includes/header.php';
                     <h3 class="text-3xl font-black text-gray-900 mt-2 mb-4">Your Restaurant, Your Orders</h3>
                     <p class="text-gray-600 leading-relaxed mb-4">EatsOnly helps restaurants take online orders directly from customers — no third-party aggregator fees. Build your own loyal customer base with a branded app and website.</p>
                     <p class="text-gray-600 leading-relaxed mb-6">From a simple QR-code table ordering system to a full delivery app with real-time order tracking, EatsOnly is built for restaurants of all sizes.</p>
-                    <a href="contact.php" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
+                    <a href="contact" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
                         Start for your restaurant <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -190,7 +190,7 @@ include $path_prefix . 'includes/header.php';
                     <h3 class="text-3xl font-black text-gray-900 mt-2 mb-4">Connect Your Community</h3>
                     <p class="text-gray-600 leading-relaxed mb-4">TheYeshuaa is a community platform built for churches and religious organisations to stay connected with their congregation — share sermons, announce events, and grow together.</p>
                     <p class="text-gray-600 leading-relaxed mb-6">Available as a mobile app, it brings your community closer with live streaming, event calendars, prayer requests, and push notifications.</p>
-                    <a href="contact.php" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
+                    <a href="contact" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
                         Build your community app <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -258,7 +258,7 @@ include $path_prefix . 'includes/header.php';
                             <span class="tech-tag">Mobile</span>
                             <span class="tech-tag">Cloud</span>
                         </div>
-                        <a href="contact.php"
+                        <a href="contact"
                             class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3 rounded-xl hover:bg-primary-d transition-all text-sm">
                             <i class="fas fa-paper-plane"></i> Request Early Access
                         </a>
@@ -269,7 +269,7 @@ include $path_prefix . 'includes/header.php';
                     <h3 class="text-3xl font-black text-gray-900 mt-2 mb-4">Modernise Your Travel Business</h3>
                     <p class="text-gray-600 leading-relaxed mb-4">Our Travel Management platform helps tour operators and travel agencies streamline operations — from lead capture and package creation to booking confirmation and customer communication.</p>
                     <p class="text-gray-600 leading-relaxed mb-6">Say goodbye to spreadsheets. Manage enquiries, bookings, payments, and supplier accounts from a single dashboard — accessible on any device.</p>
-                    <a href="contact.php" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
+                    <a href="contact" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary-d transition-colors text-sm">
                         Join the waitlist <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -286,10 +286,10 @@ include $path_prefix . 'includes/header.php';
                 <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Need a Custom Product?</h2>
                 <p class="text-purple-100 text-lg mb-8">We build software products from scratch — your idea, our engineering. Let's turn your vision into a market-ready product.</p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="contact.php" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg text-base">
+                    <a href="contact" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg text-base">
                         <i class="fas fa-rocket"></i> Start Your Product
                     </a>
-                    <a href="services/project-consultation.php" class="inline-flex items-center gap-2 border-2 border-white/40 text-white font-semibold px-9 py-4 rounded-full hover:bg-white/10 transition-all text-base">
+                    <a href="services/project-consultation" class="inline-flex items-center gap-2 border-2 border-white/40 text-white font-semibold px-9 py-4 rounded-full hover:bg-white/10 transition-all text-base">
                         <i class="fas fa-comments"></i> Free Consultation
                     </a>
                 </div>

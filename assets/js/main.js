@@ -54,20 +54,27 @@ if (navbar) {
 
 /* ---- Active nav link: highlight based on current page ---- */
 (function setActiveNavLink() {
-    const path = window.location.pathname;
-    document.querySelectorAll('.nav-link[data-page], a.nav-link').forEach(link => {
-        const href = link.getAttribute('href') || '';
-        // Match by filename or path segment
-        const hrefFile = href.split('/').pop().split('#')[0];
-        const pathFile = path.split('/').pop() || 'index.html';
-        if (hrefFile && hrefFile === pathFile) {
+    const rawPath = window.location.pathname.replace(/\/+$/, '') || '/';
+    const cleanPath = rawPath.replace(/\.(php|html)$/i, '') || '/';
+
+    if (cleanPath === '/' || cleanPath === '/index') {
+        document.querySelectorAll('a.nav-link[href="/"]').forEach(link => link.classList.add('active'));
+        return;
+    }
+
+    if (cleanPath.startsWith('/services/')) {
+        document.querySelectorAll('.nav-dropdown-btn').forEach(btn => btn.classList.add('active'));
+        return;
+    }
+
+    const pageSlug = cleanPath.split('/').pop();
+    document.querySelectorAll('a.nav-link').forEach(link => {
+        const href = (link.getAttribute('href') || '').split('#')[0].replace(/\.(php|html)$/i, '');
+        const hrefSlug = href.replace(/^\.\.\//, '').replace(/^\//, '').split('/').pop();
+        if (hrefSlug && hrefSlug === pageSlug) {
             link.classList.add('active');
         }
     });
-    // Mark "Services" dropdown active when on a service page
-    if (path.includes('/services/')) {
-        document.querySelectorAll('.nav-dropdown-btn').forEach(btn => btn.classList.add('active'));
-    }
 })();
 
 /* ---- Hero Taglines (home page only) ---- */
@@ -207,14 +214,26 @@ if (aboutSection) {
 }
 
 /* ---- Active nav link highlight (scroll-based, home page only) ---- */
-const sections = Array.from(document.querySelectorAll('section[id]'));
+const isHomePage = !!document.getElementById('home');
+const sections = isHomePage ? Array.from(document.querySelectorAll('section[id]')) : [];
 if (sections.length > 0) {
-    const navLinks = document.querySelectorAll('.nav-link');
+    const navLinks = document.querySelectorAll('a.nav-link');
     const sectionObserver = new IntersectionObserver(entries => {
         entries.forEach(e => {
             if (e.isIntersecting) {
+                const id = e.target.id;
                 navLinks.forEach(lnk => {
-                    lnk.classList.toggle('active', lnk.getAttribute('href') === '#' + e.target.id);
+                    const href = lnk.getAttribute('href') || '';
+                    if (id === 'home' && href === '/') {
+                        lnk.classList.add('active');
+                    } else if (href === '#' + id || href === '/#' + id || (id !== 'home' && href.replace(/^\//, '').replace(/\.(php|html)$/i, '') === id)) {
+                        lnk.classList.add('active');
+                    } else {
+                        lnk.classList.remove('active');
+                    }
+                });
+                document.querySelectorAll('.nav-dropdown-btn').forEach(btn => {
+                    btn.classList.toggle('active', id === 'services');
                 });
             }
         });
@@ -249,6 +268,7 @@ if (contactForm) {
         const phone   = document.getElementById('form-phone') ? document.getElementById('form-phone').value.trim() : '';
         const service = document.getElementById('form-service') ? document.getElementById('form-service').value.trim() : '';
         const message = document.getElementById('form-message').value.trim();
+        const website = document.getElementById('form-website') ? document.getElementById('form-website').value.trim() : '';
 
         if (!name || !email || !message) {
             showStatus('error', 'Please fill in all required fields.');
@@ -266,7 +286,7 @@ if (contactForm) {
                 headers: {
                     'Content-Type': 'application/json'
                 },
-                body: JSON.stringify({ name, email, phone, service, message })
+                body: JSON.stringify({ name, email, phone, service, message, website })
             });
 
             const result = await res.json().catch(() => ({ success: false, error: 'Malformed server response' }));

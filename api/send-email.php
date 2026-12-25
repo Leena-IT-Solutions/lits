@@ -1,6 +1,13 @@
 <?php
 header('Content-Type: application/json');
 
+// Only accept POST requests
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    http_response_code(405);
+    echo json_encode(['success' => false, 'error' => 'Method not allowed.']);
+    exit;
+}
+
 // Helper function to load and parse .env file
 function loadEnv($path) {
     if (!file_exists($path)) {
@@ -9,7 +16,7 @@ function loadEnv($path) {
     $lines = file($path, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
     $env = [];
     foreach ($lines as $line) {
-        if (strpos(trim($line), '#') === 0) {
+        if (strpos(trim($line), '#') === 0 || strpos($line, '=') === false) {
             continue;
         }
         list($name, $value) = explode('=', $line, 2);
@@ -31,6 +38,41 @@ if (!$mailgunApiKey || !$mailgunDomain || !$toEmail) {
 
 // Get POST data (JSON)
 $input = json_decode(file_get_contents('php://input'), true);
+if (!is_array($input)) {
+    http_response_code(400);
+    echo json_encode(['success' => false, 'error' => 'Invalid request payload.']);
+    exit;
+}
+
+// Honeypot anti-spam check: silently pretend success if bots fill hidden "website" field
+$honeypot = isset($input['website']) ? trim($input['website']) : '';
+if ($honeypot !== '') {
+    echo json_encode(['success' => true]);
+    exit;
+}
+
+// Lightweight IP rate-limiting (max 5 submissions per 15 minutes per IP)
+$clientIp = $_SERVER['REMOTE_ADDR'] ?? 'unknown';
+$rateFile = sys_get_temp_dir() . '/lits_contact_rate_' . md5($clientIp) . '.json';
+$now = time();
+$windowSeconds = 900; // 15 minutes
+$maxRequests = 5;
+$timestamps = [];
+
+if (file_exists($rateFile)) {
+    $decoded = json_decode(@file_get_contents($rateFile), true);
+    if (is_array($decoded)) {
+        $timestamps = array_values(array_filter($decoded, function ($ts) use ($now, $windowSeconds) {
+            return is_int($ts) && ($now - $ts) < $windowSeconds;
+        }));
+    }
+}
+
+if (count($timestamps) >= $maxRequests) {
+    http_response_code(429);
+    echo json_encode(['success' => false, 'error' => 'Too many enquiries submitted recently. Please try again in a few minutes or message us on WhatsApp.']);
+    exit;
+}
 
 $name = isset($input['name']) ? trim($input['name']) : '';
 $email = isset($input['email']) ? trim($input['email']) : '';
@@ -38,9 +80,17 @@ $phone = isset($input['phone']) ? trim($input['phone']) : '';
 $service = isset($input['service']) ? trim($input['service']) : '';
 $message = isset($input['message']) ? trim($input['message']) : '';
 
+// Prevent header injection in name/subject
+$cleanName = str_replace(["\r", "\n"], ' ', $name);
+
 // Validation
-if (empty($name) || empty($email) || empty($message)) {
+if (empty($cleanName) || empty($email) || empty($message)) {
     echo json_encode(['success' => false, 'error' => 'Please fill in all required fields.']);
+    exit;
+}
+
+if (mb_strlen($cleanName) > 120 || mb_strlen($message) > 5000) {
+    echo json_encode(['success' => false, 'error' => 'Input exceeds maximum allowed length.']);
     exit;
 }
 
@@ -49,8 +99,8 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
     exit;
 }
 
-// Construct Email HTML
-$escapedName = htmlspecialchars($name, ENT_QUOTES, 'UTF-8');
+// Construct Email HTML (aligned with LITS purple brand theme)
+$escapedName = htmlspecialchars($cleanName, ENT_QUOTES, 'UTF-8');
 $escapedEmail = htmlspecialchars($email, ENT_QUOTES, 'UTF-8');
 $escapedPhone = htmlspecialchars($phone ?: '—', ENT_QUOTES, 'UTF-8');
 $escapedService = htmlspecialchars($service ?: '—', ENT_QUOTES, 'UTF-8');
@@ -58,16 +108,16 @@ $escapedMessage = nl2br(htmlspecialchars($message, ENT_QUOTES, 'UTF-8'));
 
 $htmlContent = "
 <div style=\"font-family:Arial,sans-serif;max-width:600px;margin:0 auto;\">
-  <div style=\"background:#DC2626;padding:24px;border-radius:12px 12px 0 0;\">
+  <div style=\"background:linear-gradient(135deg,#7C3AED 0%,#4C1D95 100%);padding:24px;border-radius:12px 12px 0 0;\">
     <h2 style=\"color:#fff;margin:0;\">New Contact Form Submission</h2>
-    <p style=\"color:#fecaca;margin:4px 0 0;\">Leena IT Solutions — Website</p>
+    <p style=\"color:#DDD6FE;margin:4px 0 0;\">Leena IT Solutions — leenaitsolutions.in</p>
   </div>
   <div style=\"padding:24px;background:#fff;border:1px solid #e5e7eb;border-radius:0 0 12px 12px;\">
     <table style=\"width:100%;border-collapse:collapse;\">
       <tr><td style=\"padding:8px 12px;font-weight:700;color:#374151;width:150px;\">Name</td>
           <td style=\"padding:8px 12px;color:#111827;\">{$escapedName}</td></tr>
       <tr style=\"background:#f9fafb;\"><td style=\"padding:8px 12px;font-weight:700;color:#374151;\">Email</td>
-          <td style=\"padding:8px 12px;color:#111827;\">{$escapedEmail}</td></tr>
+          <td style=\"padding:8px 12px;color:#111827;\"><a href=\"mailto:{$escapedEmail}\" style=\"color:#7C3AED;\">{$escapedEmail}</a></td></tr>
       <tr><td style=\"padding:8px 12px;font-weight:700;color:#374151;\">Phone</td>
           <td style=\"padding:8px 12px;color:#111827;\">{$escapedPhone}</td></tr>
       <tr style=\"background:#f9fafb;\"><td style=\"padding:8px 12px;font-weight:700;color:#374151;\">Service Interested</td>
@@ -80,12 +130,14 @@ $htmlContent = "
 </div>
 ";
 
-// Mailgun API Call using cURL
+// Mailgun API Call using cURL (with h:Reply-To set to visitor email)
 $url = "https://api.mailgun.net/v3/{$mailgunDomain}/messages";
+$subjectSuffix = $service ? " ({$service})" : "";
 $postData = [
     'from' => "LITS Website <noreply@{$mailgunDomain}>",
     'to' => $toEmail,
-    'subject' => "New Enquiry from {$name} — LITS Website",
+    'h:Reply-To' => "{$cleanName} <{$email}>",
+    'subject' => "New Enquiry from {$cleanName}{$subjectSuffix} — LITS Website",
     'html' => $htmlContent
 ];
 
@@ -95,12 +147,15 @@ curl_setopt($ch, CURLOPT_POST, true);
 curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($postData));
 curl_setopt($ch, CURLOPT_USERPWD, "api:{$mailgunApiKey}");
 curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+curl_setopt($ch, CURLOPT_TIMEOUT, 15);
 
 $response = curl_exec($ch);
 $httpCode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
 curl_close($ch);
 
 if ($httpCode === 200) {
+    $timestamps[] = $now;
+    @file_put_contents($rateFile, json_encode($timestamps));
     echo json_encode(['success' => true]);
 } else {
     $errorMsg = "Mailgun API returned code {$httpCode}";

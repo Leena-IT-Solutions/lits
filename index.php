@@ -183,7 +183,7 @@ include $path_prefix . 'includes/header.php';
 
             <!-- CTAs -->
             <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center animate-fade-up-delay2">
-                <a href="contact.php" class="btn-hero-primary">
+                <a href="contact" class="btn-hero-primary">
                     <i class="fas fa-rocket"></i> Start Your Project
                 </a>
                 <a href="#services" class="btn-hero-secondary">
@@ -219,7 +219,7 @@ include $path_prefix . 'includes/header.php';
         <div class="carousel-mask overflow-hidden">
             <div class="services-track flex gap-6 px-6" id="services-track">
 
-                <a href="services/website-design.php"
+                <a href="services/website-design"
                     class="service-card flex-shrink-0 w-72 md:w-80 bg-white rounded-2xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 border border-gray-100 group cursor-pointer no-underline">
                     <div class="icon-box mb-6 group-hover:bg-primary transition-colors">
                         <i class="fas fa-globe text-2xl text-primary group-hover:text-white transition-colors"></i>
@@ -230,7 +230,7 @@ include $path_prefix . 'includes/header.php';
                     <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
                 </a>
 
-                <a href="services/web-application.php"
+                <a href="services/web-application"
                     class="service-card flex-shrink-0 w-72 md:w-80 bg-white rounded-2xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 border border-gray-100 group cursor-pointer no-underline">
                     <div class="icon-box mb-6 group-hover:bg-primary transition-colors">
                         <i class="fas fa-laptop-code text-2xl text-primary group-hover:text-white transition-colors"></i>
@@ -241,7 +241,7 @@ include $path_prefix . 'includes/header.php';
                     <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
                 </a>
 
-                <a href="services/api-integration.php"
+                <a href="services/api-integration"
                     class="service-card flex-shrink-0 w-72 md:w-80 bg-white rounded-2xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 border border-gray-100 group cursor-pointer no-underline">
                     <div class="icon-box mb-6 group-hover:bg-primary transition-colors">
                         <i class="fas fa-plug text-2xl text-primary group-hover:text-white transition-colors"></i>
@@ -252,7 +252,7 @@ include $path_prefix . 'includes/header.php';
                     <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
                 </a>
 
-                <a href="services/mobile-app.php"
+                <a href="services/mobile-app"
                     class="service-card flex-shrink-0 w-72 md:w-80 bg-white rounded-2xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 border border-gray-100 group cursor-pointer no-underline">
                     <div class="icon-box mb-6 group-hover:bg-primary transition-colors">
                         <i class="fas fa-mobile-alt text-2xl text-primary group-hover:text-white transition-colors"></i>
@@ -263,7 +263,7 @@ include $path_prefix . 'includes/header.php';
                     <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
                 </a>
 
-                <a href="services/embedded-systems.php"
+                <a href="services/embedded-systems"
                     class="service-card flex-shrink-0 w-72 md:w-80 bg-white rounded-2xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 border border-gray-100 group cursor-pointer no-underline">
                     <div class="icon-box mb-6 group-hover:bg-primary transition-colors">
                         <i class="fas fa-microchip text-2xl text-primary group-hover:text-white transition-colors"></i>
@@ -274,7 +274,7 @@ include $path_prefix . 'includes/header.php';
                     <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
                 </a>
 
-                <a href="services/saas-services.php"
+                <a href="services/saas-services"
                     class="service-card flex-shrink-0 w-72 md:w-80 bg-white rounded-2xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 border border-gray-100 group cursor-pointer no-underline">
                     <div class="icon-box mb-6 group-hover:bg-primary transition-colors">
                         <i class="fas fa-cloud text-2xl text-primary group-hover:text-white transition-colors"></i>
@@ -285,7 +285,7 @@ include $path_prefix . 'includes/header.php';
                     <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
                 </a>
 
-                <a href="services/project-consultation.php"
+                <a href="services/project-consultation"
                     class="service-card flex-shrink-0 w-72 md:w-80 bg-white rounded-2xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 border border-gray-100 group cursor-pointer no-underline">
                     <div class="icon-box mb-6 group-hover:bg-primary transition-colors">
                         <i class="fas fa-comments text-2xl text-primary group-hover:text-white transition-colors"></i>
@@ -460,21 +460,43 @@ include $path_prefix . 'includes/header.php';
                         <i class="fas fa-paper-plane text-primary text-xl"></i> Send a Message
                     </h3>
                     <form id="contact-form" class="space-y-5" novalidate>
+                        <!-- Honeypot anti-spam field -->
+                        <div class="hidden" aria-hidden="true">
+                            <label for="form-website">Website</label>
+                            <input type="text" id="form-website" name="website" tabindex="-1" autocomplete="off">
+                        </div>
                         <div>
-                            <label class="form-label">Full Name <span class="text-primary">*</span></label>
+                            <label for="form-name" class="form-label">Full Name <span class="text-primary">*</span></label>
                             <input type="text" id="form-name" required placeholder="Your full name" class="form-input">
                         </div>
                         <div>
-                            <label class="form-label">Email Address <span class="text-primary">*</span></label>
+                            <label for="form-email" class="form-label">Email Address <span class="text-primary">*</span></label>
                             <input type="email" id="form-email" required placeholder="your@email.com"
                                 class="form-input">
                         </div>
-                        <div>
-                            <label class="form-label">Phone Number</label>
-                            <input type="tel" id="form-phone" placeholder="+91 XXXXX XXXXX" class="form-input">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="form-phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="form-phone" placeholder="+91 XXXXX XXXXX" class="form-input">
+                            </div>
+                            <div>
+                                <label for="form-service" class="form-label">Service Interested In</label>
+                                <select id="form-service" class="form-input">
+                                    <option value="">Select a service…</option>
+                                    <option>Website Design</option>
+                                    <option>Web Application</option>
+                                    <option>API Integration</option>
+                                    <option>Android / iOS App</option>
+                                    <option>Embedded Systems</option>
+                                    <option>SaaS Services</option>
+                                    <option>Project Consultation</option>
+                                    <option>Software Products</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
                         </div>
                         <div>
-                            <label class="form-label">Message <span class="text-primary">*</span></label>
+                            <label for="form-message" class="form-label">Message <span class="text-primary">*</span></label>
                             <textarea id="form-message" required rows="4" placeholder="Tell us about your project..."
                                 class="form-input resize-none"></textarea>
                         </div>

@@ -4,7 +4,7 @@ $path_prefix = "../";
 $page_title = 'Web Design & IT Services in Mumbai | Leena IT Solutions';
 $page_desc = 'Leena IT Solutions — IT services in Mumbai since 2007. Website design, web applications, mobile app development, API integration & SaaS for Mumbai businesses.';
 $page_keywords = 'web design company Mumbai, IT services Mumbai, website development Mumbai, mobile app development Mumbai, software company Mumbai Maharashtra';
-$canonical_url = 'https://www.leenaitsolutions.in/city/mumbai.php';
+$canonical_url = 'https://www.leenaitsolutions.in/city/mumbai';
 $schema_json = <<<'EOD'
 [
       {
@@ -26,7 +26,7 @@ $schema_json = <<<'EOD'
         "@type": "BreadcrumbList",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.leenaitsolutions.in/"},
-          {"@type": "ListItem", "position": 2, "name": "IT Services in Mumbai", "item": "https://www.leenaitsolutions.in/city/mumbai.html"}
+          {"@type": "ListItem", "position": 2, "name": "IT Services in Mumbai", "item": "https://www.leenaitsolutions.in/city/mumbai"}
         ]
       },
       {
@@ -94,37 +94,37 @@ include $path_prefix . 'includes/header.php';
                 <div class="divider-line mt-5 mx-auto"></div>
             </div>
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <a href="../services/website-design.php" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
+                <a href="../services/website-design" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
                     <div class="icon-box mb-5 group-hover:bg-primary transition-colors"><i class="fas fa-globe text-xl text-primary group-hover:text-white transition-colors"></i></div>
                     <h3 class="font-black text-gray-900 text-lg mb-2">Website Design</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Modern, responsive business websites that convert visitors into customers. Crafted precisely for your Mumbai business.</p>
                     <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
                 </a>
-                <a href="../services/web-application.php" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
+                <a href="../services/web-application" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
                     <div class="icon-box mb-5 group-hover:bg-primary transition-colors"><i class="fas fa-laptop-code text-xl text-primary group-hover:text-white transition-colors"></i></div>
                     <h3 class="font-black text-gray-900 text-lg mb-2">Web Application</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Custom, secure web apps that automate and digitalize your workflows — billing, inventory, dashboards, CRM.</p>
                     <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
                 </a>
-                <a href="../services/mobile-app.php" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
+                <a href="../services/mobile-app" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
                     <div class="icon-box mb-5 group-hover:bg-primary transition-colors"><i class="fas fa-mobile-alt text-xl text-primary group-hover:text-white transition-colors"></i></div>
                     <h3 class="font-black text-gray-900 text-lg mb-2">Android / iOS App</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Native and cross-platform mobile apps for your business — listed successfully on Google Play and Apple App Store.</p>
                     <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
                 </a>
-                <a href="../services/api-integration.php" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
+                <a href="../services/api-integration" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
                     <div class="icon-box mb-5 group-hover:bg-primary transition-colors"><i class="fas fa-plug text-xl text-primary group-hover:text-white transition-colors"></i></div>
                     <h3 class="font-black text-gray-900 text-lg mb-2">API Integration</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Connect secure payment gateways, WhatsApp Business APIs, shipping logistics modules, and SaaS tools seamlessly.</p>
                     <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
                 </a>
-                <a href="../services/embedded-systems.php" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
+                <a href="../services/embedded-systems" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
                     <div class="icon-box mb-5 group-hover:bg-primary transition-colors"><i class="fas fa-microchip text-xl text-primary group-hover:text-white transition-colors"></i></div>
                     <h3 class="font-black text-gray-900 text-lg mb-2">Embedded Systems</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Custom hardware microcontroller programming, firmware development, and industrial IoT designs for factories.</p>
                     <span class="inline-flex items-center gap-1 text-primary text-xs font-bold mt-4">Learn More <i class="fas fa-arrow-right"></i></span>
                 </a>
-                <a href="../services/saas-services.php" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
+                <a href="../services/saas-services" class="feature-card p-7 rounded-2xl border border-gray-100 bg-white group no-underline block">
                     <div class="icon-box mb-5 group-hover:bg-primary transition-colors"><i class="fas fa-cloud text-xl text-primary group-hover:text-white transition-colors"></i></div>
                     <h3 class="font-black text-gray-900 text-lg mb-2">SaaS Services</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Multi-tenant software platforms, subscription portals, recurring billing systems built to scale with ease.</p>
@@ -141,14 +141,14 @@ include $path_prefix . 'includes/header.php';
             <h2 class="text-3xl font-black text-gray-900 mt-2 mb-3">We Also Serve Nearby Cities</h2>
             <p class="text-gray-500 mb-8 max-w-xl mx-auto">Providing expert web development and IT solutions across the entire Kalyan-Badlapur-Mumbai-Pune region.</p>
             <div class="flex flex-wrap justify-center gap-3">
-                <a href="ambernath.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Ambernath</a>
-                <a href="badlapur.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Badlapur</a>
-                <a href="ulhasnagar.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Ulhasnagar</a>
-                <a href="kalyan.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Kalyan</a>
-                <a href="dombivali.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Dombivali</a>
-                <a href="thane.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Thane</a>
-                <a href="navi-mumbai.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Navi Mumbai</a>
-                <a href="pune.php" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Pune</a>
+                <a href="ambernath" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Ambernath</a>
+                <a href="badlapur" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Badlapur</a>
+                <a href="ulhasnagar" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Ulhasnagar</a>
+                <a href="kalyan" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Kalyan</a>
+                <a href="dombivali" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Dombivali</a>
+                <a href="thane" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Thane</a>
+                <a href="navi-mumbai" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Navi Mumbai</a>
+                <a href="pune" class="px-5 py-2.5 rounded-full border border-purple-200 text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all">Pune</a>
             </div>
         </div>
     </section>
@@ -187,7 +187,7 @@ include $path_prefix . 'includes/header.php';
             <h2 class="text-3xl sm:text-4xl font-black mb-4">Ready to Grow Your Mumbai Business Online?</h2>
             <p class="text-white/80 text-lg mb-8">Get a free, transparent technical discussion with our expert local team. No commitment, no complex tech jargon.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="../contact.php" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-8 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg"><i class="fas fa-rocket"></i> Get Free Quote</a>
+                <a href="../contact" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-8 py-4 rounded-full hover:bg-purple-50 transition-all shadow-lg"><i class="fas fa-rocket"></i> Get Free Quote</a>
                 <a href="tel:+919096189183" class="inline-flex items-center gap-2 border-2 border-white/50 text-white font-semibold px-8 py-4 rounded-full hover:bg-white/10 transition-all"><i class="fas fa-phone"></i> Call Now</a>
             </div>
         </div>
