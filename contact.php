@@ -47,7 +47,7 @@ include $path_prefix . 'includes/header.php';
                 <i class="fas fa-chevron-right text-[8px]"></i>
                 <span>Contact</span>
             </nav>
-            <span class="text-primary text-sm font-bold tracking-widest uppercase">Reach Out</span>
+            <span class="text-slate-900 text-sm font-bold tracking-widest uppercase">Reach Out</span>
             <h1 class="text-4xl md:text-5xl font-black text-gray-900 mt-2 mb-4">
                 Get In <span class="text-primary">Touch</span>
             </h1>
@@ -60,20 +60,20 @@ include $path_prefix . 'includes/header.php';
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
                 <div class="info-card bg-white rounded-2xl p-7 shadow-lg text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-                    <div class="info-icon-box mx-auto mb-4"><i class="fas fa-map-marker-alt text-2xl text-primary"></i></div>
+                    <div class="info-icon-box mx-auto mb-4"><i class="fas fa-map-marker-alt text-2xl text-slate-900"></i></div>
                     <h3 class="font-black text-gray-900 text-base mb-1">Address</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Ambernath, Thane<br>Maharashtra — 421501, India</p>
                 </div>
                 <div class="info-card bg-white rounded-2xl p-7 shadow-lg text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-                    <div class="info-icon-box mx-auto mb-4"><i class="fas fa-phone-alt text-2xl text-primary"></i></div>
+                    <div class="info-icon-box mx-auto mb-4"><i class="fas fa-phone-alt text-2xl text-slate-900"></i></div>
                     <h3 class="font-black text-gray-900 text-base mb-1">Phone</h3>
-                    <a href="tel:+919096189183" class="text-primary font-bold hover:text-primary-d transition-colors">+91 9096 189183</a>
+                    <a href="tel:+919096189183" class="text-slate-900 font-bold hover:text-slate-700 transition-colors">+91 9096 189183</a>
                     <p class="text-gray-400 text-xs mt-1">Mon–Sat, 9am–7pm</p>
                 </div>
                 <div class="info-card bg-white rounded-2xl p-7 shadow-lg text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-                    <div class="info-icon-box mx-auto mb-4"><i class="fas fa-envelope text-2xl text-primary"></i></div>
+                    <div class="info-icon-box mx-auto mb-4"><i class="fas fa-envelope text-2xl text-slate-900"></i></div>
                     <h3 class="font-black text-gray-900 text-base mb-1">Email</h3>
-                    <a href="mailto:leenaitsolutions@gmail.com" class="text-primary font-bold hover:text-primary-d transition-colors text-sm break-all">leenaitsolutions@gmail.com</a>
+                    <a href="mailto:leenaitsolutions@gmail.com" class="text-slate-900 font-bold hover:text-slate-700 transition-colors text-sm break-all">leenaitsolutions@gmail.com</a>
                 </div>
             </div>
         </div>
@@ -86,7 +86,7 @@ include $path_prefix . 'includes/header.php';
                 <!-- Contact Form -->
                 <div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
                     <h3 class="text-2xl font-black text-gray-900 mb-7 flex items-center gap-2">
-                        <i class="fas fa-paper-plane text-primary text-xl"></i> Send a Message
+                        <i class="fas fa-paper-plane text-slate-900 text-xl"></i> Send a Message
                     </h3>
                     <form id="contact-form" class="space-y-5" novalidate>
                         <!-- Honeypot anti-spam field -->
@@ -95,11 +95,11 @@ include $path_prefix . 'includes/header.php';
                             <input type="text" id="form-website" name="website" tabindex="-1" autocomplete="off">
                         </div>
                         <div>
-                            <label for="form-name" class="form-label">Full Name <span class="text-primary">*</span></label>
+                            <label for="form-name" class="form-label">Full Name <span class="text-slate-900">*</span></label>
                             <input type="text" id="form-name" required placeholder="Your full name" class="form-input">
                         </div>
                         <div>
-                            <label for="form-email" class="form-label">Email Address <span class="text-primary">*</span></label>
+                            <label for="form-email" class="form-label">Email Address <span class="text-slate-900">*</span></label>
                             <input type="email" id="form-email" required placeholder="your@email.com" class="form-input">
                         </div>
                         <div>
@@ -122,7 +122,7 @@ include $path_prefix . 'includes/header.php';
                             </select>
                         </div>
                         <div>
-                            <label for="form-message" class="form-label">Message <span class="text-primary">*</span></label>
+                            <label for="form-message" class="form-label">Message <span class="text-slate-900">*</span></label>
                             <textarea id="form-message" required rows="4" placeholder="Tell us about your project…" class="form-input resize-none"></textarea>
                         </div>
                         <button type="submit" id="submit-btn"

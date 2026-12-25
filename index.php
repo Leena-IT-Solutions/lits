@@ -236,22 +236,22 @@ include $path_prefix . 'includes/header.php';
             </p>
             <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
                 <div class="flex items-center justify-center gap-2.5 py-3 px-4 rounded-xl bg-gray-50 border border-gray-100 text-gray-700 font-bold text-sm">
-                    <i class="fas fa-desktop text-primary"></i> AR Computers
+                    <i class="fas fa-desktop text-slate-900"></i> AR Computers
                 </div>
                 <div class="flex items-center justify-center gap-2.5 py-3 px-4 rounded-xl bg-gray-50 border border-gray-100 text-gray-700 font-bold text-sm">
-                    <i class="fas fa-futbol text-primary"></i> Cornerstone Turfs
+                    <i class="fas fa-futbol text-slate-900"></i> Cornerstone Turfs
                 </div>
                 <div class="flex items-center justify-center gap-2.5 py-3 px-4 rounded-xl bg-gray-50 border border-gray-100 text-gray-700 font-bold text-sm">
-                    <i class="fas fa-graduation-cap text-primary"></i> Sarvodaya Vidyalay
+                    <i class="fas fa-graduation-cap text-slate-900"></i> Sarvodaya Vidyalay
                 </div>
                 <div class="flex items-center justify-center gap-2.5 py-3 px-4 rounded-xl bg-gray-50 border border-gray-100 text-gray-700 font-bold text-sm">
-                    <i class="fas fa-school text-primary"></i> Grace Heart School
+                    <i class="fas fa-school text-slate-900"></i> Grace Heart School
                 </div>
                 <div class="flex items-center justify-center gap-2.5 py-3 px-4 rounded-xl bg-gray-50 border border-gray-100 text-gray-700 font-bold text-sm">
-                    <i class="fas fa-chalkboard-teacher text-primary"></i> GoClass EdTech
+                    <i class="fas fa-chalkboard-teacher text-slate-900"></i> GoClass EdTech
                 </div>
                 <div class="flex items-center justify-center gap-2.5 py-3 px-4 rounded-xl bg-gray-50 border border-gray-100 text-gray-700 font-bold text-sm">
-                    <i class="fas fa-industry text-primary"></i> MIDC Enterprises
+                    <i class="fas fa-industry text-slate-900"></i> MIDC Enterprises
                 </div>
             </div>
         </div>
@@ -261,7 +261,7 @@ include $path_prefix . 'includes/header.php';
     <section id="services" class="py-24 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-14">
-                <span class="text-primary text-sm font-bold tracking-widest uppercase">What We Do</span>
+                <span class="text-slate-900 text-sm font-bold tracking-widest uppercase">What We Do</span>
                 <h2 class="text-4xl md:text-5xl font-black text-gray-900 mt-2 mb-4">
                     End-to-End <span class="text-primary">IT Services</span>
                 </h2>
@@ -309,14 +309,14 @@ include $path_prefix . 'includes/header.php';
                     class="service-card bg-white rounded-3xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 border border-gray-100 group no-underline flex flex-col justify-between">
                     <div>
                         <div class="icon-box mb-6 group-hover:bg-primary transition-colors">
-                            <i class="fas fa-globe text-2xl text-primary group-hover:text-white transition-colors"></i>
+                            <i class="fas fa-globe text-2xl text-slate-900 group-hover:text-white transition-colors"></i>
                         </div>
                         <h3 class="text-xl font-black text-gray-900 mb-3">Website Design</h3>
                         <p class="text-gray-500 leading-relaxed text-sm">
                             Fast, mobile-responsive, SEO-optimised corporate websites and e-commerce stores crafted to turn visitors into enquiries.
                         </p>
                     </div>
-                    <span class="inline-flex items-center gap-1.5 text-primary text-xs font-extrabold uppercase tracking-wider mt-6 group-hover:translate-x-1 transition-transform">
+                    <span class="inline-flex items-center gap-1.5 text-slate-900 text-xs font-extrabold uppercase tracking-wider mt-6 group-hover:translate-x-1 transition-transform">
                         Learn More <i class="fas fa-arrow-right"></i>
                     </span>
                 </a>
@@ -326,14 +326,14 @@ include $path_prefix . 'includes/header.php';
                     class="service-card bg-white rounded-3xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 border border-gray-100 group no-underline flex flex-col justify-between">
                     <div>
                         <div class="icon-box mb-6 group-hover:bg-primary transition-colors">
-                            <i class="fas fa-mobile-alt text-2xl text-primary group-hover:text-white transition-colors"></i>
+                            <i class="fas fa-mobile-alt text-2xl text-slate-900 group-hover:text-white transition-colors"></i>
                         </div>
                         <h3 class="text-xl font-black text-gray-900 mb-3">Android &amp; iOS Apps</h3>
                         <p class="text-gray-500 leading-relaxed text-sm">
                             High-performance native and Flutter mobile apps with real-time GPS, push notifications, payments, and Play Store / App Store publishing.
                         </p>
                     </div>
-                    <span class="inline-flex items-center gap-1.5 text-primary text-xs font-extrabold uppercase tracking-wider mt-6 group-hover:translate-x-1 transition-transform">
+                    <span class="inline-flex items-center gap-1.5 text-slate-900 text-xs font-extrabold uppercase tracking-wider mt-6 group-hover:translate-x-1 transition-transform">
                         Learn More <i class="fas fa-arrow-right"></i>
                     </span>
                 </a>
@@ -343,14 +343,14 @@ include $path_prefix . 'includes/header.php';
                     class="service-card bg-white rounded-3xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 border border-gray-100 group no-underline flex flex-col justify-between">
                     <div>
                         <div class="icon-box mb-6 group-hover:bg-primary transition-colors">
-                            <i class="fas fa-cloud text-2xl text-primary group-hover:text-white transition-colors"></i>
+                            <i class="fas fa-cloud text-2xl text-slate-900 group-hover:text-white transition-colors"></i>
                         </div>
                         <h3 class="text-xl font-black text-gray-900 mb-3">SaaS Product Engineering</h3>
                         <p class="text-gray-500 leading-relaxed text-sm">
                             End-to-end multi-tenant SaaS development — from architecture and subscription billing to cloud deployment and scaling.
                         </p>
                     </div>
-                    <span class="inline-flex items-center gap-1.5 text-primary text-xs font-extrabold uppercase tracking-wider mt-6 group-hover:translate-x-1 transition-transform">
+                    <span class="inline-flex items-center gap-1.5 text-slate-900 text-xs font-extrabold uppercase tracking-wider mt-6 group-hover:translate-x-1 transition-transform">
                         Learn More <i class="fas fa-arrow-right"></i>
                     </span>
                 </a>
@@ -360,14 +360,14 @@ include $path_prefix . 'includes/header.php';
                     class="service-card bg-white rounded-3xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 border border-gray-100 group no-underline flex flex-col justify-between">
                     <div>
                         <div class="icon-box mb-6 group-hover:bg-primary transition-colors">
-                            <i class="fas fa-plug text-2xl text-primary group-hover:text-white transition-colors"></i>
+                            <i class="fas fa-plug text-2xl text-slate-900 group-hover:text-white transition-colors"></i>
                         </div>
                         <h3 class="text-xl font-black text-gray-900 mb-3">API Integration</h3>
                         <p class="text-gray-500 leading-relaxed text-sm">
                             Connect Razorpay/PhonePe, WhatsApp Business API, Tally, shipping providers, biometrics, and custom REST APIs seamlessly.
                         </p>
                     </div>
-                    <span class="inline-flex items-center gap-1.5 text-primary text-xs font-extrabold uppercase tracking-wider mt-6 group-hover:translate-x-1 transition-transform">
+                    <span class="inline-flex items-center gap-1.5 text-slate-900 text-xs font-extrabold uppercase tracking-wider mt-6 group-hover:translate-x-1 transition-transform">
                         Learn More <i class="fas fa-arrow-right"></i>
                     </span>
                 </a>
@@ -377,15 +377,15 @@ include $path_prefix . 'includes/header.php';
                     class="service-card bg-white rounded-3xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 border border-gray-100 group no-underline flex flex-col justify-between lg:col-span-2">
                     <div class="flex flex-col sm:flex-row sm:items-start gap-6">
                         <div class="icon-box flex-shrink-0 group-hover:bg-primary transition-colors">
-                            <i class="fas fa-microchip text-2xl text-primary group-hover:text-white transition-colors"></i>
+                            <i class="fas fa-microchip text-2xl text-slate-900 group-hover:text-white transition-colors"></i>
                         </div>
                         <div>
-                            <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-primary bg-slate-100 px-3 py-1 rounded-full mb-2">Hardware + Cloud</span>
+                            <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-slate-900 bg-slate-100 px-3 py-1 rounded-full mb-2">Hardware + Cloud</span>
                             <h3 class="text-xl font-black text-gray-900 mb-2">Embedded Systems &amp; Industrial IoT</h3>
                             <p class="text-gray-500 leading-relaxed text-sm">
                                 Microcontroller firmware, sensor telemetry, GPS/GSM trackers, smart controllers, and real-time cloud dashboards built for manufacturers and MIDC industries.
                             </p>
-                            <span class="inline-flex items-center gap-1.5 text-primary text-xs font-extrabold uppercase tracking-wider mt-4 group-hover:translate-x-1 transition-transform">
+                            <span class="inline-flex items-center gap-1.5 text-slate-900 text-xs font-extrabold uppercase tracking-wider mt-4 group-hover:translate-x-1 transition-transform">
                                 Learn More <i class="fas fa-arrow-right"></i>
                             </span>
                         </div>
@@ -397,14 +397,14 @@ include $path_prefix . 'includes/header.php';
                     class="service-card bg-white rounded-3xl p-8 shadow-card hover:shadow-card-hover transition-all duration-300 border border-gray-100 group no-underline flex flex-col justify-between">
                     <div>
                         <div class="icon-box mb-6 group-hover:bg-primary transition-colors">
-                            <i class="fas fa-comments text-2xl text-primary group-hover:text-white transition-colors"></i>
+                            <i class="fas fa-comments text-2xl text-slate-900 group-hover:text-white transition-colors"></i>
                         </div>
                         <h3 class="text-xl font-black text-gray-900 mb-3">Project Consultation</h3>
                         <p class="text-gray-500 leading-relaxed text-sm">
                             Honest technical guidance on architecture, tech stack, timelines, and budgets — make the right decisions from day one.
                         </p>
                     </div>
-                    <span class="inline-flex items-center gap-1.5 text-primary text-xs font-extrabold uppercase tracking-wider mt-6 group-hover:translate-x-1 transition-transform">
+                    <span class="inline-flex items-center gap-1.5 text-slate-900 text-xs font-extrabold uppercase tracking-wider mt-6 group-hover:translate-x-1 transition-transform">
                         Book Consultation <i class="fas fa-arrow-right"></i>
                     </span>
                 </a>
@@ -418,14 +418,14 @@ include $path_prefix . 'includes/header.php';
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
                 <div>
-                    <span class="text-primary text-sm font-bold tracking-widest uppercase">Ready-to-Deploy Platforms</span>
+                    <span class="text-slate-900 text-sm font-bold tracking-widest uppercase">Ready-to-Deploy Platforms</span>
                     <h2 class="text-4xl md:text-5xl font-black text-gray-900 mt-2">
                         Our Flagship <span class="text-primary">Products</span>
                     </h2>
                     <div class="divider-line mt-4"></div>
                 </div>
                 <a href="/products"
-                    class="inline-flex items-center gap-2 self-start md:self-auto bg-slate-100 text-primary hover:bg-primary hover:text-white font-bold px-6 py-3 rounded-full transition-all text-sm">
+                    class="inline-flex items-center gap-2 self-start md:self-auto bg-slate-100 text-slate-900 hover:bg-slate-900 hover:text-white font-bold px-6 py-3 rounded-full transition-all text-sm">
                     View All 5 Products <i class="fas fa-arrow-right"></i>
                 </a>
             </div>
@@ -442,7 +442,7 @@ include $path_prefix . 'includes/header.php';
                                 </div>
                                 <div>
                                     <h3 class="text-xl font-black text-gray-900">LITS Payroll &amp; Attendance</h3>
-                                    <p class="text-xs font-bold text-primary uppercase tracking-wider">HR &amp; Compliance SaaS</p>
+                                    <p class="text-xs font-bold text-slate-900 uppercase tracking-wider">HR &amp; Compliance SaaS</p>
                                 </div>
                             </div>
                             <span class="px-3 py-1 rounded-full text-[11px] font-extrabold uppercase bg-emerald-50 text-emerald-700 border border-emerald-200">Live SaaS</span>
@@ -457,10 +457,10 @@ include $path_prefix . 'includes/header.php';
                         </div>
                     </div>
                     <div class="flex items-center justify-between pt-4 border-t border-gray-200/70">
-                        <a href="https://attendance.leenaitsolutions.in" target="_blank" rel="noopener" class="text-primary font-extrabold text-sm hover:underline inline-flex items-center gap-1.5">
+                        <a href="https://attendance.leenaitsolutions.in" target="_blank" rel="noopener" class="text-slate-900 font-extrabold text-sm hover:underline inline-flex items-center gap-1.5">
                             Try Live Portal <i class="fas fa-external-link-alt text-xs"></i>
                         </a>
-                        <a href="/products#payroll" class="text-gray-600 hover:text-primary font-bold text-sm inline-flex items-center gap-1">
+                        <a href="/products#payroll" class="text-gray-600 hover:text-slate-900 font-bold text-sm inline-flex items-center gap-1">
                             Features &amp; Plans <i class="fas fa-chevron-right text-xs"></i>
                         </a>
                     </div>
@@ -476,7 +476,7 @@ include $path_prefix . 'includes/header.php';
                                 </div>
                                 <div>
                                     <h3 class="text-xl font-black text-gray-900">Wheelstr</h3>
-                                    <p class="text-xs font-bold text-primary uppercase tracking-wider">White-Label Ride-Hailing Platform</p>
+                                    <p class="text-xs font-bold text-slate-900 uppercase tracking-wider">White-Label Ride-Hailing Platform</p>
                                 </div>
                             </div>
                             <span class="px-3 py-1 rounded-full text-[11px] font-extrabold uppercase bg-emerald-50 text-emerald-700 border border-emerald-200">Live Product</span>
@@ -491,10 +491,10 @@ include $path_prefix . 'includes/header.php';
                         </div>
                     </div>
                     <div class="flex items-center justify-between pt-4 border-t border-gray-200/70">
-                        <a href="https://wheelstr.com" target="_blank" rel="noopener" class="text-primary font-extrabold text-sm hover:underline inline-flex items-center gap-1.5">
+                        <a href="https://wheelstr.com" target="_blank" rel="noopener" class="text-slate-900 font-extrabold text-sm hover:underline inline-flex items-center gap-1.5">
                             Visit wheelstr.com <i class="fas fa-external-link-alt text-xs"></i>
                         </a>
-                        <a href="/products#wheelstr" class="text-gray-600 hover:text-primary font-bold text-sm inline-flex items-center gap-1">
+                        <a href="/products#wheelstr" class="text-gray-600 hover:text-slate-900 font-bold text-sm inline-flex items-center gap-1">
                             Details <i class="fas fa-chevron-right text-xs"></i>
                         </a>
                     </div>
@@ -510,7 +510,7 @@ include $path_prefix . 'includes/header.php';
                                 </div>
                                 <div>
                                     <h3 class="text-xl font-black text-gray-900">EatsOnly</h3>
-                                    <p class="text-xs font-bold text-primary uppercase tracking-wider">Direct Restaurant Ordering</p>
+                                    <p class="text-xs font-bold text-slate-900 uppercase tracking-wider">Direct Restaurant Ordering</p>
                                 </div>
                             </div>
                             <span class="px-3 py-1 rounded-full text-[11px] font-extrabold uppercase bg-emerald-50 text-emerald-700 border border-emerald-200">0% Commission</span>
@@ -525,10 +525,10 @@ include $path_prefix . 'includes/header.php';
                         </div>
                     </div>
                     <div class="flex items-center justify-between pt-4 border-t border-gray-200/70">
-                        <a href="https://eatsonly.com" target="_blank" rel="noopener" class="text-primary font-extrabold text-sm hover:underline inline-flex items-center gap-1.5">
+                        <a href="https://eatsonly.com" target="_blank" rel="noopener" class="text-slate-900 font-extrabold text-sm hover:underline inline-flex items-center gap-1.5">
                             Visit eatsonly.com <i class="fas fa-external-link-alt text-xs"></i>
                         </a>
-                        <a href="/products#eatsonly" class="text-gray-600 hover:text-primary font-bold text-sm inline-flex items-center gap-1">
+                        <a href="/products#eatsonly" class="text-gray-600 hover:text-slate-900 font-bold text-sm inline-flex items-center gap-1">
                             Details <i class="fas fa-chevron-right text-xs"></i>
                         </a>
                     </div>
@@ -544,7 +544,7 @@ include $path_prefix . 'includes/header.php';
                                 </div>
                                 <div>
                                     <h3 class="text-xl font-black text-gray-900">TheYeshuaa</h3>
-                                    <p class="text-xs font-bold text-primary uppercase tracking-wider">Community &amp; Congregation App</p>
+                                    <p class="text-xs font-bold text-slate-900 uppercase tracking-wider">Community &amp; Congregation App</p>
                                 </div>
                             </div>
                             <span class="px-3 py-1 rounded-full text-[11px] font-extrabold uppercase bg-emerald-50 text-emerald-700 border border-emerald-200">iOS &amp; Android</span>
@@ -559,10 +559,10 @@ include $path_prefix . 'includes/header.php';
                         </div>
                     </div>
                     <div class="flex items-center justify-between pt-4 border-t border-gray-200/70">
-                        <a href="https://theyeshuaa.com" target="_blank" rel="noopener" class="text-primary font-extrabold text-sm hover:underline inline-flex items-center gap-1.5">
+                        <a href="https://theyeshuaa.com" target="_blank" rel="noopener" class="text-slate-900 font-extrabold text-sm hover:underline inline-flex items-center gap-1.5">
                             Visit theyeshuaa.com <i class="fas fa-external-link-alt text-xs"></i>
                         </a>
-                        <a href="/products#theyeshuaa" class="text-gray-600 hover:text-primary font-bold text-sm inline-flex items-center gap-1">
+                        <a href="/products#theyeshuaa" class="text-gray-600 hover:text-slate-900 font-bold text-sm inline-flex items-center gap-1">
                             Details <i class="fas fa-chevron-right text-xs"></i>
                         </a>
                     </div>
@@ -579,7 +579,7 @@ include $path_prefix . 'includes/header.php';
 
                 <!-- Left: Text -->
                 <div>
-                    <span class="text-primary text-sm font-bold tracking-widest uppercase">Who We Are</span>
+                    <span class="text-slate-900 text-sm font-bold tracking-widest uppercase">Who We Are</span>
                     <h2 class="text-4xl md:text-5xl font-black text-gray-900 mt-2 mb-4">
                         About <span class="text-primary">LITS</span>
                     </h2>
@@ -684,7 +684,7 @@ include $path_prefix . 'includes/header.php';
     <section class="py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-14">
-                <span class="text-primary text-sm font-bold tracking-widest uppercase">Client Success</span>
+                <span class="text-slate-900 text-sm font-bold tracking-widest uppercase">Client Success</span>
                 <h2 class="text-4xl md:text-5xl font-black text-gray-900 mt-2 mb-4">
                     Why Businesses <span class="text-primary">Trust LITS</span>
                 </h2>
@@ -706,7 +706,7 @@ include $path_prefix . 'includes/header.php';
                         </p>
                     </div>
                     <div class="flex items-center gap-3 pt-4 border-t border-gray-200/70">
-                        <div class="w-10 h-10 rounded-full bg-slate-100 text-primary font-black flex items-center justify-center text-sm">CT</div>
+                        <div class="w-10 h-10 rounded-full bg-slate-100 text-slate-900 font-black flex items-center justify-center text-sm">CT</div>
                         <div>
                             <div class="font-black text-gray-900 text-sm">Cornerstone Turfs</div>
                             <div class="text-xs text-gray-500">Sports Booking Web &amp; App</div>
@@ -725,7 +725,7 @@ include $path_prefix . 'includes/header.php';
                         </p>
                     </div>
                     <div class="flex items-center gap-3 pt-4 border-t border-gray-200/70">
-                        <div class="w-10 h-10 rounded-full bg-slate-100 text-primary font-black flex items-center justify-center text-sm">SV</div>
+                        <div class="w-10 h-10 rounded-full bg-slate-100 text-slate-900 font-black flex items-center justify-center text-sm">SV</div>
                         <div>
                             <div class="font-black text-gray-900 text-sm">Sarvodaya Vidyalay</div>
                             <div class="text-xs text-gray-500">School Website &amp; Payroll System</div>
@@ -744,7 +744,7 @@ include $path_prefix . 'includes/header.php';
                         </p>
                     </div>
                     <div class="flex items-center gap-3 pt-4 border-t border-gray-200/70">
-                        <div class="w-10 h-10 rounded-full bg-slate-100 text-primary font-black flex items-center justify-center text-sm">AR</div>
+                        <div class="w-10 h-10 rounded-full bg-slate-100 text-slate-900 font-black flex items-center justify-center text-sm">AR</div>
                         <div>
                             <div class="font-black text-gray-900 text-sm">AR Computers</div>
                             <div class="text-xs text-gray-500">Retail &amp; Service Portal, Ambernath</div>
@@ -755,7 +755,7 @@ include $path_prefix . 'includes/header.php';
 
             <div class="mt-10 text-center">
                 <a href="https://maps.app.goo.gl/xVcCtcweDjD4vSwQA" target="_blank" rel="noopener"
-                    class="inline-flex items-center gap-2 text-sm font-bold text-primary hover:text-primary-d transition-colors">
+                    class="inline-flex items-center gap-2 text-sm font-bold text-slate-900 hover:text-slate-700 transition-colors">
                     <i class="fas fa-map-marker-alt"></i> View Our Location &amp; Reviews on Google Maps <i class="fas fa-external-link-alt text-xs"></i>
                 </a>
             </div>
@@ -766,7 +766,7 @@ include $path_prefix . 'includes/header.php';
     <section id="contact" class="py-24 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-14">
-                <span class="text-primary text-sm font-bold tracking-widest uppercase">Reach Out</span>
+                <span class="text-slate-900 text-sm font-bold tracking-widest uppercase">Reach Out</span>
                 <h2 class="text-4xl md:text-5xl font-black text-gray-900 mt-2 mb-4">
                     Get In <span class="text-primary">Touch</span>
                 </h2>
@@ -779,7 +779,7 @@ include $path_prefix . 'includes/header.php';
                 <div
                     class="info-card bg-white rounded-2xl p-7 shadow-lg text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                     <div class="info-icon-box mx-auto mb-4">
-                        <i class="fas fa-map-marker-alt text-2xl text-primary"></i>
+                        <i class="fas fa-map-marker-alt text-2xl text-slate-900"></i>
                     </div>
                     <h3 class="font-black text-gray-900 text-base mb-1">Address</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Ambernath, Thane<br>Maharashtra, India</p>
@@ -788,21 +788,21 @@ include $path_prefix . 'includes/header.php';
                 <div
                     class="info-card bg-white rounded-2xl p-7 shadow-lg text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                     <div class="info-icon-box mx-auto mb-4">
-                        <i class="fas fa-phone-alt text-2xl text-primary"></i>
+                        <i class="fas fa-phone-alt text-2xl text-slate-900"></i>
                     </div>
                     <h3 class="font-black text-gray-900 text-base mb-1">Phone</h3>
                     <a href="tel:+919096189183"
-                        class="text-primary font-bold hover:text-primary-d transition-colors">+91 9096 189183</a>
+                        class="text-slate-900 font-bold hover:text-slate-700 transition-colors">+91 9096 189183</a>
                 </div>
 
                 <div
                     class="info-card bg-white rounded-2xl p-7 shadow-lg text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                     <div class="info-icon-box mx-auto mb-4">
-                        <i class="fas fa-envelope text-2xl text-primary"></i>
+                        <i class="fas fa-envelope text-2xl text-slate-900"></i>
                     </div>
                     <h3 class="font-black text-gray-900 text-base mb-1">Email</h3>
                     <a href="mailto:leenaitsolutions@gmail.com"
-                        class="text-primary font-bold hover:text-primary-d transition-colors text-sm break-all">leenaitsolutions@gmail.com</a>
+                        class="text-slate-900 font-bold hover:text-slate-700 transition-colors text-sm break-all">leenaitsolutions@gmail.com</a>
                 </div>
             </div>
 
@@ -812,7 +812,7 @@ include $path_prefix . 'includes/header.php';
                 <!-- Contact Form -->
                 <div class="bg-white rounded-2xl p-8 shadow-lg">
                     <h3 class="text-2xl font-black text-gray-900 mb-7 flex items-center gap-2">
-                        <i class="fas fa-paper-plane text-primary text-xl"></i> Send a Message
+                        <i class="fas fa-paper-plane text-slate-900 text-xl"></i> Send a Message
                     </h3>
                     <form id="contact-form" class="space-y-5" novalidate>
                         <!-- Honeypot anti-spam field -->
@@ -821,11 +821,11 @@ include $path_prefix . 'includes/header.php';
                             <input type="text" id="form-website" name="website" tabindex="-1" autocomplete="off">
                         </div>
                         <div>
-                            <label for="form-name" class="form-label">Full Name <span class="text-primary">*</span></label>
+                            <label for="form-name" class="form-label">Full Name <span class="text-slate-900">*</span></label>
                             <input type="text" id="form-name" required placeholder="Your full name" class="form-input">
                         </div>
                         <div>
-                            <label for="form-email" class="form-label">Email Address <span class="text-primary">*</span></label>
+                            <label for="form-email" class="form-label">Email Address <span class="text-slate-900">*</span></label>
                             <input type="email" id="form-email" required placeholder="your@email.com"
                                 class="form-input">
                         </div>
@@ -851,7 +851,7 @@ include $path_prefix . 'includes/header.php';
                             </div>
                         </div>
                         <div>
-                            <label for="form-message" class="form-label">Message <span class="text-primary">*</span></label>
+                            <label for="form-message" class="form-label">Message <span class="text-slate-900">*</span></label>
                             <textarea id="form-message" required rows="4" placeholder="Tell us about your project..."
                                 class="form-input resize-none"></textarea>
                         </div>

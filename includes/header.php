@@ -66,9 +66,9 @@ $contact_active = ($page_name == "contact") ? "active" : "";
     </script>
     <?php endif; ?>
 
-    <link rel="stylesheet" href="<?php echo $path_prefix; ?>assets/css/tailwind.min.css?v=2">
+    <link rel="stylesheet" href="<?php echo $path_prefix; ?>assets/css/tailwind.min.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="<?php echo $path_prefix; ?>assets/css/style.css?v=2">
+    <link rel="stylesheet" href="<?php echo $path_prefix; ?>assets/css/style.css?v=3">
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-3QXGEMR5Z7"></script>
@@ -154,13 +154,13 @@ $contact_active = ($page_name == "contact") ? "active" : "";
                     <i class="fas fa-chevron-down text-xs text-slate-400 transition-transform" id="mobile-services-icon"></i>
                 </button>
                 <div id="mobile-services-menu" class="hidden mobile-submenu mt-1 space-y-0.5 pb-1">
-                    <a href="<?php echo $path_prefix; ?>services/website-design" class="mobile-submenu-link"><i class="fas fa-globe text-primary text-xs"></i>Website Design</a>
-                    <a href="<?php echo $path_prefix; ?>services/web-application" class="mobile-submenu-link"><i class="fas fa-laptop-code text-primary text-xs"></i>Web Application</a>
-                    <a href="<?php echo $path_prefix; ?>services/api-integration" class="mobile-submenu-link"><i class="fas fa-plug text-primary text-xs"></i>API Integration</a>
-                    <a href="<?php echo $path_prefix; ?>services/mobile-app" class="mobile-submenu-link"><i class="fas fa-mobile-alt text-primary text-xs"></i>Android / iOS App</a>
-                    <a href="<?php echo $path_prefix; ?>services/embedded-systems" class="mobile-submenu-link"><i class="fas fa-microchip text-primary text-xs"></i>Embedded Systems</a>
-                    <a href="<?php echo $path_prefix; ?>services/saas-services" class="mobile-submenu-link"><i class="fas fa-cloud text-primary text-xs"></i>SaaS Services</a>
-                    <a href="<?php echo $path_prefix; ?>services/project-consultation" class="mobile-submenu-link"><i class="fas fa-comments text-primary text-xs"></i>Project Consultation</a>
+                    <a href="<?php echo $path_prefix; ?>services/website-design" class="mobile-submenu-link"><i class="fas fa-globe text-slate-900 text-xs"></i>Website Design</a>
+                    <a href="<?php echo $path_prefix; ?>services/web-application" class="mobile-submenu-link"><i class="fas fa-laptop-code text-slate-900 text-xs"></i>Web Application</a>
+                    <a href="<?php echo $path_prefix; ?>services/api-integration" class="mobile-submenu-link"><i class="fas fa-plug text-slate-900 text-xs"></i>API Integration</a>
+                    <a href="<?php echo $path_prefix; ?>services/mobile-app" class="mobile-submenu-link"><i class="fas fa-mobile-alt text-slate-900 text-xs"></i>Android / iOS App</a>
+                    <a href="<?php echo $path_prefix; ?>services/embedded-systems" class="mobile-submenu-link"><i class="fas fa-microchip text-slate-900 text-xs"></i>Embedded Systems</a>
+                    <a href="<?php echo $path_prefix; ?>services/saas-services" class="mobile-submenu-link"><i class="fas fa-cloud text-slate-900 text-xs"></i>SaaS Services</a>
+                    <a href="<?php echo $path_prefix; ?>services/project-consultation" class="mobile-submenu-link"><i class="fas fa-comments text-slate-900 text-xs"></i>Project Consultation</a>
                 </div>
             </div>
 

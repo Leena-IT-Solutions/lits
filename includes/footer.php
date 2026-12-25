@@ -38,11 +38,11 @@ if (!isset($path_prefix)) $path_prefix = "";
                 <div>
                     <h4 class="footer-heading">Quick Links</h4>
                     <ul class="space-y-2.5">
-                        <li><a href="/" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>Home</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>about" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>About Us</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>products" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>Products</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>contact" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>Contact</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>privacy" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>Privacy Policy</a></li>
+                        <li><a href="/" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-slate-400 mr-2"></i>Home</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>about" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-slate-400 mr-2"></i>About Us</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>products" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-slate-400 mr-2"></i>Products</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>contact" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-slate-400 mr-2"></i>Contact</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>privacy" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-slate-400 mr-2"></i>Privacy Policy</a></li>
                     </ul>
                 </div>
 
@@ -50,13 +50,13 @@ if (!isset($path_prefix)) $path_prefix = "";
                 <div>
                     <h4 class="footer-heading">Our Services</h4>
                     <ul class="space-y-2.5">
-                        <li><a href="<?php echo $path_prefix; ?>services/website-design" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>Website Design</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>services/web-application" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>Web Application</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>services/api-integration" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>API Integration</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>services/mobile-app" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>Android / iOS App</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>services/embedded-systems" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>Embedded Systems</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>services/saas-services" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>SaaS Services</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>services/project-consultation" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-primary mr-2"></i>Project Consultation</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>services/website-design" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-slate-400 mr-2"></i>Website Design</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>services/web-application" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-slate-400 mr-2"></i>Web Application</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>services/api-integration" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-slate-400 mr-2"></i>API Integration</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>services/mobile-app" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-slate-400 mr-2"></i>Android / iOS App</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>services/embedded-systems" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-slate-400 mr-2"></i>Embedded Systems</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>services/saas-services" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-slate-400 mr-2"></i>SaaS Services</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>services/project-consultation" class="footer-link"><i class="fas fa-chevron-right text-[10px] text-slate-400 mr-2"></i>Project Consultation</a></li>
                     </ul>
                 </div>
 
@@ -64,15 +64,15 @@ if (!isset($path_prefix)) $path_prefix = "";
                 <div>
                     <h4 class="footer-heading">Cities We Serve</h4>
                     <ul class="space-y-2.5">
-                        <li><a href="<?php echo $path_prefix; ?>city/ambernath" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-primary mr-2"></i>Ambernath</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>city/badlapur" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-primary mr-2"></i>Badlapur</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>city/ulhasnagar" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-primary mr-2"></i>Ulhasnagar</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>city/kalyan" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-primary mr-2"></i>Kalyan</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>city/dombivali" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-primary mr-2"></i>Dombivali</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>city/thane" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-primary mr-2"></i>Thane</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>city/mumbai" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-primary mr-2"></i>Mumbai</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>city/navi-mumbai" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-primary mr-2"></i>Navi Mumbai</a></li>
-                        <li><a href="<?php echo $path_prefix; ?>city/pune" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-primary mr-2"></i>Pune</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>city/ambernath" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-slate-400 mr-2"></i>Ambernath</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>city/badlapur" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-slate-400 mr-2"></i>Badlapur</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>city/ulhasnagar" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-slate-400 mr-2"></i>Ulhasnagar</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>city/kalyan" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-slate-400 mr-2"></i>Kalyan</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>city/dombivali" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-slate-400 mr-2"></i>Dombivali</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>city/thane" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-slate-400 mr-2"></i>Thane</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>city/mumbai" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-slate-400 mr-2"></i>Mumbai</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>city/navi-mumbai" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-slate-400 mr-2"></i>Navi Mumbai</a></li>
+                        <li><a href="<?php echo $path_prefix; ?>city/pune" class="footer-link"><i class="fas fa-map-marker-alt text-[10px] text-slate-400 mr-2"></i>Pune</a></li>
                     </ul>
                 </div>
 
@@ -81,21 +81,21 @@ if (!isset($path_prefix)) $path_prefix = "";
                     <h4 class="footer-heading">Contact Us</h4>
                     <ul class="space-y-4">
                         <li class="flex items-start gap-3">
-                            <i class="fas fa-map-marker-alt text-primary mt-0.5 text-sm flex-shrink-0"></i>
+                            <i class="fas fa-map-marker-alt text-slate-400 mt-0.5 text-sm flex-shrink-0"></i>
                             <span class="text-gray-400 text-sm leading-relaxed">Ambernath, Thane<br>Maharashtra, India</span>
                         </li>
                         <li class="flex items-center gap-3">
-                            <i class="fas fa-phone-alt text-primary text-sm flex-shrink-0"></i>
+                            <i class="fas fa-phone-alt text-slate-400 text-sm flex-shrink-0"></i>
                             <a href="tel:+919096189183"
                                 class="text-slate-400 hover:text-white transition-colors text-sm">+91 9096 189183</a>
                         </li>
                         <li class="flex items-start gap-3">
-                            <i class="fas fa-envelope text-primary text-sm mt-0.5 flex-shrink-0"></i>
+                            <i class="fas fa-envelope text-slate-400 text-sm mt-0.5 flex-shrink-0"></i>
                             <a href="mailto:leenaitsolutions@gmail.com"
                                 class="text-slate-400 hover:text-white transition-colors text-sm break-all">leenaitsolutions@gmail.com</a>
                         </li>
                         <li class="flex items-center gap-3">
-                            <i class="fas fa-map text-primary text-sm flex-shrink-0"></i>
+                            <i class="fas fa-map text-slate-400 text-sm flex-shrink-0"></i>
                             <a href="https://maps.app.goo.gl/xVcCtcweDjD4vSwQA" target="_blank"
                                 class="text-slate-400 hover:text-white transition-colors text-sm">View on Google Maps</a>
                         </li>
@@ -106,7 +106,7 @@ if (!isset($path_prefix)) $path_prefix = "";
             <!-- Divider -->
             <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
                 <p class="text-gray-500 text-sm">&copy; <?php echo date("Y"); ?> Leena IT Solutions (LITS). All rights reserved.</p>
-                <p class="text-gray-500 text-sm">Crafted with <i class="fas fa-heart text-primary mx-0.5"></i> in Ambernath, India</p>
+                <p class="text-gray-500 text-sm">Crafted with <i class="fas fa-heart text-slate-400 mx-0.5"></i> in Ambernath, India</p>
             </div>
         </div>
     </footer>

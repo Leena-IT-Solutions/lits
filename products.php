@@ -32,7 +32,7 @@ include $path_prefix . 'includes/header.php';
                 <i class="fas fa-chevron-right text-[8px]"></i>
                 <span>Products</span>
             </nav>
-            <span class="text-primary text-sm font-bold tracking-widest uppercase">What We've Built</span>
+            <span class="text-slate-900 text-sm font-bold tracking-widest uppercase">What We've Built</span>
             <h1 class="text-4xl md:text-5xl font-black text-gray-900 mt-2 mb-4">
                 Our Flagship <span class="text-primary">Software Products</span>
             </h1>
@@ -41,11 +41,11 @@ include $path_prefix . 'includes/header.php';
             </p>
             <!-- Quick Jump Pills -->
             <div class="flex flex-wrap gap-2.5">
-                <a href="#payroll" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-user-clock text-primary"></i> Payroll &amp; Attendance</a>
-                <a href="#wheelstr" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-car text-primary"></i> Wheelstr</a>
-                <a href="#eatsonly" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-utensils text-primary"></i> EatsOnly</a>
-                <a href="#theyeshuaa" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-users text-primary"></i> TheYeshuaa</a>
-                <a href="#travel" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-plane text-primary"></i> Travel ERP</a>
+                <a href="#payroll" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-user-clock text-slate-900"></i> Payroll &amp; Attendance</a>
+                <a href="#wheelstr" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-car text-slate-900"></i> Wheelstr</a>
+                <a href="#eatsonly" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-utensils text-slate-900"></i> EatsOnly</a>
+                <a href="#theyeshuaa" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-users text-slate-900"></i> TheYeshuaa</a>
+                <a href="#travel" class="tech-tag hover:bg-slate-100 no-underline"><i class="fas fa-plane text-slate-900"></i> Travel ERP</a>
             </div>
         </div>
     </section>
@@ -67,21 +67,21 @@ include $path_prefix . 'includes/header.php';
                     </p>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
-                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Biometric &amp; GPS Punch-In</div>
-                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> 1-Click Payslip PDF &amp; Email</div>
-                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> PF, ESIC, PT &amp; TDS Compliance</div>
-                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Shifts, Overtime &amp; Leave Rules</div>
-                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Employee Self-Service Portal</div>
-                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Multi-Branch Admin Console</div>
+                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> Biometric &amp; GPS Punch-In</div>
+                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> 1-Click Payslip PDF &amp; Email</div>
+                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> PF, ESIC, PT &amp; TDS Compliance</div>
+                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> Shifts, Overtime &amp; Leave Rules</div>
+                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> Employee Self-Service Portal</div>
+                        <div class="flex items-center gap-2.5 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> Multi-Branch Admin Console</div>
                     </div>
 
                     <!-- Transparent Plan Strip -->
                     <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                         <div>
-                            <span class="text-xs font-extrabold uppercase tracking-wider text-primary block">Flexible SaaS Plans</span>
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-slate-900 block">Flexible SaaS Plans</span>
                             <span class="text-sm text-gray-700 font-semibold">Cloud subscription per employee or one-time on-premise license</span>
                         </div>
-                        <a href="/contact" class="text-xs font-extrabold uppercase tracking-wider text-primary hover:underline whitespace-nowrap">
+                        <a href="/contact" class="text-xs font-extrabold uppercase tracking-wider text-slate-900 hover:underline whitespace-nowrap">
                             Request Pricing &rarr;
                         </a>
                     </div>
@@ -93,7 +93,7 @@ include $path_prefix . 'includes/header.php';
                         </a>
                         <a href="https://wa.me/919096189183?text=Hello%20LITS%2C%20I%20want%20a%20demo%20of%20the%20Payroll%20%26%20Attendance%20system."
                             target="_blank" rel="noopener"
-                            class="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-bold px-6 py-3.5 rounded-xl hover:border-primary hover:text-primary transition-all text-sm">
+                            class="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-bold px-6 py-3.5 rounded-xl hover:border-slate-900 hover:text-slate-900 transition-all text-sm">
                             <i class="fab fa-whatsapp text-emerald-600 text-base"></i> Book Free Demo
                         </a>
                     </div>
@@ -124,7 +124,7 @@ include $path_prefix . 'includes/header.php';
                                 <div class="grid grid-cols-3 gap-3">
                                     <div class="bg-slate-100 rounded-xl p-3">
                                         <p class="text-[10px] font-bold text-gray-500 uppercase">Present Today</p>
-                                        <p class="text-xl font-black text-primary">96.4%</p>
+                                        <p class="text-xl font-black text-slate-900">96.4%</p>
                                     </div>
                                     <div class="bg-gray-50 rounded-xl p-3">
                                         <p class="text-[10px] font-bold text-gray-500 uppercase">On Leave</p>
@@ -137,12 +137,12 @@ include $path_prefix . 'includes/header.php';
                                 </div>
                                 <div class="space-y-2 pt-1">
                                     <div class="flex items-center justify-between text-xs py-2 px-3 rounded-lg bg-gray-50">
-                                        <span class="font-bold text-gray-800"><i class="fas fa-fingerprint text-primary mr-1.5"></i> Biometric Sync (Main Branch)</span>
+                                        <span class="font-bold text-gray-800"><i class="fas fa-fingerprint text-slate-900 mr-1.5"></i> Biometric Sync (Main Branch)</span>
                                         <span class="text-emerald-600 font-bold">Online &middot; Real-time</span>
                                     </div>
                                     <div class="flex items-center justify-between text-xs py-2 px-3 rounded-lg bg-gray-50">
-                                        <span class="font-bold text-gray-800"><i class="fas fa-file-invoice-dollar text-primary mr-1.5"></i> Bank Salary Sheet &amp; Challan</span>
-                                        <span class="text-primary font-bold">1-Click Export</span>
+                                        <span class="font-bold text-gray-800"><i class="fas fa-file-invoice-dollar text-slate-900 mr-1.5"></i> Bank Salary Sheet &amp; Challan</span>
+                                        <span class="text-slate-900 font-bold">1-Click Export</span>
                                     </div>
                                 </div>
                             </div>
@@ -162,16 +162,16 @@ include $path_prefix . 'includes/header.php';
                             <!-- Phone Card 1: Rider -->
                             <div class="bg-white rounded-2xl p-4 shadow-lg">
                                 <div class="flex items-center justify-between mb-3">
-                                    <span class="text-[10px] font-extrabold uppercase tracking-wider bg-slate-100 text-primary px-2.5 py-0.5 rounded-full">Passenger App</span>
-                                    <i class="fas fa-location-arrow text-primary text-xs"></i>
+                                    <span class="text-[10px] font-extrabold uppercase tracking-wider bg-slate-100 text-slate-900 px-2.5 py-0.5 rounded-full">Passenger App</span>
+                                    <i class="fas fa-location-arrow text-slate-900 text-xs"></i>
                                 </div>
                                 <div class="h-24 rounded-xl bg-gradient-to-tr from-slate-100 via-slate-50 to-emerald-50 border border-slate-200 flex items-center justify-center relative mb-3 overflow-hidden">
                                     <div class="flex items-center gap-2 bg-white px-3 py-1.5 rounded-full shadow text-xs font-bold text-gray-800">
-                                        <i class="fas fa-car-side text-primary"></i> Driver 2 mins away
+                                        <i class="fas fa-car-side text-slate-900"></i> Driver 2 mins away
                                     </div>
                                 </div>
                                 <div class="space-y-1.5 text-xs">
-                                    <div class="flex justify-between font-bold text-gray-800"><span>Prime Sedan</span><span class="text-primary">&#8377;185</span></div>
+                                    <div class="flex justify-between font-bold text-gray-800"><span>Prime Sedan</span><span class="text-slate-900">&#8377;185</span></div>
                                     <div class="flex justify-between text-gray-500"><span>Auto / Mini</span><span>&#8377;110</span></div>
                                 </div>
                             </div>
@@ -196,7 +196,7 @@ include $path_prefix . 'includes/header.php';
 
                 <!-- Right: Copy -->
                 <div class="lg:col-span-6 lg:order-2 order-1">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-primary text-xs font-extrabold uppercase tracking-wider mb-3">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-900 text-xs font-extrabold uppercase tracking-wider mb-3">
                         White-Label Mobility Suite
                     </div>
                     <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mb-3">Wheelstr — Ride-Hailing Platform</h2>
@@ -204,10 +204,10 @@ include $path_prefix . 'includes/header.php';
                         Launch your own city cab, auto, corporate shuttle, or outstation rental platform under your own brand. Includes native Android &amp; iOS apps for passengers and drivers plus a real-time dispatch &amp; commission dashboard.
                     </p>
                     <div class="grid grid-cols-2 gap-3 mb-6">
-                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Passenger iOS &amp; Android</div>
-                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Driver Partner App</div>
-                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Live GPS &amp; Surge Pricing</div>
-                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Fleet &amp; Payout Console</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> Passenger iOS &amp; Android</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> Driver Partner App</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> Live GPS &amp; Surge Pricing</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> Fleet &amp; Payout Console</div>
                     </div>
                     <div class="flex flex-wrap gap-3">
                         <a href="https://wheelstr.com" target="_blank" rel="noopener"
@@ -215,7 +215,7 @@ include $path_prefix . 'includes/header.php';
                             <i class="fas fa-external-link-alt"></i> Visit wheelstr.com
                         </a>
                         <a href="/contact"
-                            class="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-bold px-6 py-3.5 rounded-xl hover:border-primary hover:text-primary transition-all text-sm">
+                            class="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-bold px-6 py-3.5 rounded-xl hover:border-slate-900 hover:text-slate-900 transition-all text-sm">
                             Enquire White-Label License
                         </a>
                     </div>
@@ -235,10 +235,10 @@ include $path_prefix . 'includes/header.php';
                         Stop losing 25–30% margin on every food order. EatsOnly gives restaurants, cloud kitchens, and cafes their own branded ordering app, website, QR dine-in menu, and kitchen display system.
                     </p>
                     <div class="grid grid-cols-2 gap-3 mb-6">
-                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Branded Ordering App</div>
-                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> QR Code Table Ordering</div>
-                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Kitchen Display (KOT)</div>
-                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-primary"></i> Direct UPI &amp; Card Settlement</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> Branded Ordering App</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> QR Code Table Ordering</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> Kitchen Display (KOT)</div>
+                        <div class="flex items-center gap-2 text-sm text-gray-700 font-medium"><i class="fas fa-check-circle text-slate-900"></i> Direct UPI &amp; Card Settlement</div>
                     </div>
                     <div class="flex flex-wrap gap-3">
                         <a href="https://eatsonly.com" target="_blank" rel="noopener"
@@ -246,7 +246,7 @@ include $path_prefix . 'includes/header.php';
                             <i class="fas fa-external-link-alt"></i> Visit eatsonly.com
                         </a>
                         <a href="/contact"
-                            class="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-bold px-6 py-3.5 rounded-xl hover:border-primary hover:text-primary transition-all text-sm">
+                            class="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-bold px-6 py-3.5 rounded-xl hover:border-slate-900 hover:text-slate-900 transition-all text-sm">
                             Launch for Your Restaurant
                         </a>
                     </div>
@@ -268,14 +268,14 @@ include $path_prefix . 'includes/header.php';
                             </div>
                             <div class="grid grid-cols-2 gap-3">
                                 <div class="rounded-xl border border-gray-100 p-3 bg-gray-50">
-                                    <span class="text-[10px] font-bold text-primary uppercase">Order #2048 &middot; QR Table 4</span>
+                                    <span class="text-[10px] font-bold text-slate-900 uppercase">Order #2048 &middot; QR Table 4</span>
                                     <p class="text-xs font-bold text-gray-900 mt-1">2x Woodfired Pizza, Cold Brew</p>
                                     <p class="text-[11px] text-emerald-600 font-semibold mt-1">Paid via UPI &middot; Preparing</p>
                                 </div>
                                 <div class="rounded-xl border border-gray-100 p-3 bg-gray-50">
                                     <span class="text-[10px] font-bold text-amber-600 uppercase">Order #2049 &middot; Home Delivery</span>
                                     <p class="text-xs font-bold text-gray-900 mt-1">Family Biryani Combo</p>
-                                    <p class="text-[11px] text-primary font-semibold mt-1">Rider Assigned &middot; 12 mins</p>
+                                    <p class="text-[11px] text-slate-900 font-semibold mt-1">Rider Assigned &middot; 12 mins</p>
                                 </div>
                             </div>
                         </div>
@@ -306,10 +306,10 @@ include $path_prefix . 'includes/header.php';
                         </div>
                         <div class="product-card-body">
                             <div class="grid grid-cols-2 gap-3 mb-5">
-                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Sermon &amp; Media Library</div>
-                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Event Calendar</div>
-                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Push Notifications</div>
-                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Live Streaming</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-slate-900 text-xs"></i> Sermon &amp; Media Library</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-slate-900 text-xs"></i> Event Calendar</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-slate-900 text-xs"></i> Push Notifications</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-slate-900 text-xs"></i> Live Streaming</div>
                             </div>
                             <a href="https://theyeshuaa.com" target="_blank" rel="noopener"
                                 class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3 rounded-xl hover:bg-primary-d transition-all text-sm">
@@ -338,10 +338,10 @@ include $path_prefix . 'includes/header.php';
                         </div>
                         <div class="product-card-body">
                             <div class="grid grid-cols-2 gap-3 mb-5">
-                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> PDF Itinerary Builder</div>
-                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Lead &amp; Booking CRM</div>
-                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Customer Payment Portal</div>
-                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-primary text-xs"></i> Vendor Accounting</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-slate-900 text-xs"></i> PDF Itinerary Builder</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-slate-900 text-xs"></i> Lead &amp; Booking CRM</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-slate-900 text-xs"></i> Customer Payment Portal</div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check-circle text-slate-900 text-xs"></i> Vendor Accounting</div>
                             </div>
                             <a href="/contact"
                                 class="inline-flex items-center gap-2 bg-primary text-white font-bold px-6 py-3 rounded-xl hover:bg-primary-d transition-all text-sm">
@@ -363,7 +363,7 @@ include $path_prefix . 'includes/header.php';
                 <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Have Your Own SaaS or App Idea?</h2>
                 <p class="text-slate-300 text-lg mb-8">We engineer custom software products from scratch — UI/UX, backend APIs, Flutter mobile apps, and cloud deployment.</p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="/contact" class="inline-flex items-center justify-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-slate-100 transition-all shadow-lg text-base">
+                    <a href="/contact" class="inline-flex items-center justify-center gap-2 bg-white text-slate-900 font-bold px-9 py-4 rounded-full hover:bg-slate-100 transition-all shadow-lg text-base">
                         <i class="fas fa-rocket"></i> Discuss Your Product
                     </a>
                     <a href="/services/project-consultation" class="inline-flex items-center justify-center gap-2 border-2 border-white/40 text-white font-semibold px-9 py-4 rounded-full hover:bg-white/10 transition-all text-base">

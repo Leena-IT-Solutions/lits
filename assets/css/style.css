@@ -463,8 +463,8 @@ html {
 .info-icon-box {
     width: 60px;
     height: 60px;
-    background: #FEF2F2;
-    border: 1px solid #FEE2E2;
+    background: #F1F5F9;
+    border: 1px solid #E2E8F0;
     border-radius: 16px;
     display: flex;
     align-items: center;
@@ -626,7 +626,7 @@ html {
 .nav-dropdown-menu a i {
     width: 16px;
     text-align: center;
-    color: #DC2626;
+    color: #0F172A;
     font-size: 0.82rem;
 }
 .nav-dropdown-divider {
@@ -697,7 +697,7 @@ html {
     transition: color 0.2s;
 }
 .breadcrumb-nav a:hover { color: #0F172A; }
-.breadcrumb-nav span { color: #DC2626; font-weight: 700; }
+.breadcrumb-nav span { color: #0F172A; font-weight: 700; }
 
 /* ============================================================
    SERVICE PAGE COMPONENTS
@@ -727,8 +727,8 @@ html {
     transition: all 0.25s;
 }
 .feature-card:hover .feature-icon {
-    background: #DC2626;
-    border-color: #DC2626;
+    background: #0F172A;
+    border-color: #0F172A;
 }
 .feature-card:hover .feature-icon i {
     color: white !important;

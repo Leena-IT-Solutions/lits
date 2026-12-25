@@ -22,7 +22,7 @@ include $path_prefix . 'includes/header.php';
                 <i class="fas fa-chevron-right text-[8px]"></i>
                 <span>Project Consultation</span>
             </nav>
-            <span class="text-primary text-sm font-bold tracking-widest uppercase">Our Services</span>
+            <span class="text-slate-900 text-sm font-bold tracking-widest uppercase">Our Services</span>
             <h1 class="text-4xl md:text-5xl font-black text-gray-900 mt-2 mb-4">
                 Expert IT Project Consultation in <span class="text-primary">Ambernath, Thane</span>
             </h1>
@@ -31,7 +31,7 @@ include $path_prefix . 'includes/header.php';
                 <a href="../contact" class="inline-flex items-center gap-2 bg-primary text-white font-bold px-8 py-3.5 rounded-full hover:bg-primary-d transition-all shadow-lg shadow-slate-900/10 text-sm">
                     <i class="fas fa-rocket"></i> Get a Free Quote
                 </a>
-                <a href="tel:+919096189183" class="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-semibold px-8 py-3.5 rounded-full hover:border-primary hover:text-primary transition-all text-sm">
+                <a href="tel:+919096189183" class="inline-flex items-center gap-2 border-2 border-gray-200 text-gray-700 font-semibold px-8 py-3.5 rounded-full hover:border-slate-900 hover:text-slate-900 transition-all text-sm">
                     <i class="fas fa-phone-alt"></i> +91 9096 189183
                 </a>
             </div>
@@ -42,53 +42,53 @@ include $path_prefix . 'includes/header.php';
     <section class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-14">
-                <span class="text-primary text-sm font-bold tracking-widest uppercase">What We Offer</span>
+                <span class="text-slate-900 text-sm font-bold tracking-widest uppercase">What We Offer</span>
                 <h2 class="text-3xl md:text-4xl font-black text-gray-900 mt-2 mb-4">Complete <span class="text-primary">Project Consultation Services</span></h2>
                 <div class="divider-line mx-auto mt-4"></div>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-cogs text-xl text-primary"></i></div>
+                    <div class="feature-icon"><i class="fas fa-cogs text-xl text-slate-900"></i></div>
                     <h3 class="text-lg font-black text-gray-900 mb-2">Tech Stack Advisory</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Selecting the most cost-effective, scalable, and modern technologies suited for your unique software venture.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-network-wired text-xl text-primary"></i></div>
+                    <div class="feature-icon"><i class="fas fa-network-wired text-xl text-slate-900"></i></div>
                     <h3 class="text-lg font-black text-gray-900 mb-2">System Architecture Design</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Designing detailed UML diagrams, database schemas, and microservice/monolithic architectural blueprints.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-history text-xl text-primary"></i></div>
+                    <div class="feature-icon"><i class="fas fa-history text-xl text-slate-900"></i></div>
                     <h3 class="text-lg font-black text-gray-900 mb-2">Legacy System Modernization</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Auditing and planning the migration of old, slow, insecure, and outdated platforms to modern tech frameworks.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-shield-virus text-xl text-primary"></i></div>
+                    <div class="feature-icon"><i class="fas fa-shield-virus text-xl text-slate-900"></i></div>
                     <h3 class="text-lg font-black text-gray-900 mb-2">Security & Vulnerability Audit</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Reviewing server configurations, code logic, and database permissions to spot and mitigate security risks.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-cloud text-xl text-primary"></i></div>
+                    <div class="feature-icon"><i class="fas fa-cloud text-xl text-slate-900"></i></div>
                     <h3 class="text-lg font-black text-gray-900 mb-2">Cloud Blueprinting</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Mapping cost-effective cloud hosting infrastructure (AWS, Azure, DigitalOcean) to prevent resource over-spending.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-tachometer-alt text-xl text-primary"></i></div>
+                    <div class="feature-icon"><i class="fas fa-tachometer-alt text-xl text-slate-900"></i></div>
                     <h3 class="text-lg font-black text-gray-900 mb-2">Performance Benchmarking</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Finding database bottlenecks, slow queries, heavy image rendering issues, and optimizing load times.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-random text-xl text-primary"></i></div>
+                    <div class="feature-icon"><i class="fas fa-random text-xl text-slate-900"></i></div>
                     <h3 class="text-lg font-black text-gray-900 mb-2">Development Workflow Audits</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Setting up professional Git pipelines, automated CI/CD builds, code styling guidelines, and dev workflows.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-file-invoice-dollar text-xl text-primary"></i></div>
+                    <div class="feature-icon"><i class="fas fa-file-invoice-dollar text-xl text-slate-900"></i></div>
                     <h3 class="text-lg font-black text-gray-900 mb-2">Cost Estimation & Budgeting</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Detailed technical analysis of project scope, timelines, hardware needs, and development budget planning.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-lightbulb text-xl text-primary"></i></div>
+                    <div class="feature-icon"><i class="fas fa-lightbulb text-xl text-slate-900"></i></div>
                     <h3 class="text-lg font-black text-gray-900 mb-2">Digital Transformation</h3>
                     <p class="text-gray-500 text-sm leading-relaxed">Strategic guidance for traditional brick-and-mortar companies to successfully automate core tasks via IT software.</p>
                 </div>
@@ -101,7 +101,7 @@ include $path_prefix . 'includes/header.php';
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
                 <div>
-                    <span class="text-primary text-sm font-bold tracking-widest uppercase">Why LITS</span>
+                    <span class="text-slate-900 text-sm font-bold tracking-widest uppercase">Why LITS</span>
                     <h2 class="text-3xl md:text-4xl font-black text-gray-900 mt-2 mb-6">Why Choose Us for <span class="text-primary">Project Consultation?</span></h2>
                     <div class="space-y-5">
                         <div class="process-step">
@@ -135,7 +135,7 @@ include $path_prefix . 'includes/header.php';
                     </div>
                 </div>
                 <div>
-                    <span class="text-primary text-sm font-bold tracking-widest uppercase">Our Process</span>
+                    <span class="text-slate-900 text-sm font-bold tracking-widest uppercase">Our Process</span>
                     <h2 class="text-3xl font-black text-gray-900 mt-2 mb-6">How We <span class="text-primary">Deliver Success</span></h2>
                     <div class="space-y-6">
                         <div class="process-step">
@@ -182,7 +182,7 @@ include $path_prefix . 'includes/header.php';
     <!-- ===== TECH STACK ===== -->
     <section class="py-14 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <span class="text-primary text-sm font-bold tracking-widest uppercase">Technologies</span>
+            <span class="text-slate-900 text-sm font-bold tracking-widest uppercase">Technologies</span>
             <h2 class="text-2xl font-black text-gray-900 mt-2 mb-8">Tools & Technologies We Use</h2>
             <div class="flex flex-wrap justify-center gap-3">
                 <span class="tech-tag">Tech Consulting</span>
@@ -204,7 +204,7 @@ include $path_prefix . 'includes/header.php';
                 <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Ready to Automate & Grow?</h2>
                 <p class="text-slate-300 text-lg mb-8">Get a secure, custom-engineered project consultation solution designed for your business. Free consultant discussion, no obligation.</p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="../contact" class="inline-flex items-center gap-2 bg-white text-primary font-bold px-9 py-4 rounded-full hover:bg-slate-100 transition-all shadow-lg text-base">
+                    <a href="../contact" class="inline-flex items-center gap-2 bg-white text-slate-900 font-bold px-9 py-4 rounded-full hover:bg-slate-100 transition-all shadow-lg text-base">
                         <i class="fas fa-paper-plane"></i> Discuss Your Project
                     </a>
                     <a href="tel:+919096189183" class="inline-flex items-center gap-2 border-2 border-white/40 text-white font-semibold px-9 py-4 rounded-full hover:bg-white/10 transition-all text-base">
@@ -221,27 +221,27 @@ include $path_prefix . 'includes/header.php';
             <h3 class="text-2xl font-black text-gray-900 mb-8 text-center">Explore Our Other Services</h3>
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
                 <a href="website-design" class="feature-card text-center group">
-                    <div class="feature-icon mx-auto"><i class="fas fa-globe text-primary text-xl"></i></div>
+                    <div class="feature-icon mx-auto"><i class="fas fa-globe text-slate-900 text-xl"></i></div>
                     <p class="text-sm font-black text-gray-900">Website Design</p>
                 </a>
                 <a href="web-application" class="feature-card text-center group">
-                    <div class="feature-icon mx-auto"><i class="fas fa-laptop-code text-primary text-xl"></i></div>
+                    <div class="feature-icon mx-auto"><i class="fas fa-laptop-code text-slate-900 text-xl"></i></div>
                     <p class="text-sm font-black text-gray-900">Web Application</p>
                 </a>
                 <a href="api-integration" class="feature-card text-center group">
-                    <div class="feature-icon mx-auto"><i class="fas fa-plug text-primary text-xl"></i></div>
+                    <div class="feature-icon mx-auto"><i class="fas fa-plug text-slate-900 text-xl"></i></div>
                     <p class="text-sm font-black text-gray-900">API Integration</p>
                 </a>
                 <a href="mobile-app" class="feature-card text-center group">
-                    <div class="feature-icon mx-auto"><i class="fas fa-mobile-alt text-primary text-xl"></i></div>
+                    <div class="feature-icon mx-auto"><i class="fas fa-mobile-alt text-slate-900 text-xl"></i></div>
                     <p class="text-sm font-black text-gray-900">Mobile App</p>
                 </a>
                 <a href="embedded-systems" class="feature-card text-center group">
-                    <div class="feature-icon mx-auto"><i class="fas fa-microchip text-primary text-xl"></i></div>
+                    <div class="feature-icon mx-auto"><i class="fas fa-microchip text-slate-900 text-xl"></i></div>
                     <p class="text-sm font-black text-gray-900">Embedded Systems</p>
                 </a>
                 <a href="saas-services" class="feature-card text-center group">
-                    <div class="feature-icon mx-auto"><i class="fas fa-cloud text-primary text-xl"></i></div>
+                    <div class="feature-icon mx-auto"><i class="fas fa-cloud text-slate-900 text-xl"></i></div>
                     <p class="text-sm font-black text-gray-900">SaaS Services</p>
                 </a>
             </div>

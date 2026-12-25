@@ -32,7 +32,7 @@ include $path_prefix . 'includes/header.php';
                 <i class="fas fa-chevron-right text-[8px]"></i>
                 <span>Privacy Policy</span>
             </nav>
-            <span class="text-primary text-sm font-bold tracking-widest uppercase">Privacy & Safety</span>
+            <span class="text-slate-900 text-sm font-bold tracking-widest uppercase">Privacy & Safety</span>
             <h1 class="text-4xl md:text-5xl font-black text-gray-900 mt-2 mb-4">
                 Privacy <span class="text-primary">Policy</span>
             </h1>
@@ -58,7 +58,7 @@ include $path_prefix . 'includes/header.php';
                         1. Introduction
                     </h2>
                     <p>
-                        Welcome to <strong>Leena IT Solutions</strong> (referred to as "we", "us", "our", or "LITS"). We operate the website located at <a href="https://www.leenaitsolutions.in" class="text-primary hover:underline font-semibold">https://www.leenaitsolutions.in</a>. This Privacy Policy is designed to inform you of our practices regarding the collection, use, and disclosure of personal data when you visit our website or interact with our services.
+                        Welcome to <strong>Leena IT Solutions</strong> (referred to as "we", "us", "our", or "LITS"). We operate the website located at <a href="https://www.leenaitsolutions.in" class="text-slate-900 hover:underline font-semibold">https://www.leenaitsolutions.in</a>. This Privacy Policy is designed to inform you of our practices regarding the collection, use, and disclosure of personal data when you visit our website or interact with our services.
                     </p>
                 </div>
 
@@ -71,15 +71,15 @@ include $path_prefix . 'includes/header.php';
                     <p>We may collect information under the following categories when you use our site:</p>
                     <ul class="space-y-2 mt-2 pl-4">
                         <li class="flex items-start gap-2.5">
-                            <i class="fas fa-check text-xs text-primary mt-1 flex-shrink-0"></i>
+                            <i class="fas fa-check text-xs text-slate-900 mt-1 flex-shrink-0"></i>
                             <span><strong>Personal Contact Details:</strong> When you use our contact form or inquire about services, we collect information such as your name, mobile/phone number, email address, and message details.</span>
                         </li>
                         <li class="flex items-start gap-2.5">
-                            <i class="fas fa-check text-xs text-primary mt-1 flex-shrink-0"></i>
+                            <i class="fas fa-check text-xs text-slate-900 mt-1 flex-shrink-0"></i>
                             <span><strong>Technical & Usage Data:</strong> We collect details about how you navigate our site, including IP address, browser type, referral pages, device type, and page visit duration.</span>
                         </li>
                         <li class="flex items-start gap-2.5">
-                            <i class="fas fa-check text-xs text-primary mt-1 flex-shrink-0"></i>
+                            <i class="fas fa-check text-xs text-slate-900 mt-1 flex-shrink-0"></i>
                             <span><strong>Cookies & Tracking:</strong> We use cookies to analyze web traffic trends and improve overall user experience.</span>
                         </li>
                     </ul>
@@ -94,19 +94,19 @@ include $path_prefix . 'includes/header.php';
                     <p>The information collected is used for the following purposes:</p>
                     <ul class="space-y-2 mt-2 pl-4">
                         <li class="flex items-start gap-2.5">
-                            <i class="fas fa-check text-xs text-primary mt-1 flex-shrink-0"></i>
+                            <i class="fas fa-check text-xs text-slate-900 mt-1 flex-shrink-0"></i>
                             <span>To reply to inquiries, requests, and provide customer support.</span>
                         </li>
                         <li class="flex items-start gap-2.5">
-                            <i class="fas fa-check text-xs text-primary mt-1 flex-shrink-0"></i>
+                            <i class="fas fa-check text-xs text-slate-900 mt-1 flex-shrink-0"></i>
                             <span>To generate project proposals, quotations, and contract agreements.</span>
                         </li>
                         <li class="flex items-start gap-2.5">
-                            <i class="fas fa-check text-xs text-primary mt-1 flex-shrink-0"></i>
+                            <i class="fas fa-check text-xs text-slate-900 mt-1 flex-shrink-0"></i>
                             <span>To maintain, monitor, and optimize our website design and performance.</span>
                         </li>
                         <li class="flex items-start gap-2.5">
-                            <i class="fas fa-check text-xs text-primary mt-1 flex-shrink-0"></i>
+                            <i class="fas fa-check text-xs text-slate-900 mt-1 flex-shrink-0"></i>
                             <span>To comply with legal obligations.</span>
                         </li>
                     </ul>
@@ -121,11 +121,11 @@ include $path_prefix . 'includes/header.php';
                     <p>We work with trusted external service providers to enable website functionality:</p>
                     <ul class="space-y-2 mt-2 pl-4">
                         <li class="flex items-start gap-2.5">
-                            <i class="fas fa-check text-xs text-primary mt-1 flex-shrink-0"></i>
+                            <i class="fas fa-check text-xs text-slate-900 mt-1 flex-shrink-0"></i>
                             <span><strong>Mailgun API:</strong> Used to securely deliver contact queries filled on our website form directly to our email mailbox.</span>
                         </li>
                         <li class="flex items-start gap-2.5">
-                            <i class="fas fa-check text-xs text-primary mt-1 flex-shrink-0"></i>
+                            <i class="fas fa-check text-xs text-slate-900 mt-1 flex-shrink-0"></i>
                             <span><strong>Google Analytics:</strong> Helps us analyze site traffic and user behavior patterns anonymously to make the website faster and easier to navigate.</span>
                         </li>
                     </ul>
@@ -166,26 +166,26 @@ include $path_prefix . 'includes/header.php';
 
                 <!-- Contact Us -->
                 <div class="p-6 bg-gray-50 rounded-2xl border border-gray-100 space-y-3 mt-6">
-                    <h3 class="font-bold text-gray-900 text-base flex items-center gap-2 text-primary">
+                    <h3 class="font-bold text-gray-900 text-base flex items-center gap-2 text-slate-900">
                         <i class="fas fa-envelope-open-text"></i>
                         Contact for Privacy Enquiries
                     </h3>
                     <p class="text-gray-500 text-xs">For any questions regarding this policy or data management requests, contact our admin team:</p>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs mt-2 text-gray-600 font-medium">
                         <div class="flex items-center gap-2">
-                            <i class="fas fa-user text-primary text-2xs"></i>
+                            <i class="fas fa-user text-slate-900 text-2xs"></i>
                             <span>Sandeep Rathod (Founder)</span>
                         </div>
                         <div class="flex items-center gap-2">
-                            <i class="fas fa-envelope text-primary text-2xs"></i>
-                            <a href="mailto:leenaitsolutions@gmail.com" class="hover:text-primary transition-colors">leenaitsolutions@gmail.com</a>
+                            <i class="fas fa-envelope text-slate-900 text-2xs"></i>
+                            <a href="mailto:leenaitsolutions@gmail.com" class="hover:text-slate-900 transition-colors">leenaitsolutions@gmail.com</a>
                         </div>
                         <div class="flex items-center gap-2">
-                            <i class="fas fa-phone text-primary text-2xs"></i>
-                            <a href="tel:+919096189183" class="hover:text-primary transition-colors">+91 9096 189183</a>
+                            <i class="fas fa-phone text-slate-900 text-2xs"></i>
+                            <a href="tel:+919096189183" class="hover:text-slate-900 transition-colors">+91 9096 189183</a>
                         </div>
                         <div class="flex items-center gap-2">
-                            <i class="fas fa-map-marker-alt text-primary text-2xs"></i>
+                            <i class="fas fa-map-marker-alt text-slate-900 text-2xs"></i>
                             <span>Ambernath, Thane, Maharashtra - 421501</span>
                         </div>
                     </div>
