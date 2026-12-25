@@ -13,7 +13,7 @@ $schema_json = <<<'EOD'
       "alternateName": "LITS",
       "url": "https://www.leenaitsolutions.in",
       "logo": "https://www.leenaitsolutions.in/lits_logo.png",
-      "image": "https://www.leenaitsolutions.in/lits_logo.png",
+      "image": "https://www.leenaitsolutions.in/assets/images/og-banner.png",
       "description": "Expert IT company offering Website Design, Web Applications, API Integration, Mobile App Development, SaaS Services and Embedded Systems since 2007.",
       "foundingDate": "2007",
       "founder": { "@type": "Person", "name": "Sandeep Rathod" },
@@ -158,7 +158,10 @@ include $path_prefix . 'includes/header.php';
 
                         <!-- Glowing center (logo) -->
                         <div class="orbit-center">
-                            <img src="lits_logo.png" alt="Leena IT Solutions" width="56" height="56" fetchpriority="high" class="h-14 w-auto relative z-10">
+                            <picture class="relative z-10">
+                                <source srcset="assets/images/lits_logo.webp" type="image/webp">
+                                <img src="lits_logo.png" alt="Leena IT Solutions" width="56" height="56" fetchpriority="high" class="h-14 w-auto">
+                            </picture>
                         </div>
 
                         <!-- Ring 1 — 10 s CW — Web Design -->
@@ -627,7 +630,10 @@ include $path_prefix . 'includes/header.php';
 
                         <div class="relative z-10 text-center">
                             <div class="bg-white rounded-2xl p-4 inline-block mb-6 shadow-xl">
-                                <img src="lits_logo.png" alt="Leena IT Solutions" width="80" height="80" loading="lazy" class="h-20 w-auto mx-auto">
+                                <picture>
+                                    <source srcset="assets/images/lits_logo.webp" type="image/webp">
+                                    <img src="lits_logo.png" alt="Leena IT Solutions" width="80" height="80" loading="lazy" class="h-20 w-auto mx-auto">
+                                </picture>
                             </div>
                             <h3 class="text-2xl font-black mb-2">Leena IT Solutions</h3>
                             <p class="text-purple-200 text-sm tracking-widest mb-8 uppercase">Technology . Innovation .

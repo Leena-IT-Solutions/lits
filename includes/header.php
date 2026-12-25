@@ -4,8 +4,8 @@ if (!isset($page_title)) $page_title = "Leena IT Solutions | Web Design, App Dev
 if (!isset($page_desc)) $page_desc = "Leena IT Solutions (LITS) — Trusted IT company since 2007. Expert in Website Design, Web Applications, API Integration, Android/iOS Apps, SaaS & Embedded Systems. Based in Ambernath, Thane, Maharashtra, India.";
 if (!isset($page_keywords)) $page_keywords = "IT solutions Ambernath, web design Thane, web development Maharashtra, Android app development, iOS app development, API integration, embedded systems, SaaS services, project consultation, LITS, Leena IT Solutions, Sandeep Rathod";
 if (!isset($canonical_url)) $canonical_url = "https://www.leenaitsolutions.in/";
-if (!isset($og_title)) $og_title = "Leena IT Solutions | Expert Web & App Development Since 2007";
-if (!isset($og_desc)) $og_desc = "500+ projects delivered. Your trusted IT partner for Website Design, Web Apps, Mobile Apps, API Integration, SaaS & Embedded Systems in Maharashtra, India.";
+if (!isset($og_title)) $og_title = $page_title;
+if (!isset($og_desc)) $og_desc = $page_desc;
 if (!isset($path_prefix)) $path_prefix = "";
 if (!isset($page_name)) $page_name = "";
 
@@ -34,26 +34,30 @@ $contact_active = ($page_name == "contact") ? "active" : "";
     <meta name="geo.placename" content="Ambernath, Thane, Maharashtra">
     <link rel="canonical" href="<?php echo $canonical_url; ?>">
 
-    <!-- ===== Favicon ===== -->
-    <link rel="icon" type="image/png" href="<?php echo $path_prefix; ?>lits_logo.png">
-    <link rel="apple-touch-icon" href="<?php echo $path_prefix; ?>lits_logo.png">
+    <!-- ===== Favicon & Web App Manifest ===== -->
+    <link rel="icon" type="image/png" sizes="32x32" href="<?php echo $path_prefix; ?>assets/images/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="<?php echo $path_prefix; ?>assets/images/apple-touch-icon.png">
+    <link rel="manifest" href="<?php echo $path_prefix; ?>site.webmanifest">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 
     <!-- ===== Open Graph / Social Sharing ===== -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="<?php echo $canonical_url; ?>">
-    <meta property="og:title" content="<?php echo $og_title; ?>">
-    <meta property="og:description" content="<?php echo $og_desc; ?>">
-    <meta property="og:image" content="https://www.leenaitsolutions.in/lits_logo.png">
-    <meta property="og:image:width" content="512">
-    <meta property="og:image:height" content="512">
+    <meta property="og:title" content="<?php echo htmlspecialchars($og_title, ENT_QUOTES, 'UTF-8'); ?>">
+    <meta property="og:description" content="<?php echo htmlspecialchars($og_desc, ENT_QUOTES, 'UTF-8'); ?>">
+    <meta property="og:image" content="https://www.leenaitsolutions.in/assets/images/og-banner.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Leena IT Solutions — Web, Mobile Apps, SaaS & Embedded Systems">
     <meta property="og:site_name" content="Leena IT Solutions">
     <meta property="og:locale" content="en_IN">
 
     <!-- ===== Twitter Card ===== -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="<?php echo $og_title; ?>">
-    <meta name="twitter:description" content="<?php echo $og_desc; ?>">
-    <meta name="twitter:image" content="https://www.leenaitsolutions.in/lits_logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="<?php echo htmlspecialchars($og_title, ENT_QUOTES, 'UTF-8'); ?>">
+    <meta name="twitter:description" content="<?php echo htmlspecialchars($og_desc, ENT_QUOTES, 'UTF-8'); ?>">
+    <meta name="twitter:image" content="https://www.leenaitsolutions.in/assets/images/og-banner.png">
 
     <?php if (isset($schema_json) && !empty($schema_json)): ?>
     <!-- ===== Schema.org Structured Data ===== -->
@@ -85,7 +89,10 @@ $contact_active = ($page_name == "contact") ? "active" : "";
 
                 <!-- LEFT: Logo + Name -->
                 <a href="/" class="flex items-center gap-3">
-                    <img src="<?php echo $path_prefix; ?>lits_logo.png" alt="Leena IT Solutions Logo" width="36" height="36" class="h-9 w-auto drop-shadow-lg">
+                    <picture>
+                        <source srcset="<?php echo $path_prefix; ?>assets/images/lits_logo.webp" type="image/webp">
+                        <img src="<?php echo $path_prefix; ?>lits_logo.png" alt="Leena IT Solutions Logo" width="36" height="36" class="h-9 w-auto drop-shadow-lg">
+                    </picture>
                     <div class="text-white font-black text-base tracking-tight leading-tight">
                         Leena IT Solutions
                     </div>

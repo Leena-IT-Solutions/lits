@@ -11,7 +11,10 @@ if (!isset($path_prefix)) $path_prefix = "";
                 <div class="sm:col-span-2 lg:col-span-1">
                     <a href="/" class="flex items-center gap-3 mb-5">
                         <div class="bg-white rounded-xl p-1.5">
-                            <img src="<?php echo $path_prefix; ?>lits_logo.png" alt="Leena IT Solutions" width="36" height="36" loading="lazy" class="h-9 w-auto">
+                            <picture>
+                                <source srcset="<?php echo $path_prefix; ?>assets/images/lits_logo.webp" type="image/webp">
+                                <img src="<?php echo $path_prefix; ?>lits_logo.png" alt="Leena IT Solutions" width="36" height="36" loading="lazy" class="h-9 w-auto">
+                            </picture>
                         </div>
                         <div class="font-black text-base leading-tight">Leena IT Solutions</div>
                     </a>

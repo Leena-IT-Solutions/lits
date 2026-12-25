@@ -84,7 +84,10 @@ include $path_prefix . 'includes/header.php';
                         <div class="deco-circle deco-circle-2"></div>
                         <div class="relative z-10 text-center">
                             <div class="bg-white rounded-2xl p-4 inline-block mb-6 shadow-xl">
-                                <img src="lits_logo.png" alt="Leena IT Solutions" class="h-20 w-auto mx-auto">
+                                <picture>
+                                    <source srcset="assets/images/lits_logo.webp" type="image/webp">
+                                    <img src="lits_logo.png" alt="Leena IT Solutions" width="80" height="80" loading="lazy" class="h-20 w-auto mx-auto">
+                                </picture>
                             </div>
                             <h3 class="text-2xl font-black mb-2">Leena IT Solutions</h3>
                             <p class="text-purple-200 text-sm tracking-widest mb-8 uppercase">Technology · Innovation · Excellence</p>
